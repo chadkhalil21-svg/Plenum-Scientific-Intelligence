@@ -1,0 +1,73 @@
+name: Prometheus | Public circuit simulator runtime
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/prometheus-public-circuit-runtime.yml'
+permissions:
+  contents: read
+concurrency:
+  group: public-circuit-runtime-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+jobs:
+  build-and-test:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'chadkhalil21-svg'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - name: Build public upstream circuit simulator with shared API and OSDI
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends build-essential autoconf automake libtool bison flex libreadline-dev
+          root="$RUNNER_TEMP/public-spice"
+          mkdir -p "$root"
+          cd "$root"
+          curl --fail --location --retry 2 --max-time 120 'https://downloads.sourceforge.net/project/ngspice/ng-spice-rework/old-releases/42/ngspice-42.tar.gz' -o ngspice-42.tar.gz
+          echo '737fe3846ab2333a250dfadf1ed6ebe1860af1d8a5ff5e7803c772cc4256e50a  ngspice-42.tar.gz' | sha256sum --check
+          tar -xzf ngspice-42.tar.gz
+          cd ngspice-42
+          test -x configure || ./autogen.sh
+          mkdir build && cd build
+          ../configure --prefix=/usr/local --with-ngshared --enable-osdi --enable-predictor --disable-debug > configure.log
+          make -j2 > build.log
+          make DESTDIR="$root/stage" install > install.log
+          test -f "$root/stage/usr/local/include/ngspice/sharedspice.h"
+          ls -l "$root/stage/usr/local/lib/"libngspice.so*
+          cp config.log "$root/config.log"
+      - name: Execute independent generic voltage-divider shared-library smoke test
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/public-spice"
+          cat > "$root/smoke.c" <<'C'
+          #include <stdbool.h>
+          #include <stdio.h>
+          #include <math.h>
+          #include <ngspice/sharedspice.h>
+          int main(void) {
+              char *net[]={"Public voltage divider","V1 in 0 1","R1 in out 1000","R2 out 0 1000",".op",".end",0};
+              if(ngSpice_Init(0,0,0,0,0,0,0)!=0) return 2;
+              if(ngSpice_Circ(net)!=0 || ngSpice_Command("op")!=0) return 3;
+              pvector_info v=ngGet_Vec_Info("v(out)");
+              if(!v || v->v_length!=1 || !v->v_realdata || fabs(v->v_realdata[0]-0.5)>1e-10) return 4;
+              printf("PUBLIC_SHARED_NGSPICE_SMOKE_PASS %.12f\n",v->v_realdata[0]);
+              return 0;
+          }
+          C
+          gcc "$root/smoke.c" -I"$root/stage/usr/local/include" -L"$root/stage/usr/local/lib" -lngspice -lm -o "$root/smoke"
+          LD_LIBRARY_PATH="$root/stage/usr/local/lib" "$root/smoke" | tee "$root/smoke.log"
+          grep -q PUBLIC_SHARED_NGSPICE_SMOKE_PASS "$root/smoke.log"
+          mkdir -p "$GITHUB_WORKSPACE/public-runtime"
+          cd "$root"
+          cp smoke.c smoke.log config.log "$GITHUB_WORKSPACE/public-runtime/"
+          tar -czf "$GITHUB_WORKSPACE/public-runtime/ngspice42-public.tar.gz" -C stage usr/local
+          cd "$GITHUB_WORKSPACE/public-runtime"
+          sha256sum ngspice42-public.tar.gz smoke.c smoke.log config.log > SHA256SUMS
+          printf '%s\n' 'Upstream ngspice 42 source SHA256 737fe3846ab2333a250dfadf1ed6ebe1860af1d8a5ff5e7803c772cc4256e50a' 'Generic shared-library voltage-divider test only; no compiled process-design-kit models or private designs.' > provenance.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-circuit-runtime
+          path: public-runtime/
+          retention-days: 7
+          if-no-files-found: error
