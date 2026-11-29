@@ -1,0 +1,149 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "46308663134",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-11-29T20:49:47.891171+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 21,
+    "source_outages": [
+      "mit_technology_review",
+      "dod_public_news",
+      "un_global_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 13,
+    "signals": [
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+        "title_untrusted": "LSD and psilocybin leave surprisingly different marks on the brain",
+        "claimed_publication_date": "Sun, 29 Nov 2026 04:13:43 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/route11ai/route11ai.github.io",
+        "title_untrusted": "route11ai/route11ai.github.io",
+        "claimed_publication_date": "2026-11-29T20:25:14Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "United Nations Climate News",
+        "source": "un_climate_environment",
+        "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+        "title_untrusted": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+        "claimed_publication_date": "Sun, 29 Nov 2026 12:00:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+        "title_untrusted": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+        "claimed_publication_date": "Sat, 28 Nov 2026 23:15:58 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/alarkkumarsinghabc/Ananta",
+        "title_untrusted": "alarkkumarsinghabc/Ananta",
+        "claimed_publication_date": "2026-11-29T13:22:16Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "United Nations Climate News",
+        "source": "un_climate_environment",
+        "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+        "title_untrusted": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+        "claimed_publication_date": "Sat, 28 Nov 2026 12:00:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+        "title_untrusted": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+        "claimed_publication_date": "Sun, 29 Nov 2026 20:17:39 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/arish2003/arish-manasia-portfolio-",
+        "title_untrusted": "arish2003/arish-manasia-portfolio-",
+        "claimed_publication_date": "2026-11-29T11:08:00Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471516",
+        "title_untrusted": "M 1.7 - 7 km NW of Pinnacles, CA",
+        "claimed_publication_date": "1795984959040",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+        "title_untrusted": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+        "claimed_publication_date": "Sun, 29 Nov 2026 05:05:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xqukjy",
+        "title_untrusted": "M 0.6 - 80 km NW of Karluk, Alaska",
+        "claimed_publication_date": "1795984422766",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
