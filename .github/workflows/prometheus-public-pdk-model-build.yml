@@ -1,0 +1,57 @@
+name: Prometheus | Public device model build
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/prometheus-public-pdk-model-build.yml'
+permissions:
+  contents: read
+concurrency:
+  group: public-pdk-model-build-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'chadkhalil21-svg'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Acquire public upstream release and compile OSDI 0.3 candidate models
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/pdk-build"
+          mkdir -p "$root/compiler" "$GITHUB_WORKSPACE/public-models"
+          cd "$root"
+          curl --fail --location --max-time 120 'https://openva.fra1.cdn.digitaloceanspaces.com/openvaf_23_5_0_linux_amd64.tar.gz' -o compiler.tar.gz
+          echo 'adbfe0fcf85d484439ba4ff319e63db5  compiler.tar.gz' | md5sum --check
+          sha256sum compiler.tar.gz > "$GITHUB_WORKSPACE/public-models/compiler.sha256"
+          tar --no-same-owner --no-same-permissions -xzf compiler.tar.gz -C compiler
+          compiler="$(find "$root/compiler" -type f -name openvaf -print -quit)"
+          test -n "$compiler"
+          chmod u+x "$compiler"
+          "$compiler" --version | tee "$GITHUB_WORKSPACE/public-models/compiler-version.txt"
+          git init pdk
+          git -C pdk remote add origin https://github.com/IHP-GmbH/IHP-Open-PDK.git
+          git -C pdk sparse-checkout init --cone
+          git -C pdk sparse-checkout set ihp-sg13g2/libs.tech/ngspice ihp-sg13g2/libs.tech/verilog-a
+          git -C pdk fetch --depth=1 origin e73adb4045731ddec21634146d536380057f6a26
+          git -C pdk checkout --detach FETCH_HEAD
+          test "$(git -C pdk rev-parse HEAD)" = e73adb4045731ddec21634146d536380057f6a26
+          git -C pdk rev-parse HEAD > "$GITHUB_WORKSPACE/public-models/upstream-commit.txt"
+          tech="$root/pdk/ihp-sg13g2/libs.tech"
+          cd "$tech/verilog-a"
+          for src in psp103/psp103.va psp103/psp103_nqs.va r3_cmc/r3_cmc.va; do
+            name="$(basename "$src" .va)"
+            "$compiler" -D__NGSPICE__ -o "$GITHUB_WORKSPACE/public-models/$name.osdi" "$src"
+            test -s "$GITHUB_WORKSPACE/public-models/$name.osdi"
+          done
+          cp -a "$tech/ngspice/models" "$GITHUB_WORKSPACE/public-models/"
+          cp -a "$tech/verilog-a" "$GITHUB_WORKSPACE/public-models/verilog-a"
+          cd "$GITHUB_WORKSPACE/public-models"
+          find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          sha256sum --check SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-device-model-build
+          path: public-models/
+          retention-days: 7
+          if-no-files-found: error
