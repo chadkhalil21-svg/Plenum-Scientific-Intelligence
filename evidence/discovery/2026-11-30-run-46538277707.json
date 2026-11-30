@@ -1,0 +1,1822 @@
+{
+  "schema": "plenum-public-cross-domain-observatory-v1",
+  "run_id": "46538277707",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "snapshot": {
+    "schema": "plenum-cross-domain-research-pulse-v1",
+    "topic": "scientific discovery and engineering",
+    "observed_at_utc": "2026-11-30T23:37:44.122341+00:00",
+    "journal_selection_strategy": "rotating_six_of_twenty",
+    "journal_coverage_in_this_run": [
+      "The Lancet",
+      "New England Journal of Medicine",
+      "Science Advances",
+      "Journal of the American Chemical Society",
+      "ACS Nano",
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    ],
+    "providers": [
+      {
+        "provider": "crossref:The Lancet",
+        "status": "retrieved_metadata",
+        "records": [],
+        "count": 0
+      },
+      {
+        "provider": "crossref:New England Journal of Medicine",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "New England Journal of Medicine",
+            "title": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis",
+            "doi": "https://doi.org/10.1056/nejmicm2611165",
+            "url": "https://doi.org/10.1056/nejmicm2611165",
+            "published": "2026-11-28",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "New England Journal of Medicine",
+            "title": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions",
+            "doi": "https://doi.org/10.1056/nejmp2612255",
+            "url": "https://doi.org/10.1056/nejmp2612255",
+            "published": "2026-11-28",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "New England Journal of Medicine",
+            "title": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
+            "doi": "https://doi.org/10.1056/nejmp2612982",
+            "url": "https://doi.org/10.1056/nejmp2612982",
+            "published": "2026-11-28",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "crossref:Science Advances",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Science Advances",
+            "title": "GDF15 impacts chronic kidney disease and associated weight loss through distinct mechanisms",
+            "doi": "https://doi.org/10.1126/sciadv.aek0894",
+            "url": "https://doi.org/10.1126/sciadv.aek0894",
+            "published": "2026-11-27",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Science Advances",
+            "title": "SAP30BP links aberrant splicing and metabolic reprogramming to drive T cell leukemogenesis",
+            "doi": "https://doi.org/10.1126/sciadv.aee7920",
+            "url": "https://doi.org/10.1126/sciadv.aee7920",
+            "published": "2026-11-27",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Science Advances",
+            "title": "Quantitative decoupling of texture and material properties with a fingertip-inspired multidimensional haptic sensor",
+            "doi": "https://doi.org/10.1126/sciadv.aej3404",
+            "url": "https://doi.org/10.1126/sciadv.aej3404",
+            "published": "2026-11-27",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "crossref:Journal of the American Chemical Society",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "crossref:ACS Nano",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "ACS Nano",
+            "title": "Topochemical Cu2S Elimination during the\nColloidal Growth of α-BaCu2S2 Nanocrystals",
+            "doi": "https://doi.org/10.1021/acsnano.6c19245",
+            "url": "https://doi.org/10.1021/acsnano.6c19245",
+            "published": "2026-11-30",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "ACS Nano",
+            "title": "New\nChiroptical Engineering Opportunities with Apparent\nCircular Dichroism",
+            "doi": "https://doi.org/10.1021/acsnano.6c13980",
+            "url": "https://doi.org/10.1021/acsnano.6c13980",
+            "published": "2026-11-30",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "ACS Nano",
+            "title": "Dual\nChannel Wearable Microneedle Sensors with Hierarchical\nCatalytic Interfaces for Continuous Uric Acid and Glucose Monitoring\nin Interstitial Fluids",
+            "doi": "https://doi.org/10.1021/acsnano.6c11172",
+            "url": "https://doi.org/10.1021/acsnano.6c11172",
+            "published": "2026-11-30",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "crossref:IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "title": "Latent Textual Space: Pivot for Scaling Customized Text-to-Image and Video Generation",
+            "doi": "https://doi.org/10.1109/tpami.2026.3729919",
+            "url": "https://doi.org/10.1109/tpami.2026.3729919",
+            "published": "2026-12-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "title": "Toward Unified Neurosymbolic Reasoning on Knowledge Graphs",
+            "doi": "https://doi.org/10.1109/tpami.2026.3729969",
+            "url": "https://doi.org/10.1109/tpami.2026.3729969",
+            "published": "2026-12-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "title": "Explainable Diffusion Model for Aperture-Flexible 3D Quantitative Electromagnetic Imaging",
+            "doi": "https://doi.org/10.1109/tpami.2026.3729856",
+            "url": "https://doi.org/10.1109/tpami.2026.3729856",
+            "published": "2026-12-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "crossref:topic",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Journal of Advances in Environmental Health Research",
+            "title": "A Simplified Approach to Evaluate Retinal Blue Light Hazard Using the Correlated Color Temperature of LED Light Sources",
+            "doi": "https://doi.org/10.32598/jaehr.9.4.1226",
+            "url": "https://doi.org/10.32598/jaehr.9.4.1226",
+            "published": "2121-10-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Journal of Advances in Environmental Health Research",
+            "title": "Studying the Effluent Quality of Enhanced Modified Ludzack Ettinger-oxic Settling Anaerobic Process (E-MLE-OSA) for Treating Real Municipal Wastewater",
+            "doi": "https://doi.org/10.32598/jaehr.9.4.1243",
+            "url": "https://doi.org/10.32598/jaehr.9.4.1243",
+            "published": "2121-10-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Journal of Advances in Environmental Health Research",
+            "title": "Investigation and Optimization of Air Pollution Risk by a Multi-criteria Decision Making Method Using Fuzzy TOPSIS: A Case Study of Construction Workers",
+            "doi": "https://doi.org/10.32598/jaehr.9.4.1229",
+            "url": "https://doi.org/10.32598/jaehr.9.4.1229",
+            "published": "2121-10-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "biorxiv",
+        "status": "retrieved_metadata",
+        "records": [],
+        "count": 0
+      },
+      {
+        "provider": "medrxiv",
+        "status": "retrieved_metadata",
+        "records": [],
+        "count": 0
+      },
+      {
+        "provider": "MIT News",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Sound intuition",
+            "url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
+            "published": "Mon, 30 Nov 2026 16:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "A new model helps AI and humans team up effectively",
+            "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+            "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Engineering antibiotics could expand the pool of new drug candidates",
+            "url": "https://news.mit.edu/2026/engineering-antibiotics-could-expand-new-drug-candidates-pool-1127",
+            "published": "Fri, 27 Nov 2026 05:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Draining peatlands leaves a long legacy of warming",
+            "url": "https://news.mit.edu/2026/draining-peatlands-leaves-long-warming-legacy-1125",
+            "published": "Wed, 25 Nov 2026 11:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "3 Questions: Tackling energy challenges in a changing world",
+            "url": "https://news.mit.edu/2026/3-questions-tackling-energy-challenges-changing-world-1124",
+            "published": "Tue, 24 Nov 2026 17:25:00 -0500",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 5
+      },
+      {
+        "provider": "NASA Updates",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "NASA Updates",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Hubble Studies Galaxy Similar to Milky Way",
+            "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+            "published": "Mon, 30 Nov 2026 16:16:57 +0000",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NASA Updates",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+            "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+            "published": "Sun, 29 Nov 2026 20:17:39 +0000",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 2
+      },
+      {
+        "provider": "Stanford News",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "NIH News",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "NIH News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "NIH diagnostics accelerator enables first-ever FDA authorization for a point-of-care test for active syphilis",
+            "url": "https://www.nih.gov/news-events/news-releases/nih-diagnostics-accelerator-enables-first-ever-fda-authorization-point-care-test-active-syphilis",
+            "published": "Tue, 11/24/2026 - 10:00\n",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NIH News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Large NIH-supported study identifies key underlying pathways in endometriosis",
+            "url": "https://www.nih.gov/news-events/news-releases/large-nih-supported-study-identifies-key-underlying-pathways-endometriosis",
+            "published": "Fri, 11/20/2026 - 08:00\n",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NIH News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "NIH research team lays groundwork for new treatment of Niemann-Pick Type C in infants",
+            "url": "https://www.nih.gov/news-events/news-releases/nih-research-team-lays-groundwork-new-treatment-niemann-pick-type-c-infants",
+            "published": "Tue, 11/17/2026 - 16:49\n",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NIH News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Dr. John H. Powers III to serve as director of NIH’s National Institute of Allergy and Infectious Diseases",
+            "url": "https://www.nih.gov/news-events/news-releases/dr-john-h-powers-iii-serve-director-nihs-national-institute-allergy-infectious-diseases",
+            "published": "Mon, 11/16/2026 - 12:00\n",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NIH News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "For the first time, researchers map out the brain’s behavioral gatekeeper",
+            "url": "https://www.nih.gov/news-events/news-releases/first-time-researchers-map-out-brains-behavioral-gatekeeper",
+            "published": "Thu, 11/12/2026 - 11:00\n",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 5
+      },
+      {
+        "provider": "Nature Journal",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+            "url": "https://www.nature.com/articles/s41586-026-11468-6",
+            "published": "2026-11-30",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
+            "url": "https://www.nature.com/articles/s41586-026-11472-w",
+            "published": "2026-11-30",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Biologists are learning to love quantum computers. Here’s why",
+            "url": "https://www.nature.com/articles/d41586-026-03882-7",
+            "published": "2026-11-30",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+            "url": "https://www.nature.com/articles/d41586-026-03883-6",
+            "published": "2026-11-30",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Fisheries are smarter — but will they be sustainable?",
+            "url": "https://www.nature.com/articles/d41586-026-03886-3",
+            "published": "2026-11-30",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 5
+      },
+      {
+        "provider": "ScienceDaily Research",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "600 years of collective happiness research points to one surprisingly simple secret",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+            "published": "Mon, 30 Nov 2026 07:25:06 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+            "published": "Mon, 30 Nov 2026 06:56:34 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+            "published": "Mon, 30 Nov 2026 05:59:10 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "A single injection could help stop osteoarthritis in its tracks",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+            "published": "Mon, 30 Nov 2026 05:26:24 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+            "published": "Mon, 30 Nov 2026 07:34:53 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "This bullet-stopping metal foam could make cars dramatically safer",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+            "published": "Mon, 30 Nov 2026 07:45:40 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+            "published": "Sun, 29 Nov 2026 04:13:43 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+            "published": "Sat, 28 Nov 2026 23:15:58 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Night owls face a 70% higher risk of early retirement due to poor health",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+            "published": "Sun, 29 Nov 2026 21:54:32 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+            "published": "Sun, 29 Nov 2026 20:02:24 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+            "published": "Sun, 29 Nov 2026 19:19:07 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+            "published": "Sun, 29 Nov 2026 21:03:01 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "New once-daily pill slashes “bad” cholesterol by up to 65%",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
+            "published": "Sat, 28 Nov 2026 04:37:58 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists may have discovered the hidden root cause of allergies",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+            "published": "Sat, 28 Nov 2026 08:58:25 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+            "published": "Sun, 29 Nov 2026 08:37:04 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+            "published": "Sat, 28 Nov 2026 08:44:12 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "A single injection could lubricate joints and fight osteoarthritis for weeks",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+            "published": "Sun, 29 Nov 2026 08:26:57 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Why damaged nerves struggle to heal may come down to a single protein",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+            "published": "Sat, 28 Nov 2026 19:58:19 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+            "published": "Sun, 29 Nov 2026 08:17:14 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+            "published": "Sun, 29 Nov 2026 08:07:19 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+            "published": "Sun, 29 Nov 2026 07:55:28 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists create stunning, non-fading paint without a single pigment",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+            "published": "Sat, 28 Nov 2026 08:34:17 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+            "published": "Sun, 29 Nov 2026 06:26:47 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
+            "published": "Sat, 28 Nov 2026 00:32:52 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+            "published": "Fri, 27 Nov 2026 23:03:17 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+            "published": "Sat, 28 Nov 2026 18:51:04 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Sleeping 9 hours a night after 50 may be a surprising warning sign",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm",
+            "published": "Sat, 28 Nov 2026 07:04:21 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+            "published": "Thu, 26 Nov 2026 22:22:20 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Black hole collisions may obey a surprisingly simple law of nature",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+            "published": "Sun, 29 Nov 2026 06:03:12 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+            "published": "Sat, 28 Nov 2026 22:18:11 EST",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 30
+      },
+      {
+        "provider": "youtube-nasa",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "NASA's Northrop Grumman Commercial Resupply Services 25 Launch",
+            "url": "https://www.youtube.com/watch?v=p60kliiJUTs",
+            "video_id": "p60kliiJUTs",
+            "published": "2026-11-29T16:18:14+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "Progress 97 Cargo Ship Docking",
+            "url": "https://www.youtube.com/watch?v=nCJQZHBkSsU",
+            "video_id": "nCJQZHBkSsU",
+            "published": "2026-11-26T12:19:12+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "Progress 97 Cargo Ship Launch",
+            "url": "https://www.youtube.com/watch?v=LwQMevphh10",
+            "video_id": "LwQMevphh10",
+            "published": "2026-11-24T10:34:48+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "2026 Thanksgiving Message from the International Space Station",
+            "url": "https://www.youtube.com/watch?v=TQUqnOtUC_M",
+            "video_id": "TQUqnOtUC_M",
+            "published": "2026-11-23T19:01:03+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "The Europa Concept (Official NASA+ Trailer)",
+            "url": "https://www.youtube.com/watch?v=224QFgY9PTM",
+            "video_id": "224QFgY9PTM",
+            "published": "2026-11-23T16:20:05+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
+            "url": "https://www.youtube.com/watch?v=OcSLIfTf4uY",
+            "video_id": "OcSLIfTf4uY",
+            "published": "2026-11-20T20:42:02+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "NASA's SpaceX 35th Commercial Resupply Services Undocking",
+            "url": "https://www.youtube.com/watch?v=fTDvp9CBXoQ",
+            "video_id": "fTDvp9CBXoQ",
+            "published": "2026-11-20T17:32:24+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "Voyager 1 Light-Day Mission Update and Conversation",
+            "url": "https://www.youtube.com/watch?v=oPgE-ECuJEs",
+            "video_id": "oPgE-ECuJEs",
+            "published": "2026-11-19T18:26:52+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          }
+        ],
+        "count": 8
+      }
+    ],
+    "records": [
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "New England Journal of Medicine",
+        "title": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis",
+        "doi": "https://doi.org/10.1056/nejmicm2611165",
+        "url": "https://doi.org/10.1056/nejmicm2611165",
+        "published": "2026-11-28",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "New England Journal of Medicine",
+        "title": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions",
+        "doi": "https://doi.org/10.1056/nejmp2612255",
+        "url": "https://doi.org/10.1056/nejmp2612255",
+        "published": "2026-11-28",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "New England Journal of Medicine",
+        "title": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
+        "doi": "https://doi.org/10.1056/nejmp2612982",
+        "url": "https://doi.org/10.1056/nejmp2612982",
+        "published": "2026-11-28",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Science Advances",
+        "title": "GDF15 impacts chronic kidney disease and associated weight loss through distinct mechanisms",
+        "doi": "https://doi.org/10.1126/sciadv.aek0894",
+        "url": "https://doi.org/10.1126/sciadv.aek0894",
+        "published": "2026-11-27",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Science Advances",
+        "title": "SAP30BP links aberrant splicing and metabolic reprogramming to drive T cell leukemogenesis",
+        "doi": "https://doi.org/10.1126/sciadv.aee7920",
+        "url": "https://doi.org/10.1126/sciadv.aee7920",
+        "published": "2026-11-27",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Science Advances",
+        "title": "Quantitative decoupling of texture and material properties with a fingertip-inspired multidimensional haptic sensor",
+        "doi": "https://doi.org/10.1126/sciadv.aej3404",
+        "url": "https://doi.org/10.1126/sciadv.aej3404",
+        "published": "2026-11-27",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "ACS Nano",
+        "title": "Topochemical Cu2S Elimination during the\nColloidal Growth of α-BaCu2S2 Nanocrystals",
+        "doi": "https://doi.org/10.1021/acsnano.6c19245",
+        "url": "https://doi.org/10.1021/acsnano.6c19245",
+        "published": "2026-11-30",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "ACS Nano",
+        "title": "New\nChiroptical Engineering Opportunities with Apparent\nCircular Dichroism",
+        "doi": "https://doi.org/10.1021/acsnano.6c13980",
+        "url": "https://doi.org/10.1021/acsnano.6c13980",
+        "published": "2026-11-30",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "ACS Nano",
+        "title": "Dual\nChannel Wearable Microneedle Sensors with Hierarchical\nCatalytic Interfaces for Continuous Uric Acid and Glucose Monitoring\nin Interstitial Fluids",
+        "doi": "https://doi.org/10.1021/acsnano.6c11172",
+        "url": "https://doi.org/10.1021/acsnano.6c11172",
+        "published": "2026-11-30",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "title": "Latent Textual Space: Pivot for Scaling Customized Text-to-Image and Video Generation",
+        "doi": "https://doi.org/10.1109/tpami.2026.3729919",
+        "url": "https://doi.org/10.1109/tpami.2026.3729919",
+        "published": "2026-12-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "title": "Toward Unified Neurosymbolic Reasoning on Knowledge Graphs",
+        "doi": "https://doi.org/10.1109/tpami.2026.3729969",
+        "url": "https://doi.org/10.1109/tpami.2026.3729969",
+        "published": "2026-12-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "title": "Explainable Diffusion Model for Aperture-Flexible 3D Quantitative Electromagnetic Imaging",
+        "doi": "https://doi.org/10.1109/tpami.2026.3729856",
+        "url": "https://doi.org/10.1109/tpami.2026.3729856",
+        "published": "2026-12-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Journal of Advances in Environmental Health Research",
+        "title": "A Simplified Approach to Evaluate Retinal Blue Light Hazard Using the Correlated Color Temperature of LED Light Sources",
+        "doi": "https://doi.org/10.32598/jaehr.9.4.1226",
+        "url": "https://doi.org/10.32598/jaehr.9.4.1226",
+        "published": "2121-10-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Journal of Advances in Environmental Health Research",
+        "title": "Studying the Effluent Quality of Enhanced Modified Ludzack Ettinger-oxic Settling Anaerobic Process (E-MLE-OSA) for Treating Real Municipal Wastewater",
+        "doi": "https://doi.org/10.32598/jaehr.9.4.1243",
+        "url": "https://doi.org/10.32598/jaehr.9.4.1243",
+        "published": "2121-10-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Journal of Advances in Environmental Health Research",
+        "title": "Investigation and Optimization of Air Pollution Risk by a Multi-criteria Decision Making Method Using Fuzzy TOPSIS: A Case Study of Construction Workers",
+        "doi": "https://doi.org/10.32598/jaehr.9.4.1229",
+        "url": "https://doi.org/10.32598/jaehr.9.4.1229",
+        "published": "2121-10-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Sound intuition",
+        "url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
+        "published": "Mon, 30 Nov 2026 16:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "A new model helps AI and humans team up effectively",
+        "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+        "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Engineering antibiotics could expand the pool of new drug candidates",
+        "url": "https://news.mit.edu/2026/engineering-antibiotics-could-expand-new-drug-candidates-pool-1127",
+        "published": "Fri, 27 Nov 2026 05:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Draining peatlands leaves a long legacy of warming",
+        "url": "https://news.mit.edu/2026/draining-peatlands-leaves-long-warming-legacy-1125",
+        "published": "Wed, 25 Nov 2026 11:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "3 Questions: Tackling energy challenges in a changing world",
+        "url": "https://news.mit.edu/2026/3-questions-tackling-energy-challenges-changing-world-1124",
+        "published": "Tue, 24 Nov 2026 17:25:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Hubble Studies Galaxy Similar to Milky Way",
+        "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+        "published": "Mon, 30 Nov 2026 16:16:57 +0000",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+        "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+        "published": "Sun, 29 Nov 2026 20:17:39 +0000",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "NIH diagnostics accelerator enables first-ever FDA authorization for a point-of-care test for active syphilis",
+        "url": "https://www.nih.gov/news-events/news-releases/nih-diagnostics-accelerator-enables-first-ever-fda-authorization-point-care-test-active-syphilis",
+        "published": "Tue, 11/24/2026 - 10:00\n",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Large NIH-supported study identifies key underlying pathways in endometriosis",
+        "url": "https://www.nih.gov/news-events/news-releases/large-nih-supported-study-identifies-key-underlying-pathways-endometriosis",
+        "published": "Fri, 11/20/2026 - 08:00\n",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "NIH research team lays groundwork for new treatment of Niemann-Pick Type C in infants",
+        "url": "https://www.nih.gov/news-events/news-releases/nih-research-team-lays-groundwork-new-treatment-niemann-pick-type-c-infants",
+        "published": "Tue, 11/17/2026 - 16:49\n",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Dr. John H. Powers III to serve as director of NIH’s National Institute of Allergy and Infectious Diseases",
+        "url": "https://www.nih.gov/news-events/news-releases/dr-john-h-powers-iii-serve-director-nihs-national-institute-allergy-infectious-diseases",
+        "published": "Mon, 11/16/2026 - 12:00\n",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "For the first time, researchers map out the brain’s behavioral gatekeeper",
+        "url": "https://www.nih.gov/news-events/news-releases/first-time-researchers-map-out-brains-behavioral-gatekeeper",
+        "published": "Thu, 11/12/2026 - 11:00\n",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+        "url": "https://www.nature.com/articles/s41586-026-11468-6",
+        "published": "2026-11-30",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
+        "url": "https://www.nature.com/articles/s41586-026-11472-w",
+        "published": "2026-11-30",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Biologists are learning to love quantum computers. Here’s why",
+        "url": "https://www.nature.com/articles/d41586-026-03882-7",
+        "published": "2026-11-30",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+        "url": "https://www.nature.com/articles/d41586-026-03883-6",
+        "published": "2026-11-30",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Fisheries are smarter — but will they be sustainable?",
+        "url": "https://www.nature.com/articles/d41586-026-03886-3",
+        "published": "2026-11-30",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "600 years of collective happiness research points to one surprisingly simple secret",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+        "published": "Mon, 30 Nov 2026 07:25:06 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+        "published": "Mon, 30 Nov 2026 06:56:34 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+        "published": "Mon, 30 Nov 2026 05:59:10 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "A single injection could help stop osteoarthritis in its tracks",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+        "published": "Mon, 30 Nov 2026 05:26:24 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+        "published": "Mon, 30 Nov 2026 07:34:53 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "This bullet-stopping metal foam could make cars dramatically safer",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+        "published": "Mon, 30 Nov 2026 07:45:40 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+        "published": "Sun, 29 Nov 2026 04:13:43 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+        "published": "Sat, 28 Nov 2026 23:15:58 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Night owls face a 70% higher risk of early retirement due to poor health",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+        "published": "Sun, 29 Nov 2026 21:54:32 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+        "published": "Sun, 29 Nov 2026 20:02:24 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+        "published": "Sun, 29 Nov 2026 19:19:07 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+        "published": "Sun, 29 Nov 2026 21:03:01 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "New once-daily pill slashes “bad” cholesterol by up to 65%",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
+        "published": "Sat, 28 Nov 2026 04:37:58 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists may have discovered the hidden root cause of allergies",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+        "published": "Sat, 28 Nov 2026 08:58:25 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+        "published": "Sun, 29 Nov 2026 08:37:04 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+        "published": "Sat, 28 Nov 2026 08:44:12 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "A single injection could lubricate joints and fight osteoarthritis for weeks",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+        "published": "Sun, 29 Nov 2026 08:26:57 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Why damaged nerves struggle to heal may come down to a single protein",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+        "published": "Sat, 28 Nov 2026 19:58:19 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+        "published": "Sun, 29 Nov 2026 08:17:14 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+        "published": "Sun, 29 Nov 2026 08:07:19 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+        "published": "Sun, 29 Nov 2026 07:55:28 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists create stunning, non-fading paint without a single pigment",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+        "published": "Sat, 28 Nov 2026 08:34:17 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+        "published": "Sun, 29 Nov 2026 06:26:47 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
+        "published": "Sat, 28 Nov 2026 00:32:52 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+        "published": "Fri, 27 Nov 2026 23:03:17 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+        "published": "Sat, 28 Nov 2026 18:51:04 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Sleeping 9 hours a night after 50 may be a surprising warning sign",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm",
+        "published": "Sat, 28 Nov 2026 07:04:21 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+        "published": "Thu, 26 Nov 2026 22:22:20 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Black hole collisions may obey a surprisingly simple law of nature",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+        "published": "Sun, 29 Nov 2026 06:03:12 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+        "published": "Sat, 28 Nov 2026 22:18:11 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "NASA's Northrop Grumman Commercial Resupply Services 25 Launch",
+        "url": "https://www.youtube.com/watch?v=p60kliiJUTs",
+        "video_id": "p60kliiJUTs",
+        "published": "2026-11-29T16:18:14+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "Progress 97 Cargo Ship Docking",
+        "url": "https://www.youtube.com/watch?v=nCJQZHBkSsU",
+        "video_id": "nCJQZHBkSsU",
+        "published": "2026-11-26T12:19:12+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "Progress 97 Cargo Ship Launch",
+        "url": "https://www.youtube.com/watch?v=LwQMevphh10",
+        "video_id": "LwQMevphh10",
+        "published": "2026-11-24T10:34:48+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "2026 Thanksgiving Message from the International Space Station",
+        "url": "https://www.youtube.com/watch?v=TQUqnOtUC_M",
+        "video_id": "TQUqnOtUC_M",
+        "published": "2026-11-23T19:01:03+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "The Europa Concept (Official NASA+ Trailer)",
+        "url": "https://www.youtube.com/watch?v=224QFgY9PTM",
+        "video_id": "224QFgY9PTM",
+        "published": "2026-11-23T16:20:05+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
+        "url": "https://www.youtube.com/watch?v=OcSLIfTf4uY",
+        "video_id": "OcSLIfTf4uY",
+        "published": "2026-11-20T20:42:02+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "NASA's SpaceX 35th Commercial Resupply Services Undocking",
+        "url": "https://www.youtube.com/watch?v=fTDvp9CBXoQ",
+        "video_id": "fTDvp9CBXoQ",
+        "published": "2026-11-20T17:32:24+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "Voyager 1 Light-Day Mission Update and Conversation",
+        "url": "https://www.youtube.com/watch?v=oPgE-ECuJEs",
+        "video_id": "oPgE-ECuJEs",
+        "published": "2026-11-19T18:26:52+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      }
+    ],
+    "distinct_records": 70,
+    "sources_unavailable": [
+      "crossref:Journal of the American Chemical Society",
+      "Stanford News"
+    ],
+    "peer_review_verified": false,
+    "breakthroughs_independently_confirmed": false,
+    "all_science_journals_covered": false,
+    "cross_journal_topic_query_enabled": true,
+    "copyrighted_works_downloaded": false,
+    "video_transcripts_downloaded": false,
+    "external_actions_performed": false,
+    "limitations": [
+      "Research metadata and institutional announcements are not scientific truth.",
+      "Journal indexing varies; date of publication may differ from deposit date.",
+      "Preprints are not peer-reviewed; institutional statements are not independent evidence.",
+      "A six-of-twenty rotating sample is not comprehensive worldwide surveillance.",
+      "Video listings are not transcripts or scientific assessments."
+    ]
+  },
+  "delta_from_public_memory": {
+    "schema": "plenum-research-new-to-archive-v1",
+    "current_report_time": "2026-11-30T23:37:44.122341+00:00",
+    "prior_archive_files_scanned": 29,
+    "prior_records_scanned": 1653,
+    "rejected_or_unreadable_archives": 0,
+    "new_to_this_archive": 26,
+    "previously_seen_in_this_archive": 44,
+    "items_first_observed_by_plenum": [
+      {
+        "title": "Topochemical Cu2S Elimination during the\nColloidal Growth of α-BaCu2S2 Nanocrystals",
+        "url": "https://doi.org/10.1021/acsnano.6c19245",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-11-30",
+        "record_id_sha256": "9857634f1be5fce33097ef100ed487f1cc09b54de4627021927bd3067ec20073",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "New\nChiroptical Engineering Opportunities with Apparent\nCircular Dichroism",
+        "url": "https://doi.org/10.1021/acsnano.6c13980",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-11-30",
+        "record_id_sha256": "03fce40a15a04e179b67e969e32bcc769f3eca9cccb69e47cf99976307cfc631",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Dual\nChannel Wearable Microneedle Sensors with Hierarchical\nCatalytic Interfaces for Continuous Uric Acid and Glucose Monitoring\nin Interstitial Fluids",
+        "url": "https://doi.org/10.1021/acsnano.6c11172",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-11-30",
+        "record_id_sha256": "f5618d1a07a334f03f2f231f3dd4e9efcf9f10090cf83dfcc38b25726a61b2d6",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Latent Textual Space: Pivot for Scaling Customized Text-to-Image and Video Generation",
+        "url": "https://doi.org/10.1109/tpami.2026.3729919",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-01",
+        "record_id_sha256": "7ddaaf7274d16689522c77595e323e43669e20f3f4989b8696cb161692bd4324",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Toward Unified Neurosymbolic Reasoning on Knowledge Graphs",
+        "url": "https://doi.org/10.1109/tpami.2026.3729969",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-01",
+        "record_id_sha256": "c0d8f5a728b63b6f01698b5344d3fb599969b35ff13cedb23f2cb43674a6c207",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Explainable Diffusion Model for Aperture-Flexible 3D Quantitative Electromagnetic Imaging",
+        "url": "https://doi.org/10.1109/tpami.2026.3729856",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-01",
+        "record_id_sha256": "52417bfe906713797dca88e0530d7f9c46e6b7c0cfe2b1d0b699f5796487cc2d",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Sound intuition",
+        "url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Mon, 30 Nov 2026 16:00:00 -0500",
+        "record_id_sha256": "07db63d86594aececfa2cdf69efbe85d9257b304da8441ca903d4ae597d9a100",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "A new model helps AI and humans team up effectively",
+        "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Mon, 30 Nov 2026 00:00:00 -0500",
+        "record_id_sha256": "8d9145221ffc47cf2740586e6b54bee8102956f14dee86592b0a2bc54744d6bb",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Hubble Studies Galaxy Similar to Milky Way",
+        "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Mon, 30 Nov 2026 16:16:57 +0000",
+        "record_id_sha256": "b7511ee8d3fbc98d40d4cf958cb05b444877681123dbade0415d09962ce5ac14",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+        "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Sun, 29 Nov 2026 20:17:39 +0000",
+        "record_id_sha256": "2ebc18f56ead699c1a939dbfe8089bbf67389b5197445f991ec864456418ec78",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+        "url": "https://www.nature.com/articles/s41586-026-11468-6",
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "published": "2026-11-30",
+        "record_id_sha256": "0dfb0990b5db00a2c7435c8fa0d9ce077ee1813bd82bde32048b08a00e7537b3",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
+        "url": "https://www.nature.com/articles/s41586-026-11472-w",
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "published": "2026-11-30",
+        "record_id_sha256": "ac3de02d5a9464b6930ba4bdc7c1a37f92af2dc2d95effe3cee7a0c39952ec2c",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Biologists are learning to love quantum computers. Here’s why",
+        "url": "https://www.nature.com/articles/d41586-026-03882-7",
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "published": "2026-11-30",
+        "record_id_sha256": "1f2c0367c05e1147c41eae3fead69242f3aa840b8caecd2eea39dbb7f03cacfa",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+        "url": "https://www.nature.com/articles/d41586-026-03883-6",
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "published": "2026-11-30",
+        "record_id_sha256": "d4bb20b9f8099f40cf2822979e20d8c3f412696a1df88ead26a8591e4f2e127a",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Fisheries are smarter — but will they be sustainable?",
+        "url": "https://www.nature.com/articles/d41586-026-03886-3",
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "published": "2026-11-30",
+        "record_id_sha256": "461f5b91efd5bfb30952176d607414f745428b5699ce0e80f3c74f56bee13dbc",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "600 years of collective happiness research points to one surprisingly simple secret",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Mon, 30 Nov 2026 07:25:06 EST",
+        "record_id_sha256": "b7127b46993c3bb3c341e62949c3c3b5a1801d20bb437e1f7cbe89073f8d7ba1",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Mon, 30 Nov 2026 06:56:34 EST",
+        "record_id_sha256": "b0ad90e7cce435d3bdafd65136cdf77cce298ba535c7fe13026db72290a96f8e",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Mon, 30 Nov 2026 05:59:10 EST",
+        "record_id_sha256": "02881e33129719c15c16ae33e70ada0230d66f2d53284d99870c17fbcc78533f",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "A single injection could help stop osteoarthritis in its tracks",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Mon, 30 Nov 2026 05:26:24 EST",
+        "record_id_sha256": "8beba986ef5e63c5a13da9692fd282a67fa8a3afded92c67db37f884d740b1a6",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Mon, 30 Nov 2026 07:34:53 EST",
+        "record_id_sha256": "0c20326478d3159d47e3e22e393df63b8829541f5d7d2190ac147fb3489e58bd",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "This bullet-stopping metal foam could make cars dramatically safer",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Mon, 30 Nov 2026 07:45:40 EST",
+        "record_id_sha256": "936f91c1d11bfb504e506fa9a6c878db1dbe6ec84b8ccf412f6acbbe0d63c2a0",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Night owls face a 70% higher risk of early retirement due to poor health",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Sun, 29 Nov 2026 21:54:32 EST",
+        "record_id_sha256": "fbfae1e8642945a8cf30e25d5d5a9170f4ff99864623f15d7799becc2b3e4c27",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Sun, 29 Nov 2026 20:02:24 EST",
+        "record_id_sha256": "3ed2f31fa59372dc27f11799a1d176f4b005e79091cf3709060afe7021b54fa6",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Sun, 29 Nov 2026 19:19:07 EST",
+        "record_id_sha256": "ba48a4855ae193b804d89d39b306295c5732f70501a85d6f2286953b08e3ff50",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Sun, 29 Nov 2026 21:03:01 EST",
+        "record_id_sha256": "59a9294f47a5ec2c22a0f0271065903011b1f001d0d0e70b78e7f24a3cc3c0de",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
+        "url": "https://www.youtube.com/watch?v=OcSLIfTf4uY",
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "published": "2026-11-20T20:42:02+00:00",
+        "record_id_sha256": "428ea518506ad8ea7b1df3f0c8b77c9ff90fe44bde283aa333bb778cce3a5d4e",
+        "breakthrough_verified": false
+      }
+    ],
+    "novel_to_world_or_independent_science": false,
+    "new_patentable_discoveries": false,
+    "next_step": "Read primary papers, inspect methods, compare replication and check retractions"
+  },
+  "interdisciplinary_inspiration": {
+    "schema": "plenum-source-linked-serendipity-v1",
+    "source_snapshot_time": "2026-11-30T23:37:44.122341+00:00",
+    "idea_count": 8,
+    "ideas": [
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "architecture",
+        "possible_application": "parametric facades and controllable natural lighting",
+        "research_title": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis",
+        "reference_url": "https://doi.org/10.1056/nejmicm2611165",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "d31cf323116b37e9fc999ee4dc2e816031a9c6e80ced4afd6d059186d6884fef",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to parametric facades and controllable natural lighting? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "music",
+        "possible_application": "original rhythm and timbre as representations of measured data",
+        "research_title": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions",
+        "reference_url": "https://doi.org/10.1056/nejmp2612255",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "df76c24795822bd51bb9ea4e10121817da95d6f744c691c85d9e6998edd17366",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to original rhythm and timbre as representations of measured data? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "visual art",
+        "possible_application": "interpretable geometric forms and public scientific education",
+        "research_title": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
+        "reference_url": "https://doi.org/10.1056/nejmp2612982",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "69c15b3ef6134fe8a523fa6b9dfc980261ba0db6c851e8388b97641629242464",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to interpretable geometric forms and public scientific education? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "product design",
+        "possible_application": "manufacturable low-waste human-centered objects",
+        "research_title": "GDF15 impacts chronic kidney disease and associated weight loss through distinct mechanisms",
+        "reference_url": "https://doi.org/10.1126/sciadv.aek0894",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "0e97b8db066c51226357330246c02e434f7af9ec65520152df955b113542ed1d",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to manufacturable low-waste human-centered objects? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "aerospace engineering",
+        "possible_application": "lightweight structures and validated constraints",
+        "research_title": "SAP30BP links aberrant splicing and metabolic reprogramming to drive T cell leukemogenesis",
+        "reference_url": "https://doi.org/10.1126/sciadv.aee7920",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "23d4d940c854738752f9254d17e51b0a4590240b6fddb83b9ca33a47ea861000",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to lightweight structures and validated constraints? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "agriculture",
+        "possible_application": "low-cost nutrient and environmental sensor systems",
+        "research_title": "Quantitative decoupling of texture and material properties with a fingertip-inspired multidimensional haptic sensor",
+        "reference_url": "https://doi.org/10.1126/sciadv.aej3404",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "dc6de0edc210af27a67c8673c08cff9f2ce471df023698112efda50019fbe223",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to low-cost nutrient and environmental sensor systems? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "fashion and textiles",
+        "possible_application": "recyclable safe materials and functional wearables",
+        "research_title": "Topochemical Cu2S Elimination during the\nColloidal Growth of α-BaCu2S2 Nanocrystals",
+        "reference_url": "https://doi.org/10.1021/acsnano.6c19245",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "9857634f1be5fce33097ef100ed487f1cc09b54de4627021927bd3067ec20073",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to recyclable safe materials and functional wearables? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "education and games",
+        "possible_application": "interactive models of experimentally confirmed processes",
+        "research_title": "New\nChiroptical Engineering Opportunities with Apparent\nCircular Dichroism",
+        "reference_url": "https://doi.org/10.1021/acsnano.6c13980",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "03fce40a15a04e179b67e969e32bcc769f3eca9cccb69e47cf99976307cfc631",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to interactive models of experimentally confirmed processes? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      }
+    ],
+    "method": "deterministic_interdisciplinary_prompt_templates",
+    "foundation_model_generated_hypotheses": false,
+    "breakthrough_verified": false,
+    "patentability_verified": false,
+    "copyrighted_paper_contents_copied": false,
+    "next_step": "Use a stronger evaluated reasoning model and independent scientific tools for candidate validation"
+  },
+  "breakthrough_claims_verified": false,
+  "public_metadata_only": true
+}
