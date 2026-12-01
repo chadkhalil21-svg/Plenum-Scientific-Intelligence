@@ -1,0 +1,248 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "46565497982",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-01T03:02:14.222859+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 23,
+    "source_outages": [
+      "mit_technology_review",
+      "arxiv_ai_new_submissions",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 31,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+        "title_untrusted": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+        "claimed_publication_date": "Mon, 30 Nov 2026 16:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "source": "nsf_new_discoveries",
+        "url": "https://www.nsf.gov/news/podcast-can-crispr-change-future-food",
+        "title_untrusted": "Podcast: Can CRISPR change the future of food?",
+        "claimed_publication_date": "Mon, 30 Nov 2026 09:12:32 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/s41586-026-11468-6",
+        "title_untrusted": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+        "claimed_publication_date": "2026-11-30",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2611.34957",
+        "title_untrusted": "A physics-based framework for constraining near-surface tornadic winds from windborne-debris endpoints",
+        "claimed_publication_date": "Mon, 30 Nov 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/wildanarwani8-oss/LYCEUM-IC-V2",
+        "title_untrusted": "wildanarwani8-oss/LYCEUM-IC-V2",
+        "claimed_publication_date": "2026-12-01T01:53:07Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "United Nations Climate News",
+        "source": "un_climate_environment",
+        "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+        "title_untrusted": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+        "claimed_publication_date": "Sun, 29 Nov 2026 12:00:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
+        "title_untrusted": "Sound intuition",
+        "claimed_publication_date": "Mon, 30 Nov 2026 16:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+        "title_untrusted": "600 years of collective happiness research points to one surprisingly simple secret",
+        "claimed_publication_date": "Mon, 30 Nov 2026 07:25:06 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/s41586-026-11472-w",
+        "title_untrusted": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
+        "claimed_publication_date": "2026-11-30",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2611.34964",
+        "title_untrusted": "Quantum extension of the noncommutative Yukawa potential: spectrum, thermodynamics, and short-distance collapse instability",
+        "claimed_publication_date": "Mon, 30 Nov 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/jplaitin/science-innovation-tracker",
+        "title_untrusted": "jplaitin/science-innovation-tracker",
+        "claimed_publication_date": "2026-11-30T14:29:44Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdhue",
+        "title_untrusted": "M 0.9 - 74 km ENE of Port Alsworth, Alaska",
+        "claimed_publication_date": "1796093990182",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+        "title_untrusted": "Vitamin B12 may be far more important for healthy aging than we thought",
+        "claimed_publication_date": "Mon, 30 Nov 2026 06:56:34 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03882-7",
+        "title_untrusted": "Biologists are learning to love quantum computers. Here’s why",
+        "claimed_publication_date": "2026-11-30",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2611.34970",
+        "title_untrusted": "Snow water equivalent forecast maps seven days ahead from weather and remote sensing",
+        "claimed_publication_date": "Mon, 30 Nov 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdedb",
+        "title_untrusted": "M 2.5 - 45 km W of Anchor Point, Alaska",
+        "claimed_publication_date": "1796093739333",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+        "title_untrusted": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+        "claimed_publication_date": "Mon, 30 Nov 2026 05:59:10 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03883-6",
+        "title_untrusted": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+        "claimed_publication_date": "2026-11-30",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2611.34971",
+        "title_untrusted": "MERRA-Flow: Conditional Flow Matching for Multivariate Kilometer-Scale Downscaling of GEOS-FP",
+        "claimed_publication_date": "Mon, 30 Nov 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472126",
+        "title_untrusted": "M 2.0 - 5 km NW of Pinnacles, CA",
+        "claimed_publication_date": "1796093172920",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
