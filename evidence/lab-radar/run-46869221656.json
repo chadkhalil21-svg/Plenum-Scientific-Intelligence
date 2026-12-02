@@ -1,0 +1,195 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "46869221656",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-02T11:14:52.732434+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 20,
+    "source_outages": [
+      "nature_journal_news",
+      "mit_technology_review",
+      "arxiv_ai_new_submissions",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines",
+      "nasa_natural_events"
+    ],
+    "new_public_links_before_limit": 22,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201",
+        "title_untrusted": "An unexpected player in the response to low oxygen",
+        "claimed_publication_date": "Tue, 01 Dec 2026 16:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+        "title_untrusted": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+        "claimed_publication_date": "Wed, 02 Dec 2026 04:25:36 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "source": "china_openalex_works",
+        "url": "https://doi.org/10.5281/zenodo.23754951",
+        "title_untrusted": "Data for dual- modified liposome",
+        "claimed_publication_date": "2027-12-01",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.00001",
+        "title_untrusted": "A Current Sheet With Reconnection Signatures at a Magnetosheath Jet-Driven Bow Wave",
+        "claimed_publication_date": "Wed, 02 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/Ahmed-fraz140/FIPDes-Academic-Portfolio",
+        "title_untrusted": "Ahmed-fraz140/FIPDes-Academic-Portfolio",
+        "claimed_publication_date": "2026-12-01T19:56:27Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvpreo",
+        "title_untrusted": "M 1.8 - 54 km NNW of Petersville, Alaska",
+        "claimed_publication_date": "1796209799613",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+        "title_untrusted": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+        "claimed_publication_date": "Tue, 01 Dec 2026 22:25:23 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.00017",
+        "title_untrusted": "Minimal discontinuous SLIP model for asymmetric human running gaits",
+        "claimed_publication_date": "Wed, 02 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472746",
+        "title_untrusted": "M 1.4 - 8 km WNW of Avenal, CA",
+        "claimed_publication_date": "1796209637770",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+        "title_untrusted": "New drug burns fat even on a diet packed with fat and sugar",
+        "claimed_publication_date": "Tue, 01 Dec 2026 07:56:20 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.00024",
+        "title_untrusted": "Multicomponent detection of the 7 September Forbush decrease and its contrast with the preceding geomagnetic disturbance",
+        "claimed_publication_date": "Wed, 02 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvoxpp",
+        "title_untrusted": "M 1.1 - 65 km ENE of Port Alsworth, Alaska",
+        "claimed_publication_date": "1796208437995",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+        "title_untrusted": "Scientists discover how Viagra may help stop cancer from spreading",
+        "claimed_publication_date": "Tue, 01 Dec 2026 05:21:03 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.00038",
+        "title_untrusted": "Online Trigger Studies for ALICE FoCal",
+        "claimed_publication_date": "Wed, 02 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvotvb",
+        "title_untrusted": "M 0.8 - 62 km ENE of Pedro Bay, Alaska",
+        "claimed_publication_date": "1796208173522",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
