@@ -1,0 +1,239 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "47136481350",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-03T15:16:43.378379+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 21,
+    "source_outages": [
+      "mit_technology_review",
+      "un_climate_environment",
+      "arxiv_physics_new_submissions",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines",
+      "world_bank"
+    ],
+    "new_public_links_before_limit": 28,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+        "title_untrusted": "Bond-breaking reactions have a surprising preference for loops",
+        "claimed_publication_date": "Wed, 02 Dec 2026 11:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "source": "nsf_new_discoveries",
+        "url": "https://www.nsf.gov/news/podcast-lasers-so-powerful-we-cant-measure-them",
+        "title_untrusted": "Podcast: Lasers so powerful we can't measure them",
+        "claimed_publication_date": "Thu, 03 Dec 2026 08:17:29 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03931-1",
+        "title_untrusted": "Cracked: researchers solve the paradox of eggshells’ strength",
+        "claimed_publication_date": "2026-12-02",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.02471",
+        "title_untrusted": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+        "claimed_publication_date": "Thu, 03 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/lamia23tasnim/lamia23tasnim",
+        "title_untrusted": "lamia23tasnim/lamia23tasnim",
+        "claimed_publication_date": "2026-12-03T12:18:15Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxtkse",
+        "title_untrusted": "M 1.5 - 9 km ENE of Fox, Alaska",
+        "claimed_publication_date": "1796310096771",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "universities",
+        "publisher": "Harvard Gazette",
+        "source": "harvard_research",
+        "url": "https://news.harvard.edu/gazette/story/2026/12/who-dunnit/",
+        "title_untrusted": "Who dunnit?",
+        "claimed_publication_date": "Wed, 02 Dec 2026 16:45:18 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "source": "nsf_new_discoveries",
+        "url": "https://www.nsf.gov/news/nsf-statement-advancing-thirty-meter-telescope-final-design",
+        "title_untrusted": "NSF statement on advancing the Thirty-Meter Telescope to the Final Design Phase",
+        "claimed_publication_date": "Wed, 02 Dec 2026 17:00:06 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03903-5",
+        "title_untrusted": "‘Ghost’ ships revealed by microphone-toting seabirds",
+        "claimed_publication_date": "2026-12-02",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.02533",
+        "title_untrusted": "A possible path towards intelligence",
+        "claimed_publication_date": "Thu, 03 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473151",
+        "title_untrusted": "M 3.3 - 43 km W of Petrolia, CA",
+        "claimed_publication_date": "1796309854100",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+        "title_untrusted": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+        "claimed_publication_date": "Wed, 02 Dec 2026 22:23:42 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03524-y",
+        "title_untrusted": "Second light",
+        "claimed_publication_date": "2026-12-02",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.02538",
+        "title_untrusted": "Language models as blind estimators of real-world health data",
+        "claimed_publication_date": "Thu, 03 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxsoxy",
+        "title_untrusted": "M 1.6 - 113 km WNW of Yakutat, Alaska",
+        "claimed_publication_date": "1796308589360",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+        "title_untrusted": "This popular fermented food could help flush nanoplastics from your body",
+        "claimed_publication_date": "Thu, 03 Dec 2026 05:34:09 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03616-9",
+        "title_untrusted": "Inverted shock waves turn gas physics upside down",
+        "claimed_publication_date": "2026-12-02",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.02543",
+        "title_untrusted": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+        "claimed_publication_date": "Thu, 03 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxruqc",
+        "title_untrusted": "M 1.1 - 66 km NNW of Karluk, Alaska",
+        "claimed_publication_date": "1796307184501",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
