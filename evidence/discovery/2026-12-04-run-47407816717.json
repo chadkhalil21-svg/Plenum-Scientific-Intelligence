@@ -1,0 +1,1660 @@
+{
+  "schema": "plenum-public-cross-domain-observatory-v1",
+  "run_id": "47407816717",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "snapshot": {
+    "schema": "plenum-cross-domain-research-pulse-v1",
+    "topic": "scientific discovery and engineering",
+    "observed_at_utc": "2026-12-04T19:23:43.854430+00:00",
+    "journal_selection_strategy": "rotating_six_of_twenty",
+    "journal_coverage_in_this_run": [
+      "ACS Nano",
+      "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "ACM Transactions on Graphics",
+      "Design Studies",
+      "Music Perception",
+      "The Journal of Creative Behavior"
+    ],
+    "providers": [
+      {
+        "provider": "crossref:ACS Nano",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "ACS Nano",
+            "title": "Mitochondrial\nATP/Redox Nanoengine Restores Cochlear\nRedox Homeostasis to Counteract Noise-Induced Hearing Loss via Bioenergetic\nRescue",
+            "doi": "https://doi.org/10.1021/acsnano.6c08315",
+            "url": "https://doi.org/10.1021/acsnano.6c08315",
+            "published": "2026-12-04",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "ACS Nano",
+            "title": "Metabolic\nCollapse Gates Hypoxia-Tolerant Type I-Dominant\nPhotodynamic Pyroptosis for Systemic Antitumor Immunity",
+            "doi": "https://doi.org/10.1021/acsnano.6c14126",
+            "url": "https://doi.org/10.1021/acsnano.6c14126",
+            "published": "2026-12-04",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "ACS Nano",
+            "title": "Reversible Site-Selective\nEditing of Atomically Precise\nAu6 Nanoclusters through Controlled Oxidative Addition/Reductive\nElimination",
+            "doi": "https://doi.org/10.1021/acsnano.6c11276",
+            "url": "https://doi.org/10.1021/acsnano.6c11276",
+            "published": "2026-12-04",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "crossref:IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "title": "Explainable Diffusion Model for Aperture-Flexible 3D Quantitative Electromagnetic Imaging",
+            "doi": "https://doi.org/10.1109/tpami.2026.3729856",
+            "url": "https://doi.org/10.1109/tpami.2026.3729856",
+            "published": "2026-12-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "title": "Latent Textual Space: Pivot for Scaling Customized Text-to-Image and Video Generation",
+            "doi": "https://doi.org/10.1109/tpami.2026.3729919",
+            "url": "https://doi.org/10.1109/tpami.2026.3729919",
+            "published": "2026-12-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+            "title": "Toward Unified Neurosymbolic Reasoning on Knowledge Graphs",
+            "doi": "https://doi.org/10.1109/tpami.2026.3729969",
+            "url": "https://doi.org/10.1109/tpami.2026.3729969",
+            "published": "2026-12-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "crossref:ACM Transactions on Graphics",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "crossref:Design Studies",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "crossref:Music Perception",
+        "status": "retrieved_metadata",
+        "records": [],
+        "count": 0
+      },
+      {
+        "provider": "crossref:The Journal of Creative Behavior",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "crossref:topic",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Journal of Advances in Environmental Health Research",
+            "title": "A Simplified Approach to Evaluate Retinal Blue Light Hazard Using the Correlated Color Temperature of LED Light Sources",
+            "doi": "https://doi.org/10.32598/jaehr.9.4.1226",
+            "url": "https://doi.org/10.32598/jaehr.9.4.1226",
+            "published": "2121-10-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Journal of Advances in Environmental Health Research",
+            "title": "Studying the Effluent Quality of Enhanced Modified Ludzack Ettinger-oxic Settling Anaerobic Process (E-MLE-OSA) for Treating Real Municipal Wastewater",
+            "doi": "https://doi.org/10.32598/jaehr.9.4.1243",
+            "url": "https://doi.org/10.32598/jaehr.9.4.1243",
+            "published": "2121-10-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Journal of Advances in Environmental Health Research",
+            "title": "Investigation and Optimization of Air Pollution Risk by a Multi-criteria Decision Making Method Using Fuzzy TOPSIS: A Case Study of Construction Workers",
+            "doi": "https://doi.org/10.32598/jaehr.9.4.1229",
+            "url": "https://doi.org/10.32598/jaehr.9.4.1229",
+            "published": "2121-10-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "biorxiv",
+        "status": "retrieved_metadata",
+        "records": [],
+        "count": 0
+      },
+      {
+        "provider": "medrxiv",
+        "status": "retrieved_metadata",
+        "records": [],
+        "count": 0
+      },
+      {
+        "provider": "MIT News",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "How working toward climate goals might affect housing affordability",
+            "url": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
+            "published": "Thu, 03 Dec 2026 17:10:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Could AI be used to predict pregnancy complications?",
+            "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+            "published": "Thu, 03 Dec 2026 17:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Exploring the “quality of life” factor in drug development",
+            "url": "https://news.mit.edu/2026/thea-appelbaum-licht-quality-life-drug-development-1203",
+            "published": "Thu, 03 Dec 2026 00:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
+            "url": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202",
+            "published": "Wed, 02 Dec 2026 14:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Bond-breaking reactions have a surprising preference for loops",
+            "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+            "published": "Wed, 02 Dec 2026 11:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 5
+      },
+      {
+        "provider": "NASA Updates",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "NASA Updates",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Artemis III Crew Inspects Orion",
+            "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+            "published": "Fri, 04 Dec 2026 17:19:39 +0000",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NASA Updates",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "NASA, Italy to Provide Update on Moon Base Plans",
+            "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+            "published": "Fri, 04 Dec 2026 15:22:27 +0000",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NASA Updates",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+            "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+            "published": "Fri, 04 Dec 2026 15:01:22 +0000",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "Stanford News",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "NIH News",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "NIH News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "NIH study finds exposure to fine particulate matter from wildfires may be associated with breast cancer risk",
+            "url": "https://www.nih.gov/news-events/news-releases/nih-study-finds-exposure-fine-particulate-matter-wildfires-may-be-associated-breast-cancer-risk",
+            "published": "Fri, 12/04/2026 - 09:00\n",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NIH News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Patient-derived cancer models mirror drug response rates in human clinical trials",
+            "url": "https://www.nih.gov/news-events/news-releases/patient-derived-cancer-models-mirror-drug-response-rates-human-clinical-trials",
+            "published": "Fri, 12/04/2026 - 08:30\n",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NIH News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "NIH diagnostics accelerator enables first-ever FDA authorization for a point-of-care test for active syphilis",
+            "url": "https://www.nih.gov/news-events/news-releases/nih-diagnostics-accelerator-enables-first-ever-fda-authorization-point-care-test-active-syphilis",
+            "published": "Tue, 11/24/2026 - 10:00\n",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NIH News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Large NIH-supported study identifies key underlying pathways in endometriosis",
+            "url": "https://www.nih.gov/news-events/news-releases/large-nih-supported-study-identifies-key-underlying-pathways-endometriosis",
+            "published": "Fri, 11/20/2026 - 08:00\n",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NIH News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "NIH research team lays groundwork for new treatment of Niemann-Pick Type C in infants",
+            "url": "https://www.nih.gov/news-events/news-releases/nih-research-team-lays-groundwork-new-treatment-niemann-pick-type-c-infants",
+            "published": "Tue, 11/17/2026 - 16:49\n",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 5
+      },
+      {
+        "provider": "Nature Journal",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+            "url": "https://www.nature.com/articles/s41586-026-11503-6",
+            "published": "2026-12-04",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "What’s going on with AI and Internet encryption?",
+            "url": "https://www.nature.com/articles/d41586-026-03989-x",
+            "published": "2026-12-04",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "A rare runaway pulsar hurtles away from home",
+            "url": "https://www.nature.com/articles/d41586-026-03915-1",
+            "published": "2026-12-04",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Why AI alone can’t end language inequality in science",
+            "url": "https://www.nature.com/articles/d41586-026-03959-3",
+            "published": "2026-12-04",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "What the world’s biggest AI research conference reveals about the future of the field",
+            "url": "https://www.nature.com/articles/d41586-026-02726-8",
+            "published": "2026-12-04",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 5
+      },
+      {
+        "provider": "ScienceDaily Research",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+            "published": "Thu, 03 Dec 2026 14:37:21 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+            "published": "Wed, 02 Dec 2026 22:23:42 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "This popular fermented food could help flush nanoplastics from your body",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+            "published": "Thu, 03 Dec 2026 05:34:09 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+            "published": "Fri, 04 Dec 2026 02:36:17 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+            "published": "Wed, 02 Dec 2026 04:02:11 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+            "published": "Tue, 01 Dec 2026 22:25:23 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "New drug burns fat even on a diet packed with fat and sugar",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+            "published": "Tue, 01 Dec 2026 07:56:20 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "A common vitamin could help fight fatty liver disease at its roots",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+            "published": "Wed, 02 Dec 2026 05:58:12 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
+            "published": "Thu, 03 Dec 2026 00:41:43 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+            "published": "Thu, 03 Dec 2026 23:21:49 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+            "published": "Thu, 03 Dec 2026 04:34:08 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists discover how Viagra may help stop cancer from spreading",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+            "published": "Tue, 01 Dec 2026 05:21:03 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "A star exploded nearly 850 years ago but somehow survived",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+            "published": "Tue, 01 Dec 2026 08:26:31 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "600 years of collective happiness research points to one surprisingly simple secret",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+            "published": "Mon, 30 Nov 2026 07:25:06 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "A nutrient found in red meat and fitness supplements may fuel inflammation",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
+            "published": "Thu, 03 Dec 2026 05:50:49 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+            "published": "Mon, 30 Nov 2026 06:56:34 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+            "published": "Mon, 30 Nov 2026 05:59:10 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "A single injection could help stop osteoarthritis in its tracks",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+            "published": "Mon, 30 Nov 2026 05:26:24 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "This ancient herbal remedy could make it easier to drink less alcohol",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+            "published": "Fri, 04 Dec 2026 02:33:12 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+            "published": "Mon, 30 Nov 2026 07:34:53 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "This bullet-stopping metal foam could make cars dramatically safer",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+            "published": "Mon, 30 Nov 2026 07:45:40 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "This tiny Italian village may hold the secrets to living to 100",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129061056.htm",
+            "published": "Thu, 03 Dec 2026 04:07:30 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Low vitamin D levels may be costing you sleep every night",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+            "published": "Wed, 02 Dec 2026 19:43:46 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+            "published": "Thu, 03 Dec 2026 09:58:39 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Galileo may have built a remarkable telescope that history forgot",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+            "published": "Wed, 02 Dec 2026 20:50:52 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+            "published": "Wed, 02 Dec 2026 07:40:02 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+            "published": "Wed, 02 Dec 2026 07:58:22 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
+            "published": "Tue, 01 Dec 2026 23:37:55 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+            "published": "Thu, 03 Dec 2026 22:19:50 EST",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "ScienceDaily Research",
+            "tier": "secondary_science_news_not_primary_research",
+            "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+            "published": "Thu, 03 Dec 2026 05:22:30 EST",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 30
+      },
+      {
+        "provider": "youtube-nasa",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "The Europa Concept (Full Documentary)",
+            "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
+            "video_id": "Lbnb_HZP9io",
+            "published": "2026-12-03T20:59:53+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+            "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4",
+            "video_id": "sdqmf-ZuWJ4",
+            "published": "2026-12-01T22:03:24+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
+            "url": "https://www.youtube.com/watch?v=OcSLIfTf4uY",
+            "video_id": "OcSLIfTf4uY",
+            "published": "2026-12-01T08:06:31+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "NASA's Northrop Grumman Commercial Resupply Services 25 Launch",
+            "url": "https://www.youtube.com/watch?v=p60kliiJUTs",
+            "video_id": "p60kliiJUTs",
+            "published": "2026-11-29T16:18:14+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "Progress 97 Cargo Ship Docking",
+            "url": "https://www.youtube.com/watch?v=nCJQZHBkSsU",
+            "video_id": "nCJQZHBkSsU",
+            "published": "2026-11-26T12:19:12+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "Progress 97 Cargo Ship Launch",
+            "url": "https://www.youtube.com/watch?v=LwQMevphh10",
+            "video_id": "LwQMevphh10",
+            "published": "2026-11-24T10:34:48+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "2026 Thanksgiving Message from the International Space Station",
+            "url": "https://www.youtube.com/watch?v=TQUqnOtUC_M",
+            "video_id": "TQUqnOtUC_M",
+            "published": "2026-11-23T19:01:03+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "The Europa Concept (Official NASA+ Trailer)",
+            "url": "https://www.youtube.com/watch?v=224QFgY9PTM",
+            "video_id": "224QFgY9PTM",
+            "published": "2026-11-23T16:20:05+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          }
+        ],
+        "count": 8
+      }
+    ],
+    "records": [
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "ACS Nano",
+        "title": "Mitochondrial\nATP/Redox Nanoengine Restores Cochlear\nRedox Homeostasis to Counteract Noise-Induced Hearing Loss via Bioenergetic\nRescue",
+        "doi": "https://doi.org/10.1021/acsnano.6c08315",
+        "url": "https://doi.org/10.1021/acsnano.6c08315",
+        "published": "2026-12-04",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "ACS Nano",
+        "title": "Metabolic\nCollapse Gates Hypoxia-Tolerant Type I-Dominant\nPhotodynamic Pyroptosis for Systemic Antitumor Immunity",
+        "doi": "https://doi.org/10.1021/acsnano.6c14126",
+        "url": "https://doi.org/10.1021/acsnano.6c14126",
+        "published": "2026-12-04",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "ACS Nano",
+        "title": "Reversible Site-Selective\nEditing of Atomically Precise\nAu6 Nanoclusters through Controlled Oxidative Addition/Reductive\nElimination",
+        "doi": "https://doi.org/10.1021/acsnano.6c11276",
+        "url": "https://doi.org/10.1021/acsnano.6c11276",
+        "published": "2026-12-04",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "title": "Explainable Diffusion Model for Aperture-Flexible 3D Quantitative Electromagnetic Imaging",
+        "doi": "https://doi.org/10.1109/tpami.2026.3729856",
+        "url": "https://doi.org/10.1109/tpami.2026.3729856",
+        "published": "2026-12-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "title": "Latent Textual Space: Pivot for Scaling Customized Text-to-Image and Video Generation",
+        "doi": "https://doi.org/10.1109/tpami.2026.3729919",
+        "url": "https://doi.org/10.1109/tpami.2026.3729919",
+        "published": "2026-12-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "title": "Toward Unified Neurosymbolic Reasoning on Knowledge Graphs",
+        "doi": "https://doi.org/10.1109/tpami.2026.3729969",
+        "url": "https://doi.org/10.1109/tpami.2026.3729969",
+        "published": "2026-12-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Journal of Advances in Environmental Health Research",
+        "title": "A Simplified Approach to Evaluate Retinal Blue Light Hazard Using the Correlated Color Temperature of LED Light Sources",
+        "doi": "https://doi.org/10.32598/jaehr.9.4.1226",
+        "url": "https://doi.org/10.32598/jaehr.9.4.1226",
+        "published": "2121-10-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Journal of Advances in Environmental Health Research",
+        "title": "Studying the Effluent Quality of Enhanced Modified Ludzack Ettinger-oxic Settling Anaerobic Process (E-MLE-OSA) for Treating Real Municipal Wastewater",
+        "doi": "https://doi.org/10.32598/jaehr.9.4.1243",
+        "url": "https://doi.org/10.32598/jaehr.9.4.1243",
+        "published": "2121-10-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Journal of Advances in Environmental Health Research",
+        "title": "Investigation and Optimization of Air Pollution Risk by a Multi-criteria Decision Making Method Using Fuzzy TOPSIS: A Case Study of Construction Workers",
+        "doi": "https://doi.org/10.32598/jaehr.9.4.1229",
+        "url": "https://doi.org/10.32598/jaehr.9.4.1229",
+        "published": "2121-10-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "How working toward climate goals might affect housing affordability",
+        "url": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
+        "published": "Thu, 03 Dec 2026 17:10:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Could AI be used to predict pregnancy complications?",
+        "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+        "published": "Thu, 03 Dec 2026 17:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Exploring the “quality of life” factor in drug development",
+        "url": "https://news.mit.edu/2026/thea-appelbaum-licht-quality-life-drug-development-1203",
+        "published": "Thu, 03 Dec 2026 00:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
+        "url": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202",
+        "published": "Wed, 02 Dec 2026 14:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Bond-breaking reactions have a surprising preference for loops",
+        "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+        "published": "Wed, 02 Dec 2026 11:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Artemis III Crew Inspects Orion",
+        "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+        "published": "Fri, 04 Dec 2026 17:19:39 +0000",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "NASA, Italy to Provide Update on Moon Base Plans",
+        "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+        "published": "Fri, 04 Dec 2026 15:22:27 +0000",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+        "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+        "published": "Fri, 04 Dec 2026 15:01:22 +0000",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "NIH study finds exposure to fine particulate matter from wildfires may be associated with breast cancer risk",
+        "url": "https://www.nih.gov/news-events/news-releases/nih-study-finds-exposure-fine-particulate-matter-wildfires-may-be-associated-breast-cancer-risk",
+        "published": "Fri, 12/04/2026 - 09:00\n",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Patient-derived cancer models mirror drug response rates in human clinical trials",
+        "url": "https://www.nih.gov/news-events/news-releases/patient-derived-cancer-models-mirror-drug-response-rates-human-clinical-trials",
+        "published": "Fri, 12/04/2026 - 08:30\n",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "NIH diagnostics accelerator enables first-ever FDA authorization for a point-of-care test for active syphilis",
+        "url": "https://www.nih.gov/news-events/news-releases/nih-diagnostics-accelerator-enables-first-ever-fda-authorization-point-care-test-active-syphilis",
+        "published": "Tue, 11/24/2026 - 10:00\n",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Large NIH-supported study identifies key underlying pathways in endometriosis",
+        "url": "https://www.nih.gov/news-events/news-releases/large-nih-supported-study-identifies-key-underlying-pathways-endometriosis",
+        "published": "Fri, 11/20/2026 - 08:00\n",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "NIH research team lays groundwork for new treatment of Niemann-Pick Type C in infants",
+        "url": "https://www.nih.gov/news-events/news-releases/nih-research-team-lays-groundwork-new-treatment-niemann-pick-type-c-infants",
+        "published": "Tue, 11/17/2026 - 16:49\n",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+        "url": "https://www.nature.com/articles/s41586-026-11503-6",
+        "published": "2026-12-04",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "What’s going on with AI and Internet encryption?",
+        "url": "https://www.nature.com/articles/d41586-026-03989-x",
+        "published": "2026-12-04",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "A rare runaway pulsar hurtles away from home",
+        "url": "https://www.nature.com/articles/d41586-026-03915-1",
+        "published": "2026-12-04",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Why AI alone can’t end language inequality in science",
+        "url": "https://www.nature.com/articles/d41586-026-03959-3",
+        "published": "2026-12-04",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "What the world’s biggest AI research conference reveals about the future of the field",
+        "url": "https://www.nature.com/articles/d41586-026-02726-8",
+        "published": "2026-12-04",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+        "published": "Thu, 03 Dec 2026 14:37:21 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+        "published": "Wed, 02 Dec 2026 22:23:42 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "This popular fermented food could help flush nanoplastics from your body",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+        "published": "Thu, 03 Dec 2026 05:34:09 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+        "published": "Fri, 04 Dec 2026 02:36:17 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+        "published": "Wed, 02 Dec 2026 04:02:11 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+        "published": "Tue, 01 Dec 2026 22:25:23 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "New drug burns fat even on a diet packed with fat and sugar",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+        "published": "Tue, 01 Dec 2026 07:56:20 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "A common vitamin could help fight fatty liver disease at its roots",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+        "published": "Wed, 02 Dec 2026 05:58:12 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
+        "published": "Thu, 03 Dec 2026 00:41:43 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+        "published": "Thu, 03 Dec 2026 23:21:49 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+        "published": "Thu, 03 Dec 2026 04:34:08 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists discover how Viagra may help stop cancer from spreading",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+        "published": "Tue, 01 Dec 2026 05:21:03 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "A star exploded nearly 850 years ago but somehow survived",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+        "published": "Tue, 01 Dec 2026 08:26:31 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "600 years of collective happiness research points to one surprisingly simple secret",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+        "published": "Mon, 30 Nov 2026 07:25:06 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "A nutrient found in red meat and fitness supplements may fuel inflammation",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
+        "published": "Thu, 03 Dec 2026 05:50:49 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Vitamin B12 may be far more important for healthy aging than we thought",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+        "published": "Mon, 30 Nov 2026 06:56:34 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+        "published": "Mon, 30 Nov 2026 05:59:10 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "A single injection could help stop osteoarthritis in its tracks",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+        "published": "Mon, 30 Nov 2026 05:26:24 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "This ancient herbal remedy could make it easier to drink less alcohol",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+        "published": "Fri, 04 Dec 2026 02:33:12 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+        "published": "Mon, 30 Nov 2026 07:34:53 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "This bullet-stopping metal foam could make cars dramatically safer",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+        "published": "Mon, 30 Nov 2026 07:45:40 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "This tiny Italian village may hold the secrets to living to 100",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061056.htm",
+        "published": "Thu, 03 Dec 2026 04:07:30 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Low vitamin D levels may be costing you sleep every night",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+        "published": "Wed, 02 Dec 2026 19:43:46 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+        "published": "Thu, 03 Dec 2026 09:58:39 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Galileo may have built a remarkable telescope that history forgot",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+        "published": "Wed, 02 Dec 2026 20:50:52 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+        "published": "Wed, 02 Dec 2026 07:40:02 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+        "published": "Wed, 02 Dec 2026 07:58:22 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
+        "published": "Tue, 01 Dec 2026 23:37:55 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+        "published": "Thu, 03 Dec 2026 22:19:50 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+        "published": "Thu, 03 Dec 2026 05:22:30 EST",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "The Europa Concept (Full Documentary)",
+        "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
+        "video_id": "Lbnb_HZP9io",
+        "published": "2026-12-03T20:59:53+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+        "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4",
+        "video_id": "sdqmf-ZuWJ4",
+        "published": "2026-12-01T22:03:24+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
+        "url": "https://www.youtube.com/watch?v=OcSLIfTf4uY",
+        "video_id": "OcSLIfTf4uY",
+        "published": "2026-12-01T08:06:31+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "NASA's Northrop Grumman Commercial Resupply Services 25 Launch",
+        "url": "https://www.youtube.com/watch?v=p60kliiJUTs",
+        "video_id": "p60kliiJUTs",
+        "published": "2026-11-29T16:18:14+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "Progress 97 Cargo Ship Docking",
+        "url": "https://www.youtube.com/watch?v=nCJQZHBkSsU",
+        "video_id": "nCJQZHBkSsU",
+        "published": "2026-11-26T12:19:12+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "Progress 97 Cargo Ship Launch",
+        "url": "https://www.youtube.com/watch?v=LwQMevphh10",
+        "video_id": "LwQMevphh10",
+        "published": "2026-11-24T10:34:48+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "2026 Thanksgiving Message from the International Space Station",
+        "url": "https://www.youtube.com/watch?v=TQUqnOtUC_M",
+        "video_id": "TQUqnOtUC_M",
+        "published": "2026-11-23T19:01:03+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "The Europa Concept (Official NASA+ Trailer)",
+        "url": "https://www.youtube.com/watch?v=224QFgY9PTM",
+        "video_id": "224QFgY9PTM",
+        "published": "2026-11-23T16:20:05+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      }
+    ],
+    "distinct_records": 65,
+    "sources_unavailable": [
+      "crossref:ACM Transactions on Graphics",
+      "crossref:Design Studies",
+      "crossref:The Journal of Creative Behavior",
+      "Stanford News"
+    ],
+    "peer_review_verified": false,
+    "breakthroughs_independently_confirmed": false,
+    "all_science_journals_covered": false,
+    "cross_journal_topic_query_enabled": true,
+    "copyrighted_works_downloaded": false,
+    "video_transcripts_downloaded": false,
+    "external_actions_performed": false,
+    "limitations": [
+      "Research metadata and institutional announcements are not scientific truth.",
+      "Journal indexing varies; date of publication may differ from deposit date.",
+      "Preprints are not peer-reviewed; institutional statements are not independent evidence.",
+      "A six-of-twenty rotating sample is not comprehensive worldwide surveillance.",
+      "Video listings are not transcripts or scientific assessments."
+    ]
+  },
+  "delta_from_public_memory": {
+    "schema": "plenum-research-new-to-archive-v1",
+    "current_report_time": "2026-12-04T19:23:43.854430+00:00",
+    "prior_archive_files_scanned": 32,
+    "prior_records_scanned": 1858,
+    "rejected_or_unreadable_archives": 0,
+    "new_to_this_archive": 22,
+    "previously_seen_in_this_archive": 43,
+    "items_first_observed_by_plenum": [
+      {
+        "title": "Mitochondrial\nATP/Redox Nanoengine Restores Cochlear\nRedox Homeostasis to Counteract Noise-Induced Hearing Loss via Bioenergetic\nRescue",
+        "url": "https://doi.org/10.1021/acsnano.6c08315",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-04",
+        "record_id_sha256": "44659d1287a640615f06423823ffd431d81162a2fea5c9a5c8437b007c1107a4",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Metabolic\nCollapse Gates Hypoxia-Tolerant Type I-Dominant\nPhotodynamic Pyroptosis for Systemic Antitumor Immunity",
+        "url": "https://doi.org/10.1021/acsnano.6c14126",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-04",
+        "record_id_sha256": "9dc239e0dc6dd1ba02defef5771445aa3ac7e0a52cdfcfbc03a0283c9dbfd9bd",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Reversible Site-Selective\nEditing of Atomically Precise\nAu6 Nanoclusters through Controlled Oxidative Addition/Reductive\nElimination",
+        "url": "https://doi.org/10.1021/acsnano.6c11276",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-04",
+        "record_id_sha256": "7319b0a212ef9abae5d842a810124cb1b6b9372945cb3a23ef5b141bd16091ef",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "How working toward climate goals might affect housing affordability",
+        "url": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Thu, 03 Dec 2026 17:10:00 -0500",
+        "record_id_sha256": "bca7e7b1379deac32264ec1a80574d5c92101ce0fefd9c04d8c19db21a7fb9c5",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Could AI be used to predict pregnancy complications?",
+        "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Thu, 03 Dec 2026 17:00:00 -0500",
+        "record_id_sha256": "12d55e7e931a1f396931bb60ea001f3a826f695951741b9050c35d91c32297e8",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Artemis III Crew Inspects Orion",
+        "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Fri, 04 Dec 2026 17:19:39 +0000",
+        "record_id_sha256": "2da4d431d11f709959d566c8082748a1b123eb891b55488d819350c100ecb0a8",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "NASA, Italy to Provide Update on Moon Base Plans",
+        "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Fri, 04 Dec 2026 15:22:27 +0000",
+        "record_id_sha256": "eee241915d7ac03e39f930461db2bf858d9ba3b733ed4fbc82cb1b6c5b99759a",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+        "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Fri, 04 Dec 2026 15:01:22 +0000",
+        "record_id_sha256": "2f9e04fa91602b943617387683226425588990e9acd4c637e4d3fb0689344d3c",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "NIH study finds exposure to fine particulate matter from wildfires may be associated with breast cancer risk",
+        "url": "https://www.nih.gov/news-events/news-releases/nih-study-finds-exposure-fine-particulate-matter-wildfires-may-be-associated-breast-cancer-risk",
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Fri, 12/04/2026 - 09:00\n",
+        "record_id_sha256": "50a5e568d48903fd82063a774710daf8dbda8688f908ffb64441cf38363e62d7",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Patient-derived cancer models mirror drug response rates in human clinical trials",
+        "url": "https://www.nih.gov/news-events/news-releases/patient-derived-cancer-models-mirror-drug-response-rates-human-clinical-trials",
+        "source": "NIH News",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Fri, 12/04/2026 - 08:30\n",
+        "record_id_sha256": "8ae4f889b542932be28e9085ecef5c8356642e116d6394af5869b46ab0cdd399",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+        "url": "https://www.nature.com/articles/s41586-026-11503-6",
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "published": "2026-12-04",
+        "record_id_sha256": "70701ddc3cf33f411e7d6cf0e386c256c28c138f6f49b6e5684e6144e3ad2d96",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "What’s going on with AI and Internet encryption?",
+        "url": "https://www.nature.com/articles/d41586-026-03989-x",
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "published": "2026-12-04",
+        "record_id_sha256": "59781abffc332f7d11dee408063b3553a3af57f20f8353eae993f4ea2fad260b",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "A rare runaway pulsar hurtles away from home",
+        "url": "https://www.nature.com/articles/d41586-026-03915-1",
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "published": "2026-12-04",
+        "record_id_sha256": "63b7243468fea63ebc837ad795f28bc5614b7e0888bf7dc07d291604865803a4",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Why AI alone can’t end language inequality in science",
+        "url": "https://www.nature.com/articles/d41586-026-03959-3",
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "published": "2026-12-04",
+        "record_id_sha256": "03a0a092e1cb76eb2436d0282efc7acd6924dce96bca39c5ca207ce2e320f59e",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "What the world’s biggest AI research conference reveals about the future of the field",
+        "url": "https://www.nature.com/articles/d41586-026-02726-8",
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "published": "2026-12-04",
+        "record_id_sha256": "91f7b01e8563b0088ca157aeea998324e23cdfa7c109e7b513670c32a60d99ae",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Thu, 03 Dec 2026 14:37:21 EST",
+        "record_id_sha256": "ead0aba9bf99968f25b85bc3961a807da9ea097f4d89207846902d5280198d39",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Fri, 04 Dec 2026 02:36:17 EST",
+        "record_id_sha256": "09deec568ebcd9595d6f8139fee763805cbe85ee1f4ee6a465d44b67f52c5fb8",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Thu, 03 Dec 2026 23:21:49 EST",
+        "record_id_sha256": "ab5c5360c48d0d0eea636f9e4f51539f76e45a4ab74e0c93250b085d1cd795f6",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "This ancient herbal remedy could make it easier to drink less alcohol",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Fri, 04 Dec 2026 02:33:12 EST",
+        "record_id_sha256": "07960e129ed3c7e1e824062467f6a061f64321e88191be8b5892cae926bd8a2f",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Thu, 03 Dec 2026 09:58:39 EST",
+        "record_id_sha256": "a32a8abcf77a80256420cc9e072b78533c74ba43e38875ba3dd71737cb1fc62e",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+        "source": "ScienceDaily Research",
+        "tier": "secondary_science_news_not_primary_research",
+        "published": "Thu, 03 Dec 2026 22:19:50 EST",
+        "record_id_sha256": "c1258f75d9b1388322d22a0a2a91ccb2a272dcc9b05609731d0f9288a7a25cc1",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "The Europa Concept (Full Documentary)",
+        "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io",
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "published": "2026-12-03T20:59:53+00:00",
+        "record_id_sha256": "dc8c62159c1be107aa06bf75f6dc689bf910b5143dbee4d50a9bba8ab1574402",
+        "breakthrough_verified": false
+      }
+    ],
+    "novel_to_world_or_independent_science": false,
+    "new_patentable_discoveries": false,
+    "next_step": "Read primary papers, inspect methods, compare replication and check retractions"
+  },
+  "interdisciplinary_inspiration": {
+    "schema": "plenum-source-linked-serendipity-v1",
+    "source_snapshot_time": "2026-12-04T19:23:43.854430+00:00",
+    "idea_count": 8,
+    "ideas": [
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "architecture",
+        "possible_application": "parametric facades and controllable natural lighting",
+        "research_title": "Mitochondrial\nATP/Redox Nanoengine Restores Cochlear\nRedox Homeostasis to Counteract Noise-Induced Hearing Loss via Bioenergetic\nRescue",
+        "reference_url": "https://doi.org/10.1021/acsnano.6c08315",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "44659d1287a640615f06423823ffd431d81162a2fea5c9a5c8437b007c1107a4",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to parametric facades and controllable natural lighting? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "music",
+        "possible_application": "original rhythm and timbre as representations of measured data",
+        "research_title": "Metabolic\nCollapse Gates Hypoxia-Tolerant Type I-Dominant\nPhotodynamic Pyroptosis for Systemic Antitumor Immunity",
+        "reference_url": "https://doi.org/10.1021/acsnano.6c14126",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "9dc239e0dc6dd1ba02defef5771445aa3ac7e0a52cdfcfbc03a0283c9dbfd9bd",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to original rhythm and timbre as representations of measured data? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "visual art",
+        "possible_application": "interpretable geometric forms and public scientific education",
+        "research_title": "Reversible Site-Selective\nEditing of Atomically Precise\nAu6 Nanoclusters through Controlled Oxidative Addition/Reductive\nElimination",
+        "reference_url": "https://doi.org/10.1021/acsnano.6c11276",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "7319b0a212ef9abae5d842a810124cb1b6b9372945cb3a23ef5b141bd16091ef",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to interpretable geometric forms and public scientific education? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "product design",
+        "possible_application": "manufacturable low-waste human-centered objects",
+        "research_title": "Explainable Diffusion Model for Aperture-Flexible 3D Quantitative Electromagnetic Imaging",
+        "reference_url": "https://doi.org/10.1109/tpami.2026.3729856",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "52417bfe906713797dca88e0530d7f9c46e6b7c0cfe2b1d0b699f5796487cc2d",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to manufacturable low-waste human-centered objects? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "aerospace engineering",
+        "possible_application": "lightweight structures and validated constraints",
+        "research_title": "Latent Textual Space: Pivot for Scaling Customized Text-to-Image and Video Generation",
+        "reference_url": "https://doi.org/10.1109/tpami.2026.3729919",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "7ddaaf7274d16689522c77595e323e43669e20f3f4989b8696cb161692bd4324",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to lightweight structures and validated constraints? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "agriculture",
+        "possible_application": "low-cost nutrient and environmental sensor systems",
+        "research_title": "Toward Unified Neurosymbolic Reasoning on Knowledge Graphs",
+        "reference_url": "https://doi.org/10.1109/tpami.2026.3729969",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "c0d8f5a728b63b6f01698b5344d3fb599969b35ff13cedb23f2cb43674a6c207",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to low-cost nutrient and environmental sensor systems? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "fashion and textiles",
+        "possible_application": "recyclable safe materials and functional wearables",
+        "research_title": "A Simplified Approach to Evaluate Retinal Blue Light Hazard Using the Correlated Color Temperature of LED Light Sources",
+        "reference_url": "https://doi.org/10.32598/jaehr.9.4.1226",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "1724840f0a8ce8bf104fff1f6b4f28ddb3e76c455c788364bb385d52e935c7ac",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to recyclable safe materials and functional wearables? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "education and games",
+        "possible_application": "interactive models of experimentally confirmed processes",
+        "research_title": "Studying the Effluent Quality of Enhanced Modified Ludzack Ettinger-oxic Settling Anaerobic Process (E-MLE-OSA) for Treating Real Municipal Wastewater",
+        "reference_url": "https://doi.org/10.32598/jaehr.9.4.1243",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "9ad0bf8dcebfb3abdf7fd0b52d64258403c4efa122991f72bd1223eb6c069359",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to interactive models of experimentally confirmed processes? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      }
+    ],
+    "method": "deterministic_interdisciplinary_prompt_templates",
+    "foundation_model_generated_hypotheses": false,
+    "breakthrough_verified": false,
+    "patentability_verified": false,
+    "copyrighted_paper_contents_copied": false,
+    "next_step": "Use a stronger evaluated reasoning model and independent scientific tools for candidate validation"
+  },
+  "breakthrough_claims_verified": false,
+  "public_metadata_only": true
+}
