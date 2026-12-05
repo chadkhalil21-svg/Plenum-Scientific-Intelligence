@@ -1,0 +1,149 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "47567648150",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-05T20:49:59.364320+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 21,
+    "source_outages": [
+      "mit_technology_review",
+      "un_climate_environment",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 11,
+    "signals": [
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+        "title_untrusted": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+        "claimed_publication_date": "Fri, 04 Dec 2026 13:28:02 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03994-0",
+        "title_untrusted": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+        "claimed_publication_date": "2026-12-05",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/Ashraf-ISM/GeoMatrix",
+        "title_untrusted": "Ashraf-ISM/GeoMatrix",
+        "claimed_publication_date": "2026-12-05T20:36:09Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586008",
+        "title_untrusted": "M 1.3 - 12 km S of Hemet, CA",
+        "claimed_publication_date": "1796502989510",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+        "title_untrusted": "APOD: 2026 December 5 – MESSENGER’s First Day",
+        "claimed_publication_date": "Sat, 05 Dec 2026 05:05:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "source": "china_openalex_works",
+        "url": "https://doi.org/10.17632/tf7m4yrxsh",
+        "title_untrusted": "Soil faunal α-diversity and microbial community composition are associated with home-field advantage in temperate grassland decomposition",
+        "claimed_publication_date": "2027-12-04",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/mirzasheezanbaig-maker/TrustScience-AI",
+        "title_untrusted": "mirzasheezanbaig-maker/TrustScience-AI",
+        "claimed_publication_date": "2026-12-05T17:28:16Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl",
+        "title_untrusted": "M 4.6 - 103 km NNE of Tatsugō, Japan",
+        "claimed_publication_date": "1796502518763",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+        "title_untrusted": "Sols 5091-5096: The Little Camera That Could",
+        "claimed_publication_date": "Sat, 05 Dec 2026 00:20:06 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybvxuq",
+        "title_untrusted": "M 2.6 - 13 km NNE of Susitna North, Alaska",
+        "claimed_publication_date": "1796501714806",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080682",
+        "title_untrusted": "M 2.1 - 11 km ENE of Pāhala, Hawaii",
+        "claimed_publication_date": "1796501604230",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
