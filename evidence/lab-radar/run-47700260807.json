@@ -1,0 +1,117 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "47700260807",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-06T20:52:15.623970+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 20,
+    "source_outages": [
+      "mit_technology_review",
+      "un_climate_environment",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines",
+      "world_bank"
+    ],
+    "new_public_links_before_limit": 8,
+    "signals": [
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+        "title_untrusted": "A hidden and potentially curable cause of high blood pressure may affect millions",
+        "claimed_publication_date": "Sat, 05 Dec 2026 18:50:41 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydtcer",
+        "title_untrusted": "M 1.9 - 3 km W of Houston, Alaska",
+        "claimed_publication_date": "1796590180313",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "design",
+        "publisher": "MIT Architecture",
+        "source": "mit_architecture",
+        "url": "https://news.mit.edu/2026/building-blocks-for-greener-skyline-miana-smith-1118",
+        "title_untrusted": "Building blocks for a greener skyline",
+        "claimed_publication_date": "Wed, 18 Nov 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+        "title_untrusted": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+        "claimed_publication_date": "Sat, 05 Dec 2026 16:29:51 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474586",
+        "title_untrusted": "M 0.2 - 5 km WNW of Cobb, CA",
+        "claimed_publication_date": "1796588984580",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+        "title_untrusted": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+        "claimed_publication_date": "Sun, 06 Dec 2026 05:05:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75081462",
+        "title_untrusted": "M 2.0 - 19 km NNW of Pāhala, Hawaii",
+        "claimed_publication_date": "1796588320630",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474581",
+        "title_untrusted": "M 1.1 - 6 km NNW of The Geysers, CA",
+        "claimed_publication_date": "1796588050430",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
