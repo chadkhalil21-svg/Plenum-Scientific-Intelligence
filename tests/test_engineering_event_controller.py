@@ -22,6 +22,30 @@ class EngineeringGateTests(unittest.TestCase):
                         {"name": "Install dependencies", "conclusion": "skipped"},
                         {"name": "Test", "conclusion": "skipped"}]}
 
+    def test_public_klu_candidate_is_exactly_registered(self):
+        branch, workflow, job = c.REGISTERED[1117]
+        self.assertEqual(branch, "public-ngspice42-klu-runtime")
+        self.assertEqual(workflow, "Prometheus | Public KLU circuit simulator runtime")
+        self.assertEqual(job, "build-and-test")
+        pr = {"number":1117,"state":"open","user":{"login":c.OWNER},
+              "head":{"ref":branch,"sha":"b"*40,"repo":{"full_name":c.REPO}},
+              "base":{"ref":"main","repo":{"full_name":c.REPO}}}
+        self.assertTrue(c.authorized_pr(pr,1117))
+        run = {"id":123,"name":workflow,"event":"pull_request","head_branch":branch,
+               "head_sha":"b"*40,"repository":{"full_name":c.REPO},
+               "head_repository":{"full_name":c.REPO},"actor":{"login":c.OWNER},
+               "run_attempt":1,"status":"completed","conclusion":"success"}
+        self.assertTrue(c.eligible_run(pr,1117,run))
+        self.assertFalse(c.eligible_run(pr,1117,dict(run,head_sha="c"*40)))
+        failed_run = dict(run, conclusion="failure")
+        self.assertTrue(c.eligible_run(pr,1117,failed_run))
+        failed_job = {"name":job,"id":456,"run_id":123,"head_sha":"b"*40,
+                      "conclusion":"failure",
+                      "steps":[{"name":"Build","conclusion":"success"},
+                               {"name":"Substantive test","conclusion":"failure"}]}
+        self.assertEqual(c.diagnose(pr,1117,failed_run,[failed_job]),
+                         {"status":"BLOCKED_NEEDS_CORRECTION"})
+
     def test_eligible_first_attempt(self):
         self.assertEqual(c.diagnose(self.pr, self.n, self.run, [self.job]),
                          {"status": "RETRY_UNSTARTED_INFRASTRUCTURE_ONCE", "job_id": 200})

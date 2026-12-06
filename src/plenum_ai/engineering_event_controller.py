@@ -30,6 +30,8 @@ REGISTERED = {
           "Prometheus | HyperFrames local motion qualification", "local-motion"),
     936: ("prometheus-accepted-upstream-evidence-registry",
           "Prometheus upstream skill supply-chain qualification", "static-review"),
+    1117: ("public-ngspice42-klu-runtime",
+           "Prometheus | Public KLU circuit simulator runtime", "build-and-test"),
 }
 SHA = re.compile(r"^[a-f0-9]{40}$")
 # New work must have an explicit owner-approved, exact-head admission line.
