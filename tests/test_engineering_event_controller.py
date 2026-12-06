@@ -37,7 +37,14 @@ class EngineeringGateTests(unittest.TestCase):
                "run_attempt":1,"status":"completed","conclusion":"success"}
         self.assertTrue(c.eligible_run(pr,1117,run))
         self.assertFalse(c.eligible_run(pr,1117,dict(run,head_sha="c"*40)))
-        self.assertFalse(c.eligible_run(pr,1117,dict(run,conclusion="failure")))
+        failed_run = dict(run, conclusion="failure")
+        self.assertTrue(c.eligible_run(pr,1117,failed_run))
+        failed_job = {"name":job,"id":456,"run_id":123,"head_sha":"b"*40,
+                      "conclusion":"failure",
+                      "steps":[{"name":"Build","conclusion":"success"},
+                               {"name":"Substantive test","conclusion":"failure"}]}
+        self.assertEqual(c.diagnose(pr,1117,failed_run,[failed_job]),
+                         {"status":"BLOCKED_NEEDS_CORRECTION"})
 
     def test_eligible_first_attempt(self):
         self.assertEqual(c.diagnose(self.pr, self.n, self.run, [self.job]),
