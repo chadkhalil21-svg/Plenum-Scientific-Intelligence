@@ -1,0 +1,237 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "48189526308",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-08T23:44:39.021066+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 23,
+    "source_outages": [
+      "mit_technology_review",
+      "arxiv_ai_new_submissions",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 26,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/bridging-mining-innovation-and-operations-1208",
+        "title_untrusted": "Bridging mining innovation and operations",
+        "claimed_publication_date": "Tue, 08 Dec 2026 17:10:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "source": "nsf_new_discoveries",
+        "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+        "title_untrusted": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
+        "claimed_publication_date": "Tue, 08 Dec 2026 11:00:06 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03727-3",
+        "title_untrusted": "Festive wishes from <i>Nature</i>",
+        "claimed_publication_date": "2026-12-08",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.07987",
+        "title_untrusted": "Weakening the Voting Rights Act reduces minority representation and electoral competition",
+        "claimed_publication_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "United Nations Climate News",
+        "source": "un_climate_environment",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+        "title_untrusted": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+        "claimed_publication_date": "Tue, 08 Dec 2026 12:00:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+        "title_untrusted": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+        "claimed_publication_date": "Tue, 08 Dec 2026 16:50:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
+        "title_untrusted": "“Zombie cells” reveal a hidden weakness that could help fight aging",
+        "claimed_publication_date": "Tue, 08 Dec 2026 03:47:02 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04008-9",
+        "title_untrusted": "Research careers should extend beyond university walls",
+        "claimed_publication_date": "2026-12-08",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.07989",
+        "title_untrusted": "Interconnectedness enhances robustness under mode-specific disruptions that diminishes during concurrent failures in multimodal transit systems",
+        "claimed_publication_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587408",
+        "title_untrusted": "M 1.6 - 7 km WSW of Manhattan Beach, CA",
+        "claimed_publication_date": "1796772952600",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/mit-student-leaders-qa-johnnie-jones-camp-infinite-1208",
+        "title_untrusted": "MIT student leaders: Q&A with Johnnie Jones VI, a conversation-starter at Camp Infinite",
+        "claimed_publication_date": "Tue, 08 Dec 2026 13:45:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+        "title_untrusted": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+        "claimed_publication_date": "Mon, 07 Dec 2026 22:20:21 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04006-x",
+        "title_untrusted": "We should plan for the possibility of AI suffering",
+        "claimed_publication_date": "2026-12-08",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.07992",
+        "title_untrusted": "Measuring Coherence of an Electron Microscope via Mixed-Probe Ptychography",
+        "claimed_publication_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587400",
+        "title_untrusted": "M 1.3 - 7 km WNW of Imperial Beach, CA",
+        "claimed_publication_date": "1796772805910",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+        "title_untrusted": "Saturn’s icy moon may be making alien life easier to find",
+        "claimed_publication_date": "Tue, 08 Dec 2026 08:42:23 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03923-1",
+        "title_untrusted": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+        "claimed_publication_date": "2026-12-08",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.07994",
+        "title_untrusted": "Decipher Agent Interactions in Mixed Traffic",
+        "claimed_publication_date": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ok2026yavb",
+        "title_untrusted": "M 2.1 - 11 km WSW of Davis, Oklahoma",
+        "claimed_publication_date": "1796772616823",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}

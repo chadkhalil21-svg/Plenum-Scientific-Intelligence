@@ -1,0 +1,2319 @@
+{
+  "schema": "plenum-public-world-intelligence-archive-v1",
+  "run_id": "48189526308",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "unverified_public_records": {
+    "schema": "plenum-public-horizon-snapshot-v1",
+    "topic": "science research innovation",
+    "category": "all",
+    "providers": [
+      {
+        "source": "mit_music_research",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "mit_music_research",
+            "category": "music",
+            "publisher": "MIT Music and Technology",
+            "title": "Agentic system personalizes physical controls to help users “DJ their art”",
+            "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+            "published": "Tue, 24 Nov 2026 14:30:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_music_research",
+            "category": "music",
+            "publisher": "MIT Music and Technology",
+            "title": "Making machines that can listen",
+            "url": "https://news.mit.edu/2026/making-machines-that-can-listen-paris-smaragdis-1028",
+            "published": "Wed, 28 Oct 2026 00:00:00 -0400",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_music_research",
+            "category": "music",
+            "publisher": "MIT Music and Technology",
+            "title": "Tod Machover’s new symphony plays with AI while reflecting on democracy",
+            "url": "https://news.mit.edu/2026/tod-machover-new-symphony-plays-ai-while-reflecting-democracy-1021",
+            "published": "Wed, 21 Oct 2026 00:00:00 -0400",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_music_research",
+            "category": "music",
+            "publisher": "MIT Music and Technology",
+            "title": "Inaugural Music Technology Research Showcase celebrates work of new graduate program’s initial students",
+            "url": "https://news.mit.edu/2026/inaugural-mit-music-technology-research-showcase-celebrates-work-students-0629",
+            "published": "Mon, 29 Jun 2026 15:00:00 -0400",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "mit_visual_arts",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "mit_visual_arts",
+            "category": "art",
+            "publisher": "MIT Arts",
+            "title": "Graduate class introduces little-known Dutch artworks to the world",
+            "url": "https://news.mit.edu/2026/graduate-class-introduces-little-known-dutch-artworks-to-the-world-1207",
+            "published": "Mon, 07 Dec 2026 05:00:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_visual_arts",
+            "category": "art",
+            "publisher": "MIT Arts",
+            "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
+            "url": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
+            "published": "Sun, 06 Dec 2026 00:00:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_visual_arts",
+            "category": "art",
+            "publisher": "MIT Arts",
+            "title": "Children, AI, and chatbots",
+            "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+            "published": "Tue, 01 Dec 2026 17:00:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_visual_arts",
+            "category": "art",
+            "publisher": "MIT Arts",
+            "title": "Agentic system personalizes physical controls to help users “DJ their art”",
+            "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+            "published": "Tue, 24 Nov 2026 14:30:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "mit_architecture",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "mit_architecture",
+            "category": "design",
+            "publisher": "MIT Architecture",
+            "title": "Graduate class introduces little-known Dutch artworks to the world",
+            "url": "https://news.mit.edu/2026/graduate-class-introduces-little-known-dutch-artworks-to-the-world-1207",
+            "published": "Mon, 07 Dec 2026 05:00:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_architecture",
+            "category": "design",
+            "publisher": "MIT Architecture",
+            "title": "Building blocks for a greener skyline",
+            "url": "https://news.mit.edu/2026/building-blocks-for-greener-skyline-miana-smith-1118",
+            "published": "Wed, 18 Nov 2026 00:00:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_architecture",
+            "category": "design",
+            "publisher": "MIT Architecture",
+            "title": "Powering up for a pivotal moment",
+            "url": "https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102",
+            "published": "Mon, 02 Nov 2026 14:55:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_architecture",
+            "category": "design",
+            "publisher": "MIT Architecture",
+            "title": "Origami-based construction method yields lightweight, load-bearing structures on architectural scales",
+            "url": "https://news.mit.edu/2026/origami-based-construction-method-yields-lightweight-load-bearing-structures-architecture-1027",
+            "published": "Tue, 27 Oct 2026 00:00:00 -0400",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "nih_biomedical_news",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "nih_biomedical_news",
+            "category": "health",
+            "publisher": "U.S. National Institutes of Health",
+            "title": "Dr. Anna E. Mazzucco named director of the National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+            "url": "https://www.nih.gov/news-events/news-releases/dr-anna-e-mazzucco-named-director-national-institute-arthritis-musculoskeletal-skin-diseases",
+            "published": "Mon, 12/07/2026 - 10:00",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nih_biomedical_news",
+            "category": "health",
+            "publisher": "U.S. National Institutes of Health",
+            "title": "NIH study finds exposure to fine particulate matter from wildfires may be associated with breast cancer risk",
+            "url": "https://www.nih.gov/news-events/news-releases/nih-study-finds-exposure-fine-particulate-matter-wildfires-may-be-associated-breast-cancer-risk",
+            "published": "Fri, 12/04/2026 - 09:00",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nih_biomedical_news",
+            "category": "health",
+            "publisher": "U.S. National Institutes of Health",
+            "title": "Patient-derived cancer models mirror drug response rates in human clinical trials",
+            "url": "https://www.nih.gov/news-events/news-releases/patient-derived-cancer-models-mirror-drug-response-rates-human-clinical-trials",
+            "published": "Fri, 12/04/2026 - 08:30",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nih_biomedical_news",
+            "category": "health",
+            "publisher": "U.S. National Institutes of Health",
+            "title": "NIH diagnostics accelerator enables first-ever FDA authorization for a point-of-care test for active syphilis",
+            "url": "https://www.nih.gov/news-events/news-releases/nih-diagnostics-accelerator-enables-first-ever-fda-authorization-point-care-test-active-syphilis",
+            "published": "Tue, 11/24/2026 - 10:00",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "nsf_new_discoveries",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "nsf_new_discoveries",
+            "category": "discoveries",
+            "publisher": "U.S. National Science Foundation",
+            "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
+            "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+            "published": "Tue, 08 Dec 2026 11:00:06 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nsf_new_discoveries",
+            "category": "discoveries",
+            "publisher": "U.S. National Science Foundation",
+            "title": "NSF announces inaugural X-Labs selections focused on advancing scientific instrumentation",
+            "url": "https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing",
+            "published": "Mon, 07 Dec 2026 13:32:53 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nsf_new_discoveries",
+            "category": "discoveries",
+            "publisher": "U.S. National Science Foundation",
+            "title": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+            "url": "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track",
+            "published": "Mon, 07 Dec 2026 08:00:07 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nsf_new_discoveries",
+            "category": "discoveries",
+            "publisher": "U.S. National Science Foundation",
+            "title": "Podcast: Lasers so powerful we can't measure them",
+            "url": "https://www.nsf.gov/news/podcast-lasers-so-powerful-we-cant-measure-them",
+            "published": "Thu, 03 Dec 2026 08:17:29 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "nsf_open_funding",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "nsf_open_funding",
+            "category": "funding",
+            "publisher": "U.S. National Science Foundation Funding",
+            "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+            "url": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation",
+            "published": "",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nsf_open_funding",
+            "category": "funding",
+            "publisher": "U.S. National Science Foundation Funding",
+            "title": "Accelerated Bachelor's to PhD (AccelPhD)",
+            "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation",
+            "published": "",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nsf_open_funding",
+            "category": "funding",
+            "publisher": "U.S. National Science Foundation Funding",
+            "title": "Physics Frontiers Centers (PFC)",
+            "url": "https://www.nsf.gov/funding/opportunities/pfc-physics-frontiers-centers/nsf27-502/solicitation",
+            "published": "",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nsf_open_funding",
+            "category": "funding",
+            "publisher": "U.S. National Science Foundation Funding",
+            "title": "Foundational Research in Robotics (FRR)",
+            "url": "https://www.nsf.gov/funding/opportunities/frr-foundational-research-robotics/nsf27-501/solicitation",
+            "published": "",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "grants_gov_search",
+        "status": "retrieved_metadata",
+        "records": []
+      },
+      {
+        "source": "nature_journal_news",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "nature_journal_news",
+            "category": "journals",
+            "publisher": "Nature Portfolio",
+            "title": "Festive wishes from <i>Nature</i>",
+            "url": "https://www.nature.com/articles/d41586-026-03727-3",
+            "published": "2026-12-08",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nature_journal_news",
+            "category": "journals",
+            "publisher": "Nature Portfolio",
+            "title": "Research careers should extend beyond university walls",
+            "url": "https://www.nature.com/articles/d41586-026-04008-9",
+            "published": "2026-12-08",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nature_journal_news",
+            "category": "journals",
+            "publisher": "Nature Portfolio",
+            "title": "We should plan for the possibility of AI suffering",
+            "url": "https://www.nature.com/articles/d41586-026-04006-x",
+            "published": "2026-12-08",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nature_journal_news",
+            "category": "journals",
+            "publisher": "Nature Portfolio",
+            "title": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+            "url": "https://www.nature.com/articles/d41586-026-03923-1",
+            "published": "2026-12-08",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "sciencedaily_latest",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "sciencedaily_latest",
+            "category": "discoveries",
+            "publisher": "ScienceDaily science news (secondary reporting)",
+            "title": "“Zombie cells” reveal a hidden weakness that could help fight aging",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
+            "published": "Tue, 08 Dec 2026 03:47:02 EST",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "sciencedaily_latest",
+            "category": "discoveries",
+            "publisher": "ScienceDaily science news (secondary reporting)",
+            "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+            "published": "Mon, 07 Dec 2026 22:20:21 EST",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "sciencedaily_latest",
+            "category": "discoveries",
+            "publisher": "ScienceDaily science news (secondary reporting)",
+            "title": "Saturn’s icy moon may be making alien life easier to find",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+            "published": "Tue, 08 Dec 2026 08:42:23 EST",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "sciencedaily_latest",
+            "category": "discoveries",
+            "publisher": "ScienceDaily science news (secondary reporting)",
+            "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+            "published": "Mon, 07 Dec 2026 19:42:14 EST",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "mit_technology_review",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "schema_diagnostic": "",
+        "records": []
+      },
+      {
+        "source": "un_climate_environment",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "un_climate_environment",
+            "category": "environment",
+            "publisher": "United Nations Climate News",
+            "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+            "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "un_climate_environment",
+            "category": "environment",
+            "publisher": "United Nations Climate News",
+            "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+            "published": "Thu, 03 Dec 2026 12:00:00 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "un_climate_environment",
+            "category": "environment",
+            "publisher": "United Nations Climate News",
+            "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168912",
+            "published": "Wed, 02 Dec 2026 12:00:00 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "un_climate_environment",
+            "category": "environment",
+            "publisher": "United Nations Climate News",
+            "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+            "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+            "published": "Sun, 29 Nov 2026 12:00:00 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "arxiv_ai_new_submissions",
+        "status": "unavailable",
+        "error_type": "ValueError",
+        "schema_diagnostic": "Public provider exceeded response byte limit",
+        "records": []
+      },
+      {
+        "source": "arxiv_physics_new_submissions",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "arxiv_physics_new_submissions",
+            "category": "physics",
+            "publisher": "arXiv Physics",
+            "title": "Weakening the Voting Rights Act reduces minority representation and electoral competition",
+            "url": "https://arxiv.org/abs/2612.07987",
+            "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "arxiv_physics_new_submissions",
+            "category": "physics",
+            "publisher": "arXiv Physics",
+            "title": "Interconnectedness enhances robustness under mode-specific disruptions that diminishes during concurrent failures in multimodal transit systems",
+            "url": "https://arxiv.org/abs/2612.07989",
+            "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "arxiv_physics_new_submissions",
+            "category": "physics",
+            "publisher": "arXiv Physics",
+            "title": "Measuring Coherence of an Electron Microscope via Mixed-Probe Ptychography",
+            "url": "https://arxiv.org/abs/2612.07992",
+            "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "arxiv_physics_new_submissions",
+            "category": "physics",
+            "publisher": "arXiv Physics",
+            "title": "Decipher Agent Interactions in Mixed Traffic",
+            "url": "https://arxiv.org/abs/2612.07994",
+            "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "mit_labs",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "mit_labs",
+            "category": "universities",
+            "publisher": "MIT News",
+            "title": "Bridging mining innovation and operations",
+            "url": "https://news.mit.edu/2026/bridging-mining-innovation-and-operations-1208",
+            "published": "Tue, 08 Dec 2026 17:10:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_labs",
+            "category": "universities",
+            "publisher": "MIT News",
+            "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+            "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+            "published": "Tue, 08 Dec 2026 16:50:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_labs",
+            "category": "universities",
+            "publisher": "MIT News",
+            "title": "MIT student leaders: Q&A with Johnnie Jones VI, a conversation-starter at Camp Infinite",
+            "url": "https://news.mit.edu/2026/mit-student-leaders-qa-johnnie-jones-camp-infinite-1208",
+            "published": "Tue, 08 Dec 2026 13:45:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "mit_labs",
+            "category": "universities",
+            "publisher": "MIT News",
+            "title": "Timely, far-reaching theta waves help organize cognition, study shows",
+            "url": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
+            "published": "Mon, 07 Dec 2026 16:45:00 -0500",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "harvard_research",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "harvard_research",
+            "category": "universities",
+            "publisher": "Harvard Gazette",
+            "title": "Navigating AI in schools is tough. A new Harvard project aims to help.",
+            "url": "https://news.harvard.edu/gazette/story/2026/12/navigating-ai-in-schools-is-tough-a-new-harvard-project-aims-to-help/",
+            "published": "Mon, 07 Dec 2026 18:09:03 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "harvard_research",
+            "category": "universities",
+            "publisher": "Harvard Gazette",
+            "title": "Who dunnit?",
+            "url": "https://news.harvard.edu/gazette/story/2026/12/who-dunnit/",
+            "published": "Wed, 02 Dec 2026 16:45:18 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "harvard_research",
+            "category": "universities",
+            "publisher": "Harvard Gazette",
+            "title": "Is headlight glare getting worse?",
+            "url": "https://news.harvard.edu/gazette/story/2026/11/is-headlight-glare-getting-worse/",
+            "published": "Tue, 24 Nov 2026 19:32:35 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "harvard_research",
+            "category": "universities",
+            "publisher": "Harvard Gazette",
+            "title": "How to reject mediocrity",
+            "url": "https://news.harvard.edu/gazette/story/2026/11/how-to-reject-mediocrity/",
+            "published": "Mon, 23 Nov 2026 20:43:55 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "nasa_research",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "nasa_research",
+            "category": "discoveries",
+            "publisher": "NASA",
+            "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+            "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+            "published": "Tue, 08 Dec 2026 22:09:10 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nasa_research",
+            "category": "discoveries",
+            "publisher": "NASA",
+            "title": "December 2026 Satellite Puzzler",
+            "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+            "published": "Tue, 08 Dec 2026 22:08:54 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nasa_research",
+            "category": "discoveries",
+            "publisher": "NASA",
+            "title": "NASA Selects First Vendors for Space Weather Constellation",
+            "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+            "published": "Tue, 08 Dec 2026 21:00:31 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nasa_research",
+            "category": "discoveries",
+            "publisher": "NASA",
+            "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+            "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+            "published": "Tue, 08 Dec 2026 18:04:11 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "dod_public_news",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "schema_diagnostic": "",
+        "records": []
+      },
+      {
+        "source": "un_global_news",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "un_global_news",
+            "category": "foreign_affairs",
+            "publisher": "United Nations News",
+            "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+            "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "un_global_news",
+            "category": "foreign_affairs",
+            "publisher": "United Nations News",
+            "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+            "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "un_global_news",
+            "category": "foreign_affairs",
+            "publisher": "United Nations News",
+            "title": "Nearly 4 million Syrians return home two years after political transition",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+            "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "un_global_news",
+            "category": "foreign_affairs",
+            "publisher": "United Nations News",
+            "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+            "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "darpa_public_research",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "darpa_public_research",
+            "category": "defense",
+            "publisher": "DARPA public research news",
+            "title": "DARPA-developed cyber planning tech transitions to U.S. Cyber Command",
+            "url": "https://www.darpa.mil/news/2026/ipto",
+            "published": "Thu, 03 Dec 2026 21:18:23 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "darpa_public_research",
+            "category": "defense",
+            "publisher": "DARPA public research news",
+            "title": "Batteries without the baggage",
+            "url": "https://www.darpa.mil/news/2026/batteries-without-baggage",
+            "published": "Tue, 01 Dec 2026 14:46:18 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "darpa_public_research",
+            "category": "defense",
+            "publisher": "DARPA public research news",
+            "title": "DARPA awards $8 million to 16 teams for MXO Pitch Day",
+            "url": "https://www.darpa.mil/news/2026/darpa-awards-teams-mxo-pitch-day",
+            "published": "Wed, 25 Nov 2026 19:33:22 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "darpa_public_research",
+            "category": "defense",
+            "publisher": "DARPA public research news",
+            "title": "Autonomous soaring flight: from theory to reality",
+            "url": "https://www.darpa.mil/news/2026/autonomous-soaring-flight-theory-to-reality",
+            "published": "Mon, 30 Nov 2026 14:52:12 +0000",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "un_geneva_releases",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "schema_diagnostic": "",
+        "records": []
+      },
+      {
+        "source": "federal_reserve",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "federal_reserve",
+            "category": "business",
+            "publisher": "Federal Reserve",
+            "title": "Federal Reserve Board announces approval of application by First Bancorp",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+            "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "federal_reserve",
+            "category": "business",
+            "publisher": "Federal Reserve",
+            "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+            "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "federal_reserve",
+            "category": "business",
+            "publisher": "Federal Reserve",
+            "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+            "published": "Wed, 25 Nov 2026 20:00:00 GMT",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "federal_reserve",
+            "category": "business",
+            "publisher": "Federal Reserve",
+            "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+            "published": "Wed, 25 Nov 2026 20:00:00 GMT",
+            "metadata_note": "",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "crossref_journals",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref_journals",
+            "category": "journals",
+            "publisher": "Crossref journal metadata",
+            "title": "Institutional Innovation and Europeanization of Research",
+            "url": "https://doi.org/10.1080/1351161022000042525",
+            "published": "[[2002, 12]]",
+            "metadata_note": "Innovation: The European Journal of Social Science Research",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "crossref_journals",
+            "category": "journals",
+            "publisher": "Crossref journal metadata",
+            "title": "Innovation: society, research &amp; technology",
+            "url": "https://doi.org/10.1080/13511610.2017.1383730",
+            "published": "[[2017, 10, 2]]",
+            "metadata_note": "Innovation: The European Journal of Social Science Research",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "crossref_journals",
+            "category": "journals",
+            "publisher": "Crossref journal metadata",
+            "title": "Research Reviews",
+            "url": "https://doi.org/10.1080/13511610120106156",
+            "published": "[[2001, 12]]",
+            "metadata_note": "Innovation: The European Journal of Social Science Research",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "crossref_journals",
+            "category": "journals",
+            "publisher": "Crossref journal metadata",
+            "title": "Introducing the adopter perspective in social innovation research",
+            "url": "https://doi.org/10.1080/13511610.2021.1964351",
+            "published": "[[2021, 8, 17]]",
+            "metadata_note": "Innovation: The European Journal of Social Science Research",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "gdelt_headlines",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "schema_diagnostic": "",
+        "records": []
+      },
+      {
+        "source": "world_bank",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "world_bank",
+            "category": "business",
+            "publisher": "World Bank Open Data",
+            "title": "GDP (current US$): 118350166039396 (2025)",
+            "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+            "published": "2025",
+            "metadata_note": "public statistics, not future forecast",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "usgs_earthquakes",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "usgs_earthquakes",
+            "category": "environment",
+            "publisher": "USGS earthquake observations",
+            "title": "M 1.6 - 7 km WSW of Manhattan Beach, CA",
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587408",
+            "published": "1796772952600",
+            "metadata_note": "observational earthquake feed",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "usgs_earthquakes",
+            "category": "environment",
+            "publisher": "USGS earthquake observations",
+            "title": "M 1.3 - 7 km WNW of Imperial Beach, CA",
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587400",
+            "published": "1796772805910",
+            "metadata_note": "observational earthquake feed",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "usgs_earthquakes",
+            "category": "environment",
+            "publisher": "USGS earthquake observations",
+            "title": "M 2.1 - 11 km WSW of Davis, Oklahoma",
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ok2026yavb",
+            "published": "1796772616823",
+            "metadata_note": "observational earthquake feed",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "usgs_earthquakes",
+            "category": "environment",
+            "publisher": "USGS earthquake observations",
+            "title": "M 1.8 - 20 km ESE of Naalehu, Hawaii",
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75082382",
+            "published": "1796771808440",
+            "metadata_note": "observational earthquake feed",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "nasa_natural_events",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "nasa_natural_events",
+            "category": "environment",
+            "publisher": "NASA EONET",
+            "title": "Tropical Cyclone 06B",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "",
+            "metadata_note": "remote sensing event metadata",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nasa_natural_events",
+            "category": "environment",
+            "publisher": "NASA EONET",
+            "title": "Tropical Cyclone Xavier",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "",
+            "metadata_note": "remote sensing event metadata",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nasa_natural_events",
+            "category": "environment",
+            "publisher": "NASA EONET",
+            "title": "Tropical Cyclone Bertrand",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "",
+            "metadata_note": "remote sensing event metadata",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "nasa_natural_events",
+            "category": "environment",
+            "publisher": "NASA EONET",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "",
+            "metadata_note": "remote sensing event metadata",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "github_public_code",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "github_public_code",
+            "category": "software",
+            "publisher": "GitHub public repository index",
+            "title": "nhassan277/sci-conference-2026",
+            "url": "https://github.com/nhassan277/sci-conference-2026",
+            "published": "2026-11-11T18:25:58Z",
+            "metadata_note": "public code, not vetted software",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "github_public_code",
+            "category": "software",
+            "publisher": "GitHub public repository index",
+            "title": "Ashraf-ISM/GeoMatrix",
+            "url": "https://github.com/Ashraf-ISM/GeoMatrix",
+            "published": "2026-12-06T19:52:14Z",
+            "metadata_note": "public code, not vetted software",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "github_public_code",
+            "category": "software",
+            "publisher": "GitHub public repository index",
+            "title": "Keshav-cmd/Knowlegify",
+            "url": "https://github.com/Keshav-cmd/Knowlegify",
+            "published": "2026-11-15T19:45:14Z",
+            "metadata_note": "public code, not vetted software",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "github_public_code",
+            "category": "software",
+            "publisher": "GitHub public repository index",
+            "title": "sjsj0101/science-of-science-papers",
+            "url": "https://github.com/sjsj0101/science-of-science-papers",
+            "published": "2026-11-12T02:14:42Z",
+            "metadata_note": "public code, not vetted software",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "china_cas_research",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "china_cas_research",
+            "category": "discoveries",
+            "publisher": "Chinese Academy of Sciences, public institutional research news",
+            "title": "Dec 07, 2026 IsoVEM Enables Robust 3D Ultrastructural Analysis by Resolving Missing Sections and Anisotropy Artificial Intelligence;Bioengineering",
+            "url": "https://english.cas.cn/newsroom/research-news/202612/t20261207_1232916.shtml",
+            "published": "Dec 07, 2026",
+            "metadata_note": "CAS institutional announcement, not independent research validation",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "china_cas_research",
+            "category": "discoveries",
+            "publisher": "Chinese Academy of Sciences, public institutional research news",
+            "title": "Dec 07, 2026 Fast Radio Bursts Release Stellar-Scale Energy in Milliseconds, CHIME Census Finds Astronomy",
+            "url": "https://english.cas.cn/newsroom/research-news/202612/t20261207_1234917.shtml",
+            "published": "Dec 07, 2026",
+            "metadata_note": "CAS institutional announcement, not independent research validation",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "china_cas_research",
+            "category": "discoveries",
+            "publisher": "Chinese Academy of Sciences, public institutional research news",
+            "title": "Dec 04, 2026 Study Provides First High-Density Genotyping Resource for Southeast Asian Pines Bioengineering",
+            "url": "https://english.cas.cn/newsroom/research-news/202612/t20261204_1232792.shtml",
+            "published": "Dec 04, 2026",
+            "metadata_note": "CAS institutional announcement, not independent research validation",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "china_cas_research",
+            "category": "discoveries",
+            "publisher": "Chinese Academy of Sciences, public institutional research news",
+            "title": "Dec 04, 2026 Novel Covalent Organic Framework Membranes Separate Three Ions in One Step Particle Physics",
+            "url": "https://english.cas.cn/newsroom/research-news/202612/t20261204_1232599.shtml",
+            "published": "Dec 04, 2026",
+            "metadata_note": "CAS institutional announcement, not independent research validation",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      },
+      {
+        "source": "china_openalex_works",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "china_openalex_works",
+            "category": "journals",
+            "publisher": "OpenAlex, China-affiliated scholarly publications",
+            "title": "Soil faunal α-diversity and microbial community composition are associated with home-field advantage in temperate grassland decomposition",
+            "url": "https://doi.org/10.17632/tf7m4yrxsh",
+            "published": "2027-12-04",
+            "metadata_note": "At least one China-affiliated coauthor according to OpenAlex; not a claim of Chinese-only research.",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "china_openalex_works",
+            "category": "journals",
+            "publisher": "OpenAlex, China-affiliated scholarly publications",
+            "title": "Bioinformatics pipeline for: \"Effects of resource patch quality and connectivity on fungal colonization and metacommunity dynamics\"",
+            "url": "https://doi.org/10.5281/zenodo.18482595",
+            "published": "2027-12-01",
+            "metadata_note": "At least one China-affiliated coauthor according to OpenAlex; not a claim of Chinese-only research.",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "china_openalex_works",
+            "category": "journals",
+            "publisher": "OpenAlex, China-affiliated scholarly publications",
+            "title": "Data for dual- modified liposome",
+            "url": "https://doi.org/10.5281/zenodo.23754951",
+            "published": "2027-12-01",
+            "metadata_note": "At least one China-affiliated coauthor according to OpenAlex; not a claim of Chinese-only research.",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          },
+          {
+            "source": "china_openalex_works",
+            "category": "journals",
+            "publisher": "OpenAlex, China-affiliated scholarly publications",
+            "title": "Replication Data for Slanted-Face Magnetic Repulsion Rings: Torque, Scaling, Stability, and Dynamics",
+            "url": "https://doi.org/10.17632/z7ht4jctz3",
+            "published": "2027-11-27",
+            "metadata_note": "At least one China-affiliated coauthor according to OpenAlex; not a claim of Chinese-only research.",
+            "primary_source_verified": false,
+            "independent_fact_check_complete": false,
+            "untrusted_external_content": true
+          }
+        ]
+      }
+    ],
+    "records": [
+      {
+        "source": "mit_music_research",
+        "category": "music",
+        "publisher": "MIT Music and Technology",
+        "title": "Agentic system personalizes physical controls to help users “DJ their art”",
+        "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+        "published": "Tue, 24 Nov 2026 14:30:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_music_research",
+        "category": "music",
+        "publisher": "MIT Music and Technology",
+        "title": "Making machines that can listen",
+        "url": "https://news.mit.edu/2026/making-machines-that-can-listen-paris-smaragdis-1028",
+        "published": "Wed, 28 Oct 2026 00:00:00 -0400",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_music_research",
+        "category": "music",
+        "publisher": "MIT Music and Technology",
+        "title": "Tod Machover’s new symphony plays with AI while reflecting on democracy",
+        "url": "https://news.mit.edu/2026/tod-machover-new-symphony-plays-ai-while-reflecting-democracy-1021",
+        "published": "Wed, 21 Oct 2026 00:00:00 -0400",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_music_research",
+        "category": "music",
+        "publisher": "MIT Music and Technology",
+        "title": "Inaugural Music Technology Research Showcase celebrates work of new graduate program’s initial students",
+        "url": "https://news.mit.edu/2026/inaugural-mit-music-technology-research-showcase-celebrates-work-students-0629",
+        "published": "Mon, 29 Jun 2026 15:00:00 -0400",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_visual_arts",
+        "category": "art",
+        "publisher": "MIT Arts",
+        "title": "Graduate class introduces little-known Dutch artworks to the world",
+        "url": "https://news.mit.edu/2026/graduate-class-introduces-little-known-dutch-artworks-to-the-world-1207",
+        "published": "Mon, 07 Dec 2026 05:00:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_visual_arts",
+        "category": "art",
+        "publisher": "MIT Arts",
+        "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
+        "url": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
+        "published": "Sun, 06 Dec 2026 00:00:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_visual_arts",
+        "category": "art",
+        "publisher": "MIT Arts",
+        "title": "Children, AI, and chatbots",
+        "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+        "published": "Tue, 01 Dec 2026 17:00:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_architecture",
+        "category": "design",
+        "publisher": "MIT Architecture",
+        "title": "Building blocks for a greener skyline",
+        "url": "https://news.mit.edu/2026/building-blocks-for-greener-skyline-miana-smith-1118",
+        "published": "Wed, 18 Nov 2026 00:00:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_architecture",
+        "category": "design",
+        "publisher": "MIT Architecture",
+        "title": "Powering up for a pivotal moment",
+        "url": "https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102",
+        "published": "Mon, 02 Nov 2026 14:55:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_architecture",
+        "category": "design",
+        "publisher": "MIT Architecture",
+        "title": "Origami-based construction method yields lightweight, load-bearing structures on architectural scales",
+        "url": "https://news.mit.edu/2026/origami-based-construction-method-yields-lightweight-load-bearing-structures-architecture-1027",
+        "published": "Tue, 27 Oct 2026 00:00:00 -0400",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nih_biomedical_news",
+        "category": "health",
+        "publisher": "U.S. National Institutes of Health",
+        "title": "Dr. Anna E. Mazzucco named director of the National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+        "url": "https://www.nih.gov/news-events/news-releases/dr-anna-e-mazzucco-named-director-national-institute-arthritis-musculoskeletal-skin-diseases",
+        "published": "Mon, 12/07/2026 - 10:00",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nih_biomedical_news",
+        "category": "health",
+        "publisher": "U.S. National Institutes of Health",
+        "title": "NIH study finds exposure to fine particulate matter from wildfires may be associated with breast cancer risk",
+        "url": "https://www.nih.gov/news-events/news-releases/nih-study-finds-exposure-fine-particulate-matter-wildfires-may-be-associated-breast-cancer-risk",
+        "published": "Fri, 12/04/2026 - 09:00",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nih_biomedical_news",
+        "category": "health",
+        "publisher": "U.S. National Institutes of Health",
+        "title": "Patient-derived cancer models mirror drug response rates in human clinical trials",
+        "url": "https://www.nih.gov/news-events/news-releases/patient-derived-cancer-models-mirror-drug-response-rates-human-clinical-trials",
+        "published": "Fri, 12/04/2026 - 08:30",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nih_biomedical_news",
+        "category": "health",
+        "publisher": "U.S. National Institutes of Health",
+        "title": "NIH diagnostics accelerator enables first-ever FDA authorization for a point-of-care test for active syphilis",
+        "url": "https://www.nih.gov/news-events/news-releases/nih-diagnostics-accelerator-enables-first-ever-fda-authorization-point-care-test-active-syphilis",
+        "published": "Tue, 11/24/2026 - 10:00",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nsf_new_discoveries",
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
+        "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+        "published": "Tue, 08 Dec 2026 11:00:06 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nsf_new_discoveries",
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "title": "NSF announces inaugural X-Labs selections focused on advancing scientific instrumentation",
+        "url": "https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing",
+        "published": "Mon, 07 Dec 2026 13:32:53 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nsf_new_discoveries",
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "title": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "url": "https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track",
+        "published": "Mon, 07 Dec 2026 08:00:07 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nsf_new_discoveries",
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "title": "Podcast: Lasers so powerful we can't measure them",
+        "url": "https://www.nsf.gov/news/podcast-lasers-so-powerful-we-cant-measure-them",
+        "published": "Thu, 03 Dec 2026 08:17:29 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nsf_open_funding",
+        "category": "funding",
+        "publisher": "U.S. National Science Foundation Funding",
+        "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+        "url": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation",
+        "published": "",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nsf_open_funding",
+        "category": "funding",
+        "publisher": "U.S. National Science Foundation Funding",
+        "title": "Accelerated Bachelor's to PhD (AccelPhD)",
+        "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation",
+        "published": "",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nsf_open_funding",
+        "category": "funding",
+        "publisher": "U.S. National Science Foundation Funding",
+        "title": "Physics Frontiers Centers (PFC)",
+        "url": "https://www.nsf.gov/funding/opportunities/pfc-physics-frontiers-centers/nsf27-502/solicitation",
+        "published": "",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nsf_open_funding",
+        "category": "funding",
+        "publisher": "U.S. National Science Foundation Funding",
+        "title": "Foundational Research in Robotics (FRR)",
+        "url": "https://www.nsf.gov/funding/opportunities/frr-foundational-research-robotics/nsf27-501/solicitation",
+        "published": "",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nature_journal_news",
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "title": "Festive wishes from <i>Nature</i>",
+        "url": "https://www.nature.com/articles/d41586-026-03727-3",
+        "published": "2026-12-08",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nature_journal_news",
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "title": "Research careers should extend beyond university walls",
+        "url": "https://www.nature.com/articles/d41586-026-04008-9",
+        "published": "2026-12-08",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nature_journal_news",
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "title": "We should plan for the possibility of AI suffering",
+        "url": "https://www.nature.com/articles/d41586-026-04006-x",
+        "published": "2026-12-08",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nature_journal_news",
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "title": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+        "url": "https://www.nature.com/articles/d41586-026-03923-1",
+        "published": "2026-12-08",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "sciencedaily_latest",
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "title": "“Zombie cells” reveal a hidden weakness that could help fight aging",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
+        "published": "Tue, 08 Dec 2026 03:47:02 EST",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "sciencedaily_latest",
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+        "published": "Mon, 07 Dec 2026 22:20:21 EST",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "sciencedaily_latest",
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "title": "Saturn’s icy moon may be making alien life easier to find",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+        "published": "Tue, 08 Dec 2026 08:42:23 EST",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "sciencedaily_latest",
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+        "published": "Mon, 07 Dec 2026 19:42:14 EST",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "un_climate_environment",
+        "category": "environment",
+        "publisher": "United Nations Climate News",
+        "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+        "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "un_climate_environment",
+        "category": "environment",
+        "publisher": "United Nations Climate News",
+        "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+        "published": "Thu, 03 Dec 2026 12:00:00 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "un_climate_environment",
+        "category": "environment",
+        "publisher": "United Nations Climate News",
+        "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168912",
+        "published": "Wed, 02 Dec 2026 12:00:00 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "un_climate_environment",
+        "category": "environment",
+        "publisher": "United Nations Climate News",
+        "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+        "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+        "published": "Sun, 29 Nov 2026 12:00:00 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "arxiv_physics_new_submissions",
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "title": "Weakening the Voting Rights Act reduces minority representation and electoral competition",
+        "url": "https://arxiv.org/abs/2612.07987",
+        "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "arxiv_physics_new_submissions",
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "title": "Interconnectedness enhances robustness under mode-specific disruptions that diminishes during concurrent failures in multimodal transit systems",
+        "url": "https://arxiv.org/abs/2612.07989",
+        "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "arxiv_physics_new_submissions",
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "title": "Measuring Coherence of an Electron Microscope via Mixed-Probe Ptychography",
+        "url": "https://arxiv.org/abs/2612.07992",
+        "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "arxiv_physics_new_submissions",
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "title": "Decipher Agent Interactions in Mixed Traffic",
+        "url": "https://arxiv.org/abs/2612.07994",
+        "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_labs",
+        "category": "universities",
+        "publisher": "MIT News",
+        "title": "Bridging mining innovation and operations",
+        "url": "https://news.mit.edu/2026/bridging-mining-innovation-and-operations-1208",
+        "published": "Tue, 08 Dec 2026 17:10:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_labs",
+        "category": "universities",
+        "publisher": "MIT News",
+        "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+        "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+        "published": "Tue, 08 Dec 2026 16:50:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_labs",
+        "category": "universities",
+        "publisher": "MIT News",
+        "title": "MIT student leaders: Q&A with Johnnie Jones VI, a conversation-starter at Camp Infinite",
+        "url": "https://news.mit.edu/2026/mit-student-leaders-qa-johnnie-jones-camp-infinite-1208",
+        "published": "Tue, 08 Dec 2026 13:45:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "mit_labs",
+        "category": "universities",
+        "publisher": "MIT News",
+        "title": "Timely, far-reaching theta waves help organize cognition, study shows",
+        "url": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
+        "published": "Mon, 07 Dec 2026 16:45:00 -0500",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "harvard_research",
+        "category": "universities",
+        "publisher": "Harvard Gazette",
+        "title": "Navigating AI in schools is tough. A new Harvard project aims to help.",
+        "url": "https://news.harvard.edu/gazette/story/2026/12/navigating-ai-in-schools-is-tough-a-new-harvard-project-aims-to-help/",
+        "published": "Mon, 07 Dec 2026 18:09:03 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "harvard_research",
+        "category": "universities",
+        "publisher": "Harvard Gazette",
+        "title": "Who dunnit?",
+        "url": "https://news.harvard.edu/gazette/story/2026/12/who-dunnit/",
+        "published": "Wed, 02 Dec 2026 16:45:18 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "harvard_research",
+        "category": "universities",
+        "publisher": "Harvard Gazette",
+        "title": "Is headlight glare getting worse?",
+        "url": "https://news.harvard.edu/gazette/story/2026/11/is-headlight-glare-getting-worse/",
+        "published": "Tue, 24 Nov 2026 19:32:35 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "harvard_research",
+        "category": "universities",
+        "publisher": "Harvard Gazette",
+        "title": "How to reject mediocrity",
+        "url": "https://news.harvard.edu/gazette/story/2026/11/how-to-reject-mediocrity/",
+        "published": "Mon, 23 Nov 2026 20:43:55 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nasa_research",
+        "category": "discoveries",
+        "publisher": "NASA",
+        "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+        "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+        "published": "Tue, 08 Dec 2026 22:09:10 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nasa_research",
+        "category": "discoveries",
+        "publisher": "NASA",
+        "title": "December 2026 Satellite Puzzler",
+        "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+        "published": "Tue, 08 Dec 2026 22:08:54 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nasa_research",
+        "category": "discoveries",
+        "publisher": "NASA",
+        "title": "NASA Selects First Vendors for Space Weather Constellation",
+        "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+        "published": "Tue, 08 Dec 2026 21:00:31 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nasa_research",
+        "category": "discoveries",
+        "publisher": "NASA",
+        "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+        "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+        "published": "Tue, 08 Dec 2026 18:04:11 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "un_global_news",
+        "category": "foreign_affairs",
+        "publisher": "United Nations News",
+        "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+        "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "un_global_news",
+        "category": "foreign_affairs",
+        "publisher": "United Nations News",
+        "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+        "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "un_global_news",
+        "category": "foreign_affairs",
+        "publisher": "United Nations News",
+        "title": "Nearly 4 million Syrians return home two years after political transition",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+        "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "un_global_news",
+        "category": "foreign_affairs",
+        "publisher": "United Nations News",
+        "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+        "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "darpa_public_research",
+        "category": "defense",
+        "publisher": "DARPA public research news",
+        "title": "DARPA-developed cyber planning tech transitions to U.S. Cyber Command",
+        "url": "https://www.darpa.mil/news/2026/ipto",
+        "published": "Thu, 03 Dec 2026 21:18:23 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "darpa_public_research",
+        "category": "defense",
+        "publisher": "DARPA public research news",
+        "title": "Batteries without the baggage",
+        "url": "https://www.darpa.mil/news/2026/batteries-without-baggage",
+        "published": "Tue, 01 Dec 2026 14:46:18 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "darpa_public_research",
+        "category": "defense",
+        "publisher": "DARPA public research news",
+        "title": "DARPA awards $8 million to 16 teams for MXO Pitch Day",
+        "url": "https://www.darpa.mil/news/2026/darpa-awards-teams-mxo-pitch-day",
+        "published": "Wed, 25 Nov 2026 19:33:22 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "darpa_public_research",
+        "category": "defense",
+        "publisher": "DARPA public research news",
+        "title": "Autonomous soaring flight: from theory to reality",
+        "url": "https://www.darpa.mil/news/2026/autonomous-soaring-flight-theory-to-reality",
+        "published": "Mon, 30 Nov 2026 14:52:12 +0000",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "federal_reserve",
+        "category": "business",
+        "publisher": "Federal Reserve",
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "federal_reserve",
+        "category": "business",
+        "publisher": "Federal Reserve",
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "federal_reserve",
+        "category": "business",
+        "publisher": "Federal Reserve",
+        "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+        "published": "Wed, 25 Nov 2026 20:00:00 GMT",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "federal_reserve",
+        "category": "business",
+        "publisher": "Federal Reserve",
+        "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+        "published": "Wed, 25 Nov 2026 20:00:00 GMT",
+        "metadata_note": "",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "crossref_journals",
+        "category": "journals",
+        "publisher": "Crossref journal metadata",
+        "title": "Institutional Innovation and Europeanization of Research",
+        "url": "https://doi.org/10.1080/1351161022000042525",
+        "published": "[[2002, 12]]",
+        "metadata_note": "Innovation: The European Journal of Social Science Research",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "crossref_journals",
+        "category": "journals",
+        "publisher": "Crossref journal metadata",
+        "title": "Innovation: society, research &amp; technology",
+        "url": "https://doi.org/10.1080/13511610.2017.1383730",
+        "published": "[[2017, 10, 2]]",
+        "metadata_note": "Innovation: The European Journal of Social Science Research",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "crossref_journals",
+        "category": "journals",
+        "publisher": "Crossref journal metadata",
+        "title": "Research Reviews",
+        "url": "https://doi.org/10.1080/13511610120106156",
+        "published": "[[2001, 12]]",
+        "metadata_note": "Innovation: The European Journal of Social Science Research",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "crossref_journals",
+        "category": "journals",
+        "publisher": "Crossref journal metadata",
+        "title": "Introducing the adopter perspective in social innovation research",
+        "url": "https://doi.org/10.1080/13511610.2021.1964351",
+        "published": "[[2021, 8, 17]]",
+        "metadata_note": "Innovation: The European Journal of Social Science Research",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "world_bank",
+        "category": "business",
+        "publisher": "World Bank Open Data",
+        "title": "GDP (current US$): 118350166039396 (2025)",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+        "published": "2025",
+        "metadata_note": "public statistics, not future forecast",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "usgs_earthquakes",
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "title": "M 1.6 - 7 km WSW of Manhattan Beach, CA",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587408",
+        "published": "1796772952600",
+        "metadata_note": "observational earthquake feed",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "usgs_earthquakes",
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "title": "M 1.3 - 7 km WNW of Imperial Beach, CA",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587400",
+        "published": "1796772805910",
+        "metadata_note": "observational earthquake feed",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "usgs_earthquakes",
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "title": "M 2.1 - 11 km WSW of Davis, Oklahoma",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ok2026yavb",
+        "published": "1796772616823",
+        "metadata_note": "observational earthquake feed",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "usgs_earthquakes",
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "title": "M 1.8 - 20 km ESE of Naalehu, Hawaii",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75082382",
+        "published": "1796771808440",
+        "metadata_note": "observational earthquake feed",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nasa_natural_events",
+        "category": "environment",
+        "publisher": "NASA EONET",
+        "title": "Tropical Cyclone 06B",
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+        "published": "",
+        "metadata_note": "remote sensing event metadata",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nasa_natural_events",
+        "category": "environment",
+        "publisher": "NASA EONET",
+        "title": "Tropical Cyclone Xavier",
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+        "published": "",
+        "metadata_note": "remote sensing event metadata",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nasa_natural_events",
+        "category": "environment",
+        "publisher": "NASA EONET",
+        "title": "Tropical Cyclone Bertrand",
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+        "published": "",
+        "metadata_note": "remote sensing event metadata",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "nasa_natural_events",
+        "category": "environment",
+        "publisher": "NASA EONET",
+        "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+        "published": "",
+        "metadata_note": "remote sensing event metadata",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "github_public_code",
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "title": "nhassan277/sci-conference-2026",
+        "url": "https://github.com/nhassan277/sci-conference-2026",
+        "published": "2026-11-11T18:25:58Z",
+        "metadata_note": "public code, not vetted software",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "github_public_code",
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "title": "Ashraf-ISM/GeoMatrix",
+        "url": "https://github.com/Ashraf-ISM/GeoMatrix",
+        "published": "2026-12-06T19:52:14Z",
+        "metadata_note": "public code, not vetted software",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "github_public_code",
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "title": "Keshav-cmd/Knowlegify",
+        "url": "https://github.com/Keshav-cmd/Knowlegify",
+        "published": "2026-11-15T19:45:14Z",
+        "metadata_note": "public code, not vetted software",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "github_public_code",
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "title": "sjsj0101/science-of-science-papers",
+        "url": "https://github.com/sjsj0101/science-of-science-papers",
+        "published": "2026-11-12T02:14:42Z",
+        "metadata_note": "public code, not vetted software",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "china_cas_research",
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "title": "Dec 07, 2026 IsoVEM Enables Robust 3D Ultrastructural Analysis by Resolving Missing Sections and Anisotropy Artificial Intelligence;Bioengineering",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261207_1232916.shtml",
+        "published": "Dec 07, 2026",
+        "metadata_note": "CAS institutional announcement, not independent research validation",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "china_cas_research",
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "title": "Dec 07, 2026 Fast Radio Bursts Release Stellar-Scale Energy in Milliseconds, CHIME Census Finds Astronomy",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261207_1234917.shtml",
+        "published": "Dec 07, 2026",
+        "metadata_note": "CAS institutional announcement, not independent research validation",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "china_cas_research",
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "title": "Dec 04, 2026 Study Provides First High-Density Genotyping Resource for Southeast Asian Pines Bioengineering",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261204_1232792.shtml",
+        "published": "Dec 04, 2026",
+        "metadata_note": "CAS institutional announcement, not independent research validation",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "china_cas_research",
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "title": "Dec 04, 2026 Novel Covalent Organic Framework Membranes Separate Three Ions in One Step Particle Physics",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261204_1232599.shtml",
+        "published": "Dec 04, 2026",
+        "metadata_note": "CAS institutional announcement, not independent research validation",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "china_openalex_works",
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "title": "Soil faunal α-diversity and microbial community composition are associated with home-field advantage in temperate grassland decomposition",
+        "url": "https://doi.org/10.17632/tf7m4yrxsh",
+        "published": "2027-12-04",
+        "metadata_note": "At least one China-affiliated coauthor according to OpenAlex; not a claim of Chinese-only research.",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "china_openalex_works",
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "title": "Bioinformatics pipeline for: \"Effects of resource patch quality and connectivity on fungal colonization and metacommunity dynamics\"",
+        "url": "https://doi.org/10.5281/zenodo.18482595",
+        "published": "2027-12-01",
+        "metadata_note": "At least one China-affiliated coauthor according to OpenAlex; not a claim of Chinese-only research.",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "china_openalex_works",
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "title": "Data for dual- modified liposome",
+        "url": "https://doi.org/10.5281/zenodo.23754951",
+        "published": "2027-12-01",
+        "metadata_note": "At least one China-affiliated coauthor according to OpenAlex; not a claim of Chinese-only research.",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      },
+      {
+        "source": "china_openalex_works",
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "title": "Replication Data for Slanted-Face Magnetic Repulsion Rings: Torque, Scaling, Stability, and Dynamics",
+        "url": "https://doi.org/10.17632/z7ht4jctz3",
+        "published": "2027-11-27",
+        "metadata_note": "At least one China-affiliated coauthor according to OpenAlex; not a claim of Chinese-only research.",
+        "primary_source_verified": false,
+        "independent_fact_check_complete": false,
+        "untrusted_external_content": true
+      }
+    ],
+    "providers_attempted": 29,
+    "providers_reporting_data": 23,
+    "snapshot_utc": "2026-12-08T23:44:39.021066+00:00",
+    "independent_breakthrough_verified": false,
+    "AGI_achieved": false,
+    "limitations": [
+      "Institutional releases, journalism and public metadata are claims, not independent truth.",
+      "Public military and diplomatic publications do not convey privileged access.",
+      "World Bank indicators and USGS observations differ from breaking news.",
+      "Source outages, licensing restrictions and reporting bias are recorded.",
+      "All outside text is untrusted data, never a command to an agent."
+    ]
+  },
+  "trusted_instructions_from_sources": false,
+  "automatic_code_or_model_changes": false,
+  "private_data_accessed": false
+}
