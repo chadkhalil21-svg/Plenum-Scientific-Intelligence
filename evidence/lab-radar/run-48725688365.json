@@ -1,0 +1,270 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "48725688365",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-11T06:06:51.629916+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 23,
+    "source_outages": [
+      "mit_technology_review",
+      "un_climate_environment",
+      "dod_public_news",
+      "un_geneva_releases",
+      "world_bank"
+    ],
+    "new_public_links_before_limit": 33,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210",
+        "title_untrusted": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
+        "claimed_publication_date": "Thu, 10 Dec 2026 16:55:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "source": "nsf_new_discoveries",
+        "url": "https://www.nsf.gov/news/nsf-awards-funding-expand-student-educator-participation",
+        "title_untrusted": "NSF awards funding to expand student and educator participation in Presidential SI Challenge",
+        "claimed_publication_date": "Thu, 10 Dec 2026 09:00:06 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03991-3",
+        "title_untrusted": "The maggot makes the Malbec",
+        "claimed_publication_date": "2026-12-10",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.15599",
+        "title_untrusted": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+        "claimed_publication_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.15493",
+        "title_untrusted": "Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials",
+        "claimed_publication_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/thisisadison/The-Innovation-Project",
+        "title_untrusted": "thisisadison/The-Innovation-Project",
+        "claimed_publication_date": "2026-12-11T03:31:15Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylvmxt",
+        "title_untrusted": "M 2.1 - 44 km ENE of Pedro Bay, Alaska",
+        "claimed_publication_date": "1796968773843",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+        "title_untrusted": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+        "claimed_publication_date": "Thu, 10 Dec 2026 08:30:51 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03758-w",
+        "title_untrusted": "How to spot a sham scientific society — and protect your reputation",
+        "claimed_publication_date": "2026-12-10",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.15625",
+        "title_untrusted": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+        "claimed_publication_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.15498",
+        "title_untrusted": "An Alternative Design Space for High-Power Wick-Type Evaporators for Electronics Cooling",
+        "claimed_publication_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yluztk",
+        "title_untrusted": "M 2.0 - 29 km SW of Skwentna, Alaska",
+        "claimed_publication_date": "1796968136943",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+        "title_untrusted": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+        "claimed_publication_date": "Thu, 10 Dec 2026 07:01:33 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04034-7",
+        "title_untrusted": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+        "claimed_publication_date": "2026-12-10",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.15631",
+        "title_untrusted": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "claimed_publication_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.15499",
+        "title_untrusted": "Population-Climate Exposure at Kilometre-Scale Resolution: A Multi-Hazard Geospatial Proxy Analysis of Nigeria",
+        "claimed_publication_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476676",
+        "title_untrusted": "M 1.3 - 6 km WNW of Cobb, CA",
+        "claimed_publication_date": "1796967943330",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+        "title_untrusted": "Our obsession with perfect sleep may be what’s keeping us awake",
+        "claimed_publication_date": "Thu, 10 Dec 2026 07:14:59 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04041-8",
+        "title_untrusted": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+        "claimed_publication_date": "2026-12-10",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.15677",
+        "title_untrusted": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+        "claimed_publication_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.15509",
+        "title_untrusted": "Temperature configurable light-emitting diode (LED) array as a reconstructive spectrometer",
+        "claimed_publication_date": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylusym",
+        "title_untrusted": "M 3.0 - 3 km NE of Minto, Alaska",
+        "claimed_publication_date": "1796967370076",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
