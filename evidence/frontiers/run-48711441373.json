@@ -1,0 +1,29 @@
+{
+  "schema": "plenum-public-frontier-signals-v1",
+  "run_id": "48711441373",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "results": {
+    "schema": "plenum-research-frontiers-v1",
+    "query": "photonic sensing",
+    "providers": [
+      {
+        "name": "nsf",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "records": []
+      },
+      {
+        "name": "clinicaltrials",
+        "status": "retrieved_metadata",
+        "records": []
+      }
+    ],
+    "records": [],
+    "all_sources_healthy": false,
+    "laboratory_breakthrough_confirmed": false,
+    "clinical_efficacy_established": false,
+    "grant_means_experiment_succeeded": false,
+    "next_action": "Inspect protocols, publications, funding records and independent replication"
+  },
+  "independently_verified_laboratory_results": false
+}
