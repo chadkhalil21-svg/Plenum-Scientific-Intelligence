@@ -1,0 +1,214 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "48939613653",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-12T06:05:13.342730+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 23,
+    "source_outages": [
+      "mit_technology_review",
+      "dod_public_news",
+      "un_global_news",
+      "un_geneva_releases"
+    ],
+    "new_public_links_before_limit": 27,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
+        "title_untrusted": "From Earth, a new view of the universe",
+        "claimed_publication_date": "Fri, 11 Dec 2026 13:55:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "source": "nsf_new_discoveries",
+        "url": "https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile",
+        "title_untrusted": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
+        "claimed_publication_date": "Fri, 11 Dec 2026 14:01:11 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04068-x",
+        "title_untrusted": "US lawmakers block controversial White House science overhaul",
+        "claimed_publication_date": "2026-12-12",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "health",
+        "publisher": "U.S. National Institutes of Health",
+        "source": "nih_biomedical_news",
+        "url": "https://www.nih.gov/news-events/news-releases/us-teens-continue-abstain-drug-use-historically-high-levels-annual-survey-finds",
+        "title_untrusted": "U.S. Teens Continue to Abstain From Drug Use at Historically High Levels, Annual Survey Finds",
+        "claimed_publication_date": "Fri, 12/11/2026 - 10:30",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/leonar-socarras/leonar-socarras",
+        "title_untrusted": "leonar-socarras/leonar-socarras",
+        "claimed_publication_date": "2026-11-15T22:26:57Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "United Nations Climate News",
+        "source": "un_climate_environment",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+        "title_untrusted": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+        "claimed_publication_date": "Thu, 10 Dec 2026 12:00:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "universities",
+        "publisher": "Harvard Gazette",
+        "source": "harvard_research",
+        "url": "https://news.harvard.edu/gazette/story/2026/12/should-we-talk-to-chatbots/",
+        "title_untrusted": "Should we talk to chatbots?",
+        "claimed_publication_date": "Fri, 11 Dec 2026 17:57:38 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+        "title_untrusted": "Earth may owe its existence to giant magnetic storms on dying stars",
+        "claimed_publication_date": "Fri, 11 Dec 2026 06:19:31 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/s41586-026-11528-x",
+        "title_untrusted": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+        "claimed_publication_date": "2026-12-11",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/Adithyasri01/Adithya-Kumar-Sridhar-Portfolio",
+        "title_untrusted": "Adithyasri01/Adithya-Kumar-Sridhar-Portfolio",
+        "claimed_publication_date": "2026-12-11T12:11:38Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynrgzk",
+        "title_untrusted": "M 2.0 - 21 km W of Petersville, Alaska",
+        "claimed_publication_date": "1797054699500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+        "title_untrusted": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+        "claimed_publication_date": "Fri, 11 Dec 2026 00:25:45 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03995-z",
+        "title_untrusted": "How humpback whales beat the heat in tropical waters",
+        "claimed_publication_date": "2026-12-11",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477161",
+        "title_untrusted": "M 0.6 - 10 km WNW of The Geysers, CA",
+        "claimed_publication_date": "1797052527070",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+        "title_untrusted": "After eight years in space, two spacecraft make history at Mercury",
+        "claimed_publication_date": "Fri, 11 Dec 2026 00:11:18 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04071-2",
+        "title_untrusted": "Briefing Chat: Live from the world’s biggest AI conference",
+        "claimed_publication_date": "2026-12-11",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477156",
+        "title_untrusted": "M 0.2 - 6 km W of Cobb, CA",
+        "claimed_publication_date": "1797052222660",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
