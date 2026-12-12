@@ -3,7 +3,7 @@
   "kind": "read_only_public_record_inventory",
   "source": "research-memory/evidence",
   "mission_reference": "research-memory/state/AGI_PROGRAM.json",
-  "record_count": 209,
+  "record_count": 213,
   "records": [
     {
       "track": "agent-experiments",
@@ -270,6 +270,12 @@
       "size_bytes": 97467
     },
     {
+      "track": "discovery",
+      "path": "evidence/discovery/2026-12-12-run-48926386505.json",
+      "sha256": "5f0b49d73dc39179ebe57d149b5b13de952f12d9b4c118a545282df57b4b639c",
+      "size_bytes": 91639
+    },
+    {
       "track": "frontiers",
       "path": "evidence/frontiers/run-42170871194.json",
       "sha256": "c6b9faf684a785cf62a157a1ffd912a6312a8167d32d3fa0288542f7d5ae7422",
@@ -478,6 +484,12 @@
       "path": "evidence/frontiers/run-48711441373.json",
       "sha256": "31e0b6c506d886841428f4e2bf56c7765727fd46975a1f75cab0ef17f9d1ee06",
       "size_bytes": 855
+    },
+    {
+      "track": "frontiers",
+      "path": "evidence/frontiers/run-48928106180.json",
+      "sha256": "6fd972d98a704f3d2249bebb625d9f76139a081d29a05500a61afb671e9d778d",
+      "size_bytes": 4052
     },
     {
       "track": "gsm8k-token-budget",
@@ -805,9 +817,15 @@
     },
     {
       "track": "lab-radar",
+      "path": "evidence/lab-radar/run-48939613653.json",
+      "sha256": "c8bbc23c2d0eaeb0327308e5a0225a71613984b8ad36389b7cbd703c0214fd80",
+      "size_bytes": 9609
+    },
+    {
+      "track": "lab-radar",
       "path": "evidence/lab-radar/seen-links.json",
-      "sha256": "384fe23ff98d3c6cbba834005801c8e96486978b01dd4c364c8c860edc0715c9",
-      "size_bytes": 59558
+      "sha256": "05c92877f20ab65e02239b7f0487fe6b616bc2b7dec850b45ace09cf132f2d64",
+      "size_bytes": 61466
     },
     {
       "track": "noaa-independent-critic",
@@ -1258,6 +1276,12 @@
       "path": "evidence/world-horizon/2026-12-11-run-48725688365.json",
       "sha256": "76813f9989043158c504b14e85f4602cf7a4b9bed75899efd18a55e746251d75",
       "size_bytes": 108801
+    },
+    {
+      "track": "world-horizon",
+      "path": "evidence/world-horizon/2026-12-12-run-48939613653.json",
+      "sha256": "43af1dd62160baed0c04bb2bdf44ee5c83e3899892d62181567b10d07aba3f31",
+      "size_bytes": 104781
     }
   ],
   "groups": [
@@ -1286,7 +1310,7 @@
     },
     {
       "track": "discovery",
-      "records": 39,
+      "records": 40,
       "paths": [
         "evidence/discovery/2026-11-06-run-42168813339.json",
         "evidence/discovery/2026-11-06-run-42169260144.json",
@@ -1326,12 +1350,13 @@
         "evidence/discovery/2026-12-07-run-47949477473.json",
         "evidence/discovery/2026-12-08-run-48171796172.json",
         "evidence/discovery/2026-12-10-run-48445210001.json",
-        "evidence/discovery/2026-12-11-run-48708319651.json"
+        "evidence/discovery/2026-12-11-run-48708319651.json",
+        "evidence/discovery/2026-12-12-run-48926386505.json"
       ]
     },
     {
       "track": "frontiers",
-      "records": 35,
+      "records": 36,
       "paths": [
         "evidence/frontiers/run-42170871194.json",
         "evidence/frontiers/run-42265129530.json",
@@ -1367,7 +1392,8 @@
         "evidence/frontiers/run-47952998720.json",
         "evidence/frontiers/run-48174174381.json",
         "evidence/frontiers/run-48447499793.json",
-        "evidence/frontiers/run-48711441373.json"
+        "evidence/frontiers/run-48711441373.json",
+        "evidence/frontiers/run-48928106180.json"
       ]
     },
     {
@@ -1444,7 +1470,7 @@
     },
     {
       "track": "lab-radar",
-      "records": 43,
+      "records": 44,
       "paths": [
         "evidence/lab-radar/run-42405802931.json",
         "evidence/lab-radar/run-42406132860.json",
@@ -1488,6 +1514,7 @@
         "evidence/lab-radar/run-48189526308.json",
         "evidence/lab-radar/run-48465092620.json",
         "evidence/lab-radar/run-48725688365.json",
+        "evidence/lab-radar/run-48939613653.json",
         "evidence/lab-radar/seen-links.json"
       ]
     },
@@ -1582,7 +1609,7 @@
     },
     {
       "track": "world-horizon",
-      "records": 46,
+      "records": 47,
       "paths": [
         "evidence/world-horizon/2026-11-06-run-42173285138.json",
         "evidence/world-horizon/2026-11-06-run-42174424616.json",
@@ -1629,13 +1656,14 @@
         "evidence/world-horizon/2026-12-08-run-47971349265.json",
         "evidence/world-horizon/2026-12-08-run-48189526308.json",
         "evidence/world-horizon/2026-12-10-run-48465092620.json",
-        "evidence/world-horizon/2026-12-11-run-48725688365.json"
+        "evidence/world-horizon/2026-12-11-run-48725688365.json",
+        "evidence/world-horizon/2026-12-12-run-48939613653.json"
       ]
     }
   ],
   "unindexed_records": [],
   "inventory_complete": true,
-  "digest_sha256": "a3f2f26b1fdab3528442e0fb02fc62af622df9b1b873527c05a5744a8f3a4799",
+  "digest_sha256": "84e2f6c57bec6e470e248ffebaa6eab266aa89037a60bb7a2ebd5b37202f1594",
   "scientific_claims_verified_by_index": false,
   "AGI_demonstrated": false,
   "automatic_model_promotion": false,
