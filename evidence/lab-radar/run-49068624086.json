@@ -1,0 +1,127 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "49068624086",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-13T04:50:58.885847+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 22,
+    "source_outages": [
+      "mit_technology_review",
+      "dod_public_news",
+      "un_global_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 9,
+    "signals": [
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+        "title_untrusted": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+        "claimed_publication_date": "Sat, 12 Dec 2026 08:10:49 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/ronik-biswas/Ronik-Biswas.github.io",
+        "title_untrusted": "ronik-biswas/Ronik-Biswas.github.io",
+        "claimed_publication_date": "2026-12-12T10:39:05Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589488",
+        "title_untrusted": "M 0.9 - 5 km NNE of Moreno Valley, CA",
+        "claimed_publication_date": "1797137116960",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+        "title_untrusted": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+        "claimed_publication_date": "Sat, 12 Dec 2026 07:54:50 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477581",
+        "title_untrusted": "M 0.9 - 22 km SW of New Idria, CA",
+        "claimed_publication_date": "1797136615080",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+        "title_untrusted": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+        "claimed_publication_date": "Sat, 12 Dec 2026 08:36:16 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928172",
+        "title_untrusted": "M 2.0 - 13 km NE of Walker Lake, Nevada",
+        "claimed_publication_date": "1797136152360",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+        "title_untrusted": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
+        "claimed_publication_date": "Sat, 12 Dec 2026 08:52:12 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477576",
+        "title_untrusted": "M 1.1 - 7 km W of Cobb, CA",
+        "claimed_publication_date": "1797135934830",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
