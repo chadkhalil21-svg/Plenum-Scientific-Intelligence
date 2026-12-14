@@ -1,0 +1,23 @@
+{
+  "candidate_deployed": false,
+  "candidate_holdout_accuracy": 1.0,
+  "candidate_ranker_weight": 0.5,
+  "hypotheses_status": "unverified",
+  "id": "1d9924010d9c33e3b0931d70",
+  "independent_audit_passed": true,
+  "prior_memory_ids": [
+    "d70f4edff0e7a7c65e141ba3",
+    "2eab238722a6ac19fdfd264d",
+    "da71d3cab9a8936f33482acb"
+  ],
+  "question": "artificial intelligence for scientific discovery",
+  "recorded_utc": "2026-12-14T01:05:28.676918+00:00",
+  "revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "run_id": "49189265803",
+  "schema": "plenum-memory-v1",
+  "scientific_discovery_verified": false,
+  "sha256": "1d9924010d9c33e3b0931d707ea84811eda00d4eb9bd0d81e5a8721d4395c519",
+  "simulation_benchmark_passed": true,
+  "source_status": "source_unavailable",
+  "sources": []
+}
