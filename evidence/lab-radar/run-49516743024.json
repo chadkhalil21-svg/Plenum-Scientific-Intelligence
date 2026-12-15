@@ -1,0 +1,204 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "49516743024",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-15T10:17:04.161246+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 23,
+    "source_outages": [
+      "nature_journal_news",
+      "mit_technology_review",
+      "arxiv_ai_new_submissions",
+      "dod_public_news",
+      "un_geneva_releases"
+    ],
+    "new_public_links_before_limit": 27,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "Harvard Gazette",
+        "source": "harvard_research",
+        "url": "https://news.harvard.edu/gazette/story/2026/12/claude-meet-socrates/",
+        "title_untrusted": "Claude, meet Socrates",
+        "claimed_publication_date": "Mon, 14 Dec 2026 18:23:58 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "U.S. National Science Foundation",
+        "source": "nsf_new_discoveries",
+        "url": "https://www.nsf.gov/news/podcast-programming-nanoparticles-build-new-materials",
+        "title_untrusted": "Podcast: Programming nanoparticles to build new materials",
+        "claimed_publication_date": "Mon, 14 Dec 2026 11:23:11 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "source": "china_openalex_works",
+        "url": "https://doi.org/10.17632/6cspbtkzpz",
+        "title_untrusted": "Data for: Mean wind pressures and cavity airflow on a high-rise tower with a graded perforated double-skin façade in an idealised urban context",
+        "claimed_publication_date": "2027-12-14",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.19073",
+        "title_untrusted": "Electrical Transport and Mechanical Performance of Expandable Graphite-Carbon Fiber modified Portland Slag and Pozzolana Cement Composites",
+        "claimed_publication_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/Shrutiawasthiai/Herbotics",
+        "title_untrusted": "Shrutiawasthiai/Herbotics",
+        "claimed_publication_date": "2026-12-15T09:45:45Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "United Nations Climate News",
+        "source": "un_climate_environment",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+        "title_untrusted": "El Niño threatens more than 2 million children in Burundi",
+        "claimed_publication_date": "Mon, 14 Dec 2026 12:00:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+        "title_untrusted": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+        "claimed_publication_date": "Mon, 14 Dec 2026 21:53:57 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "source": "china_openalex_works",
+        "url": "https://doi.org/10.17632/582fw3yr3v",
+        "title_untrusted": "Chaotic Vibration and Control of a Multi-Degree-of-Freedom Vibration Mitigation System Incorporating a Viscoelastic Nonlinear Energy Sink Under Time Delay",
+        "claimed_publication_date": "2027-12-14",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.19080",
+        "title_untrusted": "A symmetry-based derivation of the drift-flux momentum equation of two-phase flow with inertial coupling",
+        "claimed_publication_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478546",
+        "title_untrusted": "M 2.0 - 14 km WSW of Toms Place, CA",
+        "claimed_publication_date": "1797329618200",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+        "title_untrusted": "5 things Stanford scientists say you’re getting wrong about protein",
+        "claimed_publication_date": "Mon, 14 Dec 2026 05:31:34 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.19081",
+        "title_untrusted": "A systematic assessment of the LBFS with face-local gating as a scheme for flame acceleration, detonation and DDT. Part I: one-dimensional detonation dynamics and inviscid detonations",
+        "claimed_publication_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytntyr",
+        "title_untrusted": "M 2.3 - 1 km SE of Knik, Alaska",
+        "claimed_publication_date": "1797329073040",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+        "title_untrusted": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+        "claimed_publication_date": "Mon, 14 Dec 2026 08:19:35 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.19082",
+        "title_untrusted": "A hyperbolic approximation of the Serre-Green-Naghdi equations with surface tension over topography",
+        "claimed_publication_date": "Tue, 15 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytnlhl",
+        "title_untrusted": "M 2.2 - 71 km WNW of Ninilchik, Alaska",
+        "claimed_publication_date": "1797328480072",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
