@@ -1,0 +1,151 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "49907844370",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-16T21:21:34.742315+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 21,
+    "source_outages": [
+      "nature_journal_news",
+      "mit_technology_review",
+      "dod_public_news",
+      "un_global_news",
+      "un_geneva_releases",
+      "gdelt_headlines",
+      "world_bank"
+    ],
+    "new_public_links_before_limit": 18,
+    "signals": [
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+        "title_untrusted": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+        "claimed_publication_date": "Wed, 16 Dec 2026 07:38:32 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "source": "china_openalex_works",
+        "url": "https://doi.org/10.5281/zenodo.25236181",
+        "title_untrusted": "Genomic and Phylogeographic Insights into Adaptive Body Color Diversification in the Solitary Wasp Rhynchium brunneum across China DATA",
+        "claimed_publication_date": "2027-12-15",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "health",
+        "publisher": "U.S. National Institutes of Health",
+        "source": "nih_biomedical_news",
+        "url": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture",
+        "title_untrusted": "Expansive blueprint of neuronal circuitry reveals hidden rules of brain architecture",
+        "claimed_publication_date": "Wed, 12/16/2026 - 11:00",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/farhan-nisher/datalystic_core",
+        "title_untrusted": "farhan-nisher/datalystic_core",
+        "claimed_publication_date": "2026-12-16T11:04:29Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywgeqe",
+        "title_untrusted": "M 2.6 - 24 km WNW of Ivanof Bay, Alaska",
+        "claimed_publication_date": "1797455759535",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+        "title_untrusted": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+        "claimed_publication_date": "Wed, 16 Dec 2026 06:41:05 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928301",
+        "title_untrusted": "M 2.1 - 36 km NE of Independence, California",
+        "claimed_publication_date": "1797455735826",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+        "title_untrusted": "The secret to a longer life may involve less protein, not fewer calories",
+        "claimed_publication_date": "Wed, 16 Dec 2026 05:42:12 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywgcde",
+        "title_untrusted": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
+        "claimed_publication_date": "1797455582336",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+        "title_untrusted": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+        "claimed_publication_date": "Wed, 16 Dec 2026 18:53:01 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywfygl",
+        "title_untrusted": "M 2.3 - 7 km SSW of Funny River, Alaska",
+        "claimed_publication_date": "1797455309993",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
