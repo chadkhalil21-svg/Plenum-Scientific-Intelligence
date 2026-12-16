@@ -1,0 +1,270 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "49731711213",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-16T06:05:21.534990+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 23,
+    "source_outages": [
+      "nih_biomedical_news",
+      "mit_technology_review",
+      "dod_public_news",
+      "un_global_news",
+      "un_geneva_releases"
+    ],
+    "new_public_links_before_limit": 29,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216",
+        "title_untrusted": "From coding to choreography, Chase Vanias turns imagination into purpose",
+        "claimed_publication_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+        "title_untrusted": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+        "claimed_publication_date": "Tue, 15 Dec 2026 23:25:00 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04088-7",
+        "title_untrusted": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+        "claimed_publication_date": "2026-12-15",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.22966",
+        "title_untrusted": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+        "claimed_publication_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.22977",
+        "title_untrusted": "Photon-induced electron-detachment from negatively charged glass substrate at atmospheric pressure",
+        "claimed_publication_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/addex12/addex12",
+        "title_untrusted": "addex12/addex12",
+        "claimed_publication_date": "2025-09-27T16:41:11Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478936",
+        "title_untrusted": "M 0.6 - 8 km W of Cobb, CA",
+        "claimed_publication_date": "1797399517870",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+        "title_untrusted": "A scorpion the size of a coffee table roamed Earth before trees existed",
+        "claimed_publication_date": "Tue, 15 Dec 2026 07:52:46 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04086-9",
+        "title_untrusted": "Who gets trusted access to frontier AI during a disease outbreak?",
+        "claimed_publication_date": "2026-12-15",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.22969",
+        "title_untrusted": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "claimed_publication_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.22989",
+        "title_untrusted": "Dispersion Programming of Three-Dimensional Architected Metamaterials",
+        "claimed_publication_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvapso",
+        "title_untrusted": "M 1.9 - 45 km ESE of Denali National Park, Alaska",
+        "claimed_publication_date": "1797398947707",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+        "title_untrusted": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+        "claimed_publication_date": "Tue, 15 Dec 2026 05:38:55 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04089-6",
+        "title_untrusted": "Pay reviewers for quality, not just speed",
+        "claimed_publication_date": "2026-12-15",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.22981",
+        "title_untrusted": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+        "claimed_publication_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.22998",
+        "title_untrusted": "Optical Response of Nanorod Agglomerates for Radiative Thermal Control",
+        "claimed_publication_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvaans",
+        "title_untrusted": "M 2.0 - 59 km SE of Denali National Park, Alaska",
+        "claimed_publication_date": "1797397891425",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+        "title_untrusted": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+        "claimed_publication_date": "Wed, 16 Dec 2026 05:05:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03728-2",
+        "title_untrusted": "Reflections on the work of J. J. Thomson, who discovered electrons",
+        "claimed_publication_date": "2026-12-15",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.22994",
+        "title_untrusted": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+        "claimed_publication_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.23028",
+        "title_untrusted": "Percolation-based model of the time-dependent elastic properties of porous titanium-bone tissue composites",
+        "claimed_publication_date": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478926",
+        "title_untrusted": "M 1.0 - 6 km W of Cobb, CA",
+        "claimed_publication_date": "1797397692830",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
