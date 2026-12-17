@@ -1,0 +1,259 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "50120645183",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-17T18:00:57.176685+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 23,
+    "source_outages": [
+      "mit_technology_review",
+      "un_climate_environment",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 26,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "Harvard Gazette",
+        "source": "harvard_research",
+        "url": "https://news.harvard.edu/gazette/story/2026/12/will-your-favorite-band-someday-be-ai/",
+        "title_untrusted": "Will your favorite band someday be AI?",
+        "claimed_publication_date": "Wed, 16 Dec 2026 21:29:49 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+        "title_untrusted": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+        "claimed_publication_date": "Thu, 17 Dec 2026 06:43:09 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04072-1",
+        "title_untrusted": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+        "claimed_publication_date": "2026-12-17",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.25152",
+        "title_untrusted": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+        "claimed_publication_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.25153",
+        "title_untrusted": "Hinow--Redfield Quantum Dynamics of Microtubules",
+        "claimed_publication_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxvcto",
+        "title_untrusted": "M 2.8 - 71 km SSE of Perryville, Alaska",
+        "claimed_publication_date": "1797529395002",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+        "title_untrusted": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+        "claimed_publication_date": "Thu, 17 Dec 2026 03:16:48 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03873-8",
+        "title_untrusted": "What does Jason Arday’s death mean for sociology?",
+        "claimed_publication_date": "2026-12-17",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.25160",
+        "title_untrusted": "Calibrating Agentic LLMs for Clinical Prediction",
+        "claimed_publication_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.25158",
+        "title_untrusted": "Physics-supervised Convergent Born Neural Operators for Full Waveform Modeling and Inversion",
+        "claimed_publication_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479766",
+        "title_untrusted": "M 0.8 - 9 km WNW of Cobb, CA",
+        "claimed_publication_date": "1797529297790",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+        "title_untrusted": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+        "claimed_publication_date": "Thu, 17 Dec 2026 07:15:25 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03975-3",
+        "title_untrusted": "Science in 2027: the discoveries to watch for in the coming year",
+        "claimed_publication_date": "2026-12-17",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.25177",
+        "title_untrusted": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+        "claimed_publication_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.25207",
+        "title_untrusted": "Trust as hysteresis: analytically tractable strategies for the iterated prisoner's dilemma",
+        "claimed_publication_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479761",
+        "title_untrusted": "M 0.7 - 7 km W of Cobb, CA",
+        "claimed_publication_date": "1797529267250",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+        "title_untrusted": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+        "claimed_publication_date": "Thu, 17 Dec 2026 00:50:58 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04134-4",
+        "title_untrusted": "Gene-editing animal study retracted following death of child",
+        "claimed_publication_date": "2026-12-17",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.25198",
+        "title_untrusted": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+        "claimed_publication_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.25208",
+        "title_untrusted": "One Reading, Many Observers: Certified Optical Recovery for Light Pollution Research",
+        "claimed_publication_date": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479756",
+        "title_untrusted": "M 1.1 - 7 km NW of The Geysers, CA",
+        "claimed_publication_date": "1797529217090",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
