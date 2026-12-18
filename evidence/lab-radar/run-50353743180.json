@@ -1,0 +1,272 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "50353743180",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-18T17:50:40.696752+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 21,
+    "source_outages": [
+      "nih_biomedical_news",
+      "mit_technology_review",
+      "un_climate_environment",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines",
+      "world_bank"
+    ],
+    "new_public_links_before_limit": 25,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218",
+        "title_untrusted": "Four MIT students named 2027 Marshall Scholars",
+        "claimed_publication_date": "Fri, 18 Dec 2026 12:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+        "title_untrusted": "Engineers create revolutionary new sound technology that could transform music",
+        "claimed_publication_date": "Fri, 18 Dec 2026 06:53:27 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04046-3",
+        "title_untrusted": "Magical leaves and dug-up poetry: Books in brief",
+        "claimed_publication_date": "2026-12-18",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.27260",
+        "title_untrusted": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+        "claimed_publication_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.27235",
+        "title_untrusted": "On the near-wake structure and instability of flow past a wall-mounted hemisphere",
+        "claimed_publication_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591856",
+        "title_untrusted": "M 1.5 - 23 km SSW of Frazier Park, CA",
+        "claimed_publication_date": "1797615940000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
+        "title_untrusted": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
+        "claimed_publication_date": "Thu, 17 Dec 2026 16:55:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+        "title_untrusted": "Space Station Festivities",
+        "claimed_publication_date": "Fri, 18 Dec 2026 17:10:13 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04172-y",
+        "title_untrusted": "Briefing Chat: What's in store for AI in 2027?",
+        "claimed_publication_date": "2026-12-18",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.27282",
+        "title_untrusted": "Reliable Activation Steering under Sampling",
+        "claimed_publication_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.27244",
+        "title_untrusted": "Interfacial detachment of adherent cancer cell layers by elongated bubbles in confined channels",
+        "claimed_publication_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480236",
+        "title_untrusted": "M 1.9 - 4 km NNW of The Geysers, CA",
+        "claimed_publication_date": "1797615281620",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+        "title_untrusted": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+        "claimed_publication_date": "Fri, 18 Dec 2026 16:56:28 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04091-y",
+        "title_untrusted": "The nostalgia trap",
+        "claimed_publication_date": "2026-12-18",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.27320",
+        "title_untrusted": "From Assistants to Coworkers: AI Agents in the Enterprise",
+        "claimed_publication_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.27246",
+        "title_untrusted": "A Reflection-Aware Cram\\'er-Rao Bound for Phase-Shifted Sinusoidal Structured Light",
+        "claimed_publication_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480231",
+        "title_untrusted": "M 1.1 - 8 km NW of The Geysers, CA",
+        "claimed_publication_date": "1797614185330",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+        "title_untrusted": "EIC: Earth Science Technology Office",
+        "claimed_publication_date": "Fri, 18 Dec 2026 16:00:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03778-6",
+        "title_untrusted": "Developing your grant-proposal playbook",
+        "claimed_publication_date": "2026-12-18",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.27331",
+        "title_untrusted": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+        "claimed_publication_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.27254",
+        "title_untrusted": "High-Resolution Mapping of Connectivity Coldspots Reveals Barriers to Global Early Warning Systems",
+        "claimed_publication_date": "Fri, 18 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591848",
+        "title_untrusted": "M 0.8 - 4 km WSW of Anza, CA",
+        "claimed_publication_date": "1797614101540",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
