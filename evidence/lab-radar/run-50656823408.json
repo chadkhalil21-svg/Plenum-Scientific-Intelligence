@@ -1,0 +1,118 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "50656823408",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-20T17:29:13.178554+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 19,
+    "source_outages": [
+      "nih_biomedical_news",
+      "mit_technology_review",
+      "un_climate_environment",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines",
+      "nasa_natural_events"
+    ],
+    "new_public_links_before_limit": 8,
+    "signals": [
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+        "title_untrusted": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+        "claimed_publication_date": "Sun, 20 Dec 2026 05:05:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/Babujiontop/mtscc-main-app.",
+        "title_untrusted": "Babujiontop/mtscc-main-app.",
+        "claimed_publication_date": "2026-12-20T15:09:34Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087192",
+        "title_untrusted": "M 2.4 - 19 km NNE of Pāhala, Hawaii",
+        "claimed_publication_date": "1797787171830",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261220_1251250.shtml",
+        "title_untrusted": "Dec 18, 2026 Early Warning Could Cut Deaths from Glacial Lake Outburst Floods in Nepal Himalayas Climate;Remote Sensing",
+        "claimed_publication_date": "Dec 18, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/Drpraveenmylapur/https-github.com-Drpraveenmylapur",
+        "title_untrusted": "Drpraveenmylapur/https-github.com-Drpraveenmylapur",
+        "claimed_publication_date": "2026-12-20T06:47:55Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdijtr",
+        "title_untrusted": "M 0.7 - 84 km NNW of Karluk, Alaska",
+        "claimed_publication_date": "1797787158581",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdianl",
+        "title_untrusted": "M 1.1 - 54 km WNW of Ninilchik, Alaska",
+        "claimed_publication_date": "1797786517871",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdhvuq",
+        "title_untrusted": "M 1.2 - 62 km NNW of Karluk, Alaska",
+        "claimed_publication_date": "1797786192340",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
