@@ -1,0 +1,218 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "51150689333",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-22T19:35:38.273044+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 20,
+    "source_outages": [
+      "nih_biomedical_news",
+      "mit_technology_review",
+      "un_climate_environment",
+      "arxiv_ai_new_submissions",
+      "nasa_research",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 22,
+    "signals": [
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+        "title_untrusted": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+        "claimed_publication_date": "Tue, 22 Dec 2026 08:59:40 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04182-w",
+        "title_untrusted": "Job satisfaction trends need a closer look",
+        "claimed_publication_date": "2026-12-22",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.31366",
+        "title_untrusted": "Principles of Heisenberg's Matrix Mechanics",
+        "claimed_publication_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/buriro-ezekia/portfolio",
+        "title_untrusted": "buriro-ezekia/portfolio",
+        "claimed_publication_date": "2026-12-22T05:10:34Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av93070414",
+        "title_untrusted": "M 1.1 - 39 km W of Adak, Alaska",
+        "claimed_publication_date": "1797966923540",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+        "title_untrusted": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+        "claimed_publication_date": "Mon, 21 Dec 2026 07:31:27 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04185-7",
+        "title_untrusted": "What is the function of consciousness? The answer could shape AI",
+        "claimed_publication_date": "2026-12-22",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.31392",
+        "title_untrusted": "A Novel Nodal-Velocity Computation Algorithm for Cell-Centered Lagrangian Schemes in Simulating Two-Dimensional Flows with Strong Shock or Detonation Waves",
+        "claimed_publication_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94561798",
+        "title_untrusted": "M 1.8 - 39 km W of Adak, Alaska",
+        "claimed_publication_date": "1797966892610",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+        "title_untrusted": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+        "claimed_publication_date": "Tue, 22 Dec 2026 10:37:12 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-04183-9",
+        "title_untrusted": "Scientific responsibility does not end at publication",
+        "claimed_publication_date": "2026-12-22",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.31410",
+        "title_untrusted": "Comparing Performance and Stability of Polyaniline-based Composites with Ti3C2Tx, MoS2 and WO3 for Ammonia Sensing",
+        "claimed_publication_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhedeg",
+        "title_untrusted": "M 1.3 - 5 km S of Salcha, Alaska",
+        "claimed_publication_date": "1797966620514",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261221_1251438.shtml",
+        "title_untrusted": "Dec 21, 2026 Study Reveals How Synonymous Mutations Shape Thermal Adaptation in Oysters Biodiversity;Climate",
+        "claimed_publication_date": "Dec 21, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "Nature Portfolio",
+        "source": "nature_journal_news",
+        "url": "https://www.nature.com/articles/d41586-026-03729-1",
+        "title_untrusted": "Spider bites in the spotlight",
+        "claimed_publication_date": "2026-12-22",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.31424",
+        "title_untrusted": "Combined effect of mechanical activation and hydrothermal treatment on forsteritic olivine",
+        "claimed_publication_date": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379199",
+        "title_untrusted": "M 1.3 - 6 km WSW of Fontana, CA",
+        "claimed_publication_date": "1797966091900",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
