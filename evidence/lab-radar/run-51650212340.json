@@ -1,0 +1,229 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "51650212340",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-24T19:10:31.275456+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 20,
+    "source_outages": [
+      "nih_biomedical_news",
+      "mit_technology_review",
+      "un_climate_environment",
+      "nasa_research",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines",
+      "world_bank"
+    ],
+    "new_public_links_before_limit": 18,
+    "signals": [
+      {
+        "category": "universities",
+        "publisher": "MIT News",
+        "source": "mit_labs",
+        "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+        "title_untrusted": "Surfacing the hidden architecture of synapses",
+        "claimed_publication_date": "Thu, 24 Dec 2026 10:50:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+        "title_untrusted": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+        "claimed_publication_date": "Thu, 24 Dec 2026 06:11:57 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.37768",
+        "title_untrusted": "(Why) Are AI Models Dishonest?",
+        "claimed_publication_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.37763",
+        "title_untrusted": "When Old Is New: Can Aging Transportation Infrastructure Provide the Perfect Implementation Spots for Regional Air Mobility?",
+        "claimed_publication_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/TshiamoMed/personal-portfolio",
+        "title_untrusted": "TshiamoMed/personal-portfolio",
+        "claimed_publication_date": "2026-12-24T09:50:17Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkvzke",
+        "title_untrusted": "M 1.8 - 35 km NW of Petersville, Alaska",
+        "claimed_publication_date": "1798139079996",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261224_1252762.shtml",
+        "title_untrusted": "Dec 24, 2026 Gallium Oxide Detector Achieves Improved Energy Resolution Particle Physics",
+        "claimed_publication_date": "Dec 24, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.37838",
+        "title_untrusted": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+        "claimed_publication_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.37804",
+        "title_untrusted": "Resonantly driven spectral splitting and hysteretic control of toroidal diocotron orbits",
+        "claimed_publication_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483646",
+        "title_untrusted": "M 1.5 - 4 km WNW of The Geysers, CA",
+        "claimed_publication_date": "1798138739830",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261224_1252761.shtml",
+        "title_untrusted": "Dec 24, 2026 A 5/9 Magnetization Plateau Observed in a Kagome Quantum Magnet Quantum",
+        "claimed_publication_date": "Dec 24, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.37840",
+        "title_untrusted": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "claimed_publication_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.37816",
+        "title_untrusted": "Solar photovoltaic modules as optical sensors for lightning detection",
+        "claimed_publication_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379895",
+        "title_untrusted": "M 1.8 - 8 km WSW of Manhattan Beach, CA",
+        "claimed_publication_date": "1798137636560",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261223_1252577.shtml",
+        "title_untrusted": "Dec 24, 2026 New Annealing Method Enables Low-Loss Scaling of Perovskite Solar Modules Green Energy",
+        "claimed_publication_date": "Dec 24, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.37875",
+        "title_untrusted": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+        "claimed_publication_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.37837",
+        "title_untrusted": "Propagation of Rayleigh and Love Waves on Curved Surfaces of Homogeneous and Layered Media",
+        "claimed_publication_date": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75088982",
+        "title_untrusted": "M 1.9 - 3 km WSW of Pāhala, Hawaii",
+        "claimed_publication_date": "1798136615590",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
