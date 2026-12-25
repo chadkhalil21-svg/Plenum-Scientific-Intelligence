@@ -1,0 +1,230 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "51832643142",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-25T18:56:47.407766+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 19,
+    "source_outages": [
+      "nih_biomedical_news",
+      "nature_journal_news",
+      "mit_technology_review",
+      "un_climate_environment",
+      "nasa_research",
+      "dod_public_news",
+      "un_global_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 18,
+    "signals": [
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261224_1252763.shtml",
+        "title_untrusted": "Dec 25, 2026 Researchers Identify Protein Switch in Early Human Embryonic Development Bioengineering",
+        "claimed_publication_date": "Dec 25, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.39780",
+        "title_untrusted": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+        "claimed_publication_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.39848",
+        "title_untrusted": "Optimizing the design of food packaging containing phase-change material using experimental and numerical approaches",
+        "claimed_publication_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/swapnil-ChemE/swapnil-ChemE",
+        "title_untrusted": "swapnil-ChemE/swapnil-ChemE",
+        "claimed_publication_date": "2026-12-25T07:00:43Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484111",
+        "title_untrusted": "M 0.9 - 6 km WNW of Cobb, CA",
+        "claimed_publication_date": "1798224559360",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261225_1252876.shtml",
+        "title_untrusted": "Dec 25, 2026 New Bioink Balances Printing Stability and Cellular Dynamics Bioengineering",
+        "claimed_publication_date": "Dec 25, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.39815",
+        "title_untrusted": "Safe Automated Research",
+        "claimed_publication_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.39854",
+        "title_untrusted": "Harnessing Friction and Tailored Matrix Confinement for Energy Absorption and Dissipation in Re-entrant Auxetic Lattices",
+        "claimed_publication_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/Drashti30/drashti-intelligence-universe",
+        "title_untrusted": "Drashti30/drashti-intelligence-universe",
+        "claimed_publication_date": "2026-12-25T03:23:25Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75089357",
+        "title_untrusted": "M 1.8 - 9 km E of Pāhala, Hawaii",
+        "claimed_publication_date": "1798224203500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261225_1252875.shtml",
+        "title_untrusted": "Dec 25, 2026 Gold Nanoparticle Superlattices Enable Large-Area Uniform Plasmonic Enhancement Nanotechnology",
+        "claimed_publication_date": "Dec 25, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.39824",
+        "title_untrusted": "Design and Analysis of Nano Medical Foundation Models",
+        "claimed_publication_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.39871",
+        "title_untrusted": "Analog Dispersion Engineering in THz Links Using 3D-Printed Curved Serpentine Waveguides",
+        "claimed_publication_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484106",
+        "title_untrusted": "M 1.2 - 3 km ENE of San Ramon, CA",
+        "claimed_publication_date": "1798223832490",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261225_1252868.shtml",
+        "title_untrusted": "Dec 25, 2026 AI Models Boost Early Warning of Grasshopper Plagues Artificial Intelligence",
+        "claimed_publication_date": "Dec 25, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "artificial_intelligence",
+        "publisher": "arXiv Computer Science AI",
+        "source": "arxiv_ai_new_submissions",
+        "url": "https://arxiv.org/abs/2612.39826",
+        "title_untrusted": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+        "claimed_publication_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.39873",
+        "title_untrusted": "A third-order asymptotic expansion for the drag on a circular disk normal to uniform flow at small Reynolds numbers",
+        "claimed_publication_date": "Fri, 25 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmqmae",
+        "title_untrusted": "M 1.6 - 65 km N of Chickaloon, Alaska",
+        "claimed_publication_date": "1798222717138",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
