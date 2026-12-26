@@ -1,0 +1,119 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "51985075784",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-26T17:49:27.350687+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 18,
+    "source_outages": [
+      "nih_biomedical_news",
+      "nature_journal_news",
+      "mit_technology_review",
+      "un_climate_environment",
+      "nasa_research",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 8,
+    "signals": [
+      {
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "source": "china_openalex_works",
+        "url": "https://doi.org/10.25135/rnp.2611.4061",
+        "title_untrusted": "New monoterpenes from Paeonia lactiflora Pall",
+        "claimed_publication_date": "2027-12-25",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zolllw",
+        "title_untrusted": "M 1.4 - 49 km W of Salamatof, Alaska",
+        "claimed_publication_date": "1798307239401",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "source": "china_openalex_works",
+        "url": "https://doi.org/10.68893/eip005",
+        "title_untrusted": "Under Reference Points, Why Silence: A Q-Methodological Typological Study on Reference Point Configurations in Chinese College Students' Perceptions of Oral Classroom Risk",
+        "claimed_publication_date": "2027-12-25",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380783",
+        "title_untrusted": "M 1.7 - 20 km WSW of Delta, B.C., MX",
+        "claimed_publication_date": "1798305861710",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "source": "china_openalex_works",
+        "url": "https://doi.org/10.68893/eip006",
+        "title_untrusted": "Cloud Computing in Rural Education Services: A PRISMA Systematic Review of Impacts, Adoption Drivers, and Challenges",
+        "claimed_publication_date": "2027-12-25",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zojrbn",
+        "title_untrusted": "M 1.7 - 49 km WNW of Tatitlek, Alaska",
+        "claimed_publication_date": "1798304029817",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "journals",
+        "publisher": "OpenAlex, China-affiliated scholarly publications",
+        "source": "china_openalex_works",
+        "url": "https://doi.org/10.68893/eip013",
+        "title_untrusted": "Retrospection on the Role of Total Physical Response (TPR) Approach for Enhancing Young Learners' English-Language Acquisition",
+        "claimed_publication_date": "2027-12-25",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zojmvm",
+        "title_untrusted": "M 1.2 - 6 km WNW of Eureka Roadhouse, Alaska",
+        "claimed_publication_date": "1798303757596",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
