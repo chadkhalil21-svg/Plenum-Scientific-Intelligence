@@ -1,0 +1,75 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "52150492201",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-27T18:12:43.175382+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 18,
+    "source_outages": [
+      "nih_biomedical_news",
+      "nature_journal_news",
+      "mit_technology_review",
+      "un_climate_environment",
+      "nasa_research",
+      "dod_public_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 4,
+    "signals": [
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381207",
+        "title_untrusted": "M 1.0 - 11 km ESE of Julian, CA",
+        "claimed_publication_date": "1798394534580",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381199",
+        "title_untrusted": "M 0.6 - 4 km SW of Anza, CA",
+        "claimed_publication_date": "1798394045860",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928635",
+        "title_untrusted": "M 1.9 - 14 km ESE of Silver Springs, Nevada",
+        "claimed_publication_date": "1798393831805",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928633",
+        "title_untrusted": "M 1.6 - 14 km ESE of Silver Springs, Nevada",
+        "claimed_publication_date": "1798393572973",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
