@@ -1,0 +1,129 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "52403220161",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-28T22:54:33.875320+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 19,
+    "source_outages": [
+      "nih_biomedical_news",
+      "nature_journal_news",
+      "mit_technology_review",
+      "un_climate_environment",
+      "nasa_research",
+      "dod_public_news",
+      "un_geneva_releases"
+    ],
+    "new_public_links_before_limit": 9,
+    "signals": [
+      {
+        "category": "discoveries",
+        "publisher": "ScienceDaily science news (secondary reporting)",
+        "source": "sciencedaily_latest",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+        "title_untrusted": "Scientists discover a strange form of magnetism that exists in just one dimension",
+        "claimed_publication_date": "Sun, 27 Dec 2026 20:38:02 EST",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "software",
+        "publisher": "GitHub public repository index",
+        "source": "github_public_code",
+        "url": "https://github.com/sofialmartins/women-in-sti-academia",
+        "title_untrusted": "sofialmartins/women-in-sti-academia",
+        "claimed_publication_date": "2026-12-28T16:40:46Z",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485216",
+        "title_untrusted": "M 1.0 - 10 km SSW of The Geysers, CA",
+        "claimed_publication_date": "1798496971420",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261228_1253329.shtml",
+        "title_untrusted": "Dec 28, 2026 New Study Reveals How Reoviruses Hijack Host Autophagy to Dismantle Antiviral Stress Granules Immunobiology;Proteins",
+        "claimed_publication_date": "Dec 28, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381631",
+        "title_untrusted": "M 1.5 - 12 km WNW of Ocotillo, CA",
+        "claimed_publication_date": "1798495414200",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261228_1253321.shtml",
+        "title_untrusted": "Dec 25, 2026 Researchers Advance Precision Calculations of Scandium Ion Hyperfine Structure Particle Physics",
+        "claimed_publication_date": "Dec 25, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zsltbp",
+        "title_untrusted": "M 1.5 - 14 km N of Port Alsworth, Alaska",
+        "claimed_publication_date": "1798494880945",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "Chinese Academy of Sciences, public institutional research news",
+        "source": "china_cas_research",
+        "url": "https://english.cas.cn/newsroom/research-news/202612/t20261225_1252909.shtml",
+        "title_untrusted": "Dec 25, 2026 New Study Reveals Masses of Both Stars in HD 70510 Astronomy",
+        "claimed_publication_date": "Dec 25, 2026",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zslknz",
+        "title_untrusted": "M 2.3 - 35 km W of Anchor Point, Alaska",
+        "claimed_publication_date": "1798494289954",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
