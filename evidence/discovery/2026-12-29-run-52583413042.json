@@ -1,0 +1,1049 @@
+{
+  "schema": "plenum-public-cross-domain-observatory-v1",
+  "run_id": "52583413042",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "snapshot": {
+    "schema": "plenum-cross-domain-research-pulse-v1",
+    "topic": "scientific discovery and engineering",
+    "observed_at_utc": "2026-12-29T18:14:58.515833+00:00",
+    "journal_selection_strategy": "rotating_six_of_twenty",
+    "journal_coverage_in_this_run": [
+      "The Journal of Creative Behavior",
+      "Nature",
+      "Science",
+      "PNAS",
+      "Cell",
+      "Nature Communications"
+    ],
+    "providers": [
+      {
+        "provider": "crossref:The Journal of Creative Behavior",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "crossref:Nature",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Nature",
+            "title": "What is the function of consciousness? The answer could shape AI",
+            "doi": "https://doi.org/10.1038/d41586-026-04185-7",
+            "url": "https://doi.org/10.1038/d41586-026-04185-7",
+            "published": "2026-12-22",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Nature",
+            "title": "Scientific responsibility does not end at publication",
+            "doi": "https://doi.org/10.1038/d41586-026-04183-9",
+            "url": "https://doi.org/10.1038/d41586-026-04183-9",
+            "published": "2026-12-22",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Nature",
+            "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+            "doi": "https://doi.org/10.1038/d41586-026-03980-6",
+            "url": "https://doi.org/10.1038/d41586-026-03980-6",
+            "published": "2026-12-22",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "crossref:Science",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Science",
+            "title": "Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California",
+            "doi": "https://doi.org/10.1126/science.aeh5191",
+            "url": "https://doi.org/10.1126/science.aeh5191",
+            "published": "2026-12-24",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Science",
+            "title": "The joy of teaching",
+            "doi": "https://doi.org/10.1126/science.aep1975",
+            "url": "https://doi.org/10.1126/science.aep1975",
+            "published": "2026-12-24",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Science",
+            "title": "In Other Journals",
+            "doi": "https://doi.org/10.1126/science.aep1974",
+            "url": "https://doi.org/10.1126/science.aep1974",
+            "published": "2026-12-24",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "crossref:PNAS",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "crossref:Cell",
+        "status": "retrieved_metadata",
+        "records": [],
+        "count": 0
+      },
+      {
+        "provider": "crossref:Nature Communications",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Nature Communications",
+            "title": "Computer vision and the promise of a new era of data-driven planetary science",
+            "doi": "https://doi.org/10.1038/s41467-026-80542-4",
+            "url": "https://doi.org/10.1038/s41467-026-80542-4",
+            "published": "2026-12-22",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Nature Communications",
+            "title": "Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis",
+            "doi": "https://doi.org/10.1038/s41467-026-79343-6",
+            "url": "https://doi.org/10.1038/s41467-026-79343-6",
+            "published": "2026-12-22",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Nature Communications",
+            "title": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation",
+            "doi": "https://doi.org/10.1038/s41467-026-80864-3",
+            "url": "https://doi.org/10.1038/s41467-026-80864-3",
+            "published": "2026-12-22",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "crossref:topic",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Journal of Advances in Environmental Health Research",
+            "title": "A Simplified Approach to Evaluate Retinal Blue Light Hazard Using the Correlated Color Temperature of LED Light Sources",
+            "doi": "https://doi.org/10.32598/jaehr.9.4.1226",
+            "url": "https://doi.org/10.32598/jaehr.9.4.1226",
+            "published": "2121-10-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Journal of Advances in Environmental Health Research",
+            "title": "Studying the Effluent Quality of Enhanced Modified Ludzack Ettinger-oxic Settling Anaerobic Process (E-MLE-OSA) for Treating Real Municipal Wastewater",
+            "doi": "https://doi.org/10.32598/jaehr.9.4.1243",
+            "url": "https://doi.org/10.32598/jaehr.9.4.1243",
+            "published": "2121-10-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          },
+          {
+            "source": "crossref",
+            "tier": "journal_publication_metadata",
+            "journal": "Journal of Advances in Environmental Health Research",
+            "title": "Investigation and Optimization of Air Pollution Risk by a Multi-criteria Decision Making Method Using Fuzzy TOPSIS: A Case Study of Construction Workers",
+            "doi": "https://doi.org/10.32598/jaehr.9.4.1229",
+            "url": "https://doi.org/10.32598/jaehr.9.4.1229",
+            "published": "2121-10-01",
+            "date_verified_by_publisher": false,
+            "independently_peer_reviewed": false,
+            "full_text_available": false
+          }
+        ],
+        "count": 3
+      },
+      {
+        "provider": "biorxiv",
+        "status": "retrieved_metadata",
+        "records": [],
+        "count": 0
+      },
+      {
+        "provider": "medrxiv",
+        "status": "retrieved_metadata",
+        "records": [],
+        "count": 0
+      },
+      {
+        "provider": "MIT News",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Surfacing the hidden architecture of synapses",
+            "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+            "published": "Thu, 24 Dec 2026 10:50:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "MIT engineers turn plastic waste into food ingredients",
+            "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+            "published": "Thu, 24 Dec 2026 05:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Wage inequality among members hinders unions",
+            "url": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
+            "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Physicists use light to “see” an atom, without actually illuminating it",
+            "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+            "published": "Wed, 23 Dec 2026 12:30:00 -0500",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "MIT News",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Study may explain how the adult brain can learn new information quickly",
+            "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+            "published": "Wed, 23 Dec 2026 11:00:00 -0500",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 5
+      },
+      {
+        "provider": "NASA Updates",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "NASA Updates",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "Dramatic, Colorful Scene in Orion A",
+            "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+            "published": "Tue, 29 Dec 2026 15:23:02 +0000",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "NASA Updates",
+            "tier": "institutional_news_not_independent_verification",
+            "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+            "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+            "published": "Mon, 28 Dec 2026 20:58:44 +0000",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 2
+      },
+      {
+        "provider": "Stanford News",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "NIH News",
+        "status": "unavailable",
+        "error_type": "HTTPError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "Nature Journal",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+            "url": "https://www.nature.com/articles/d41586-026-03924-0",
+            "published": "2026-12-23",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+            "url": "https://www.nature.com/articles/s41586-026-11569-2",
+            "published": "2026-12-23",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
+            "url": "https://www.nature.com/articles/s41586-026-11564-7",
+            "published": "2026-12-23",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+            "url": "https://www.nature.com/articles/d41586-026-03609-8",
+            "published": "2026-12-23",
+            "original_research_peer_review_confirmed": false
+          },
+          {
+            "source": "Nature Journal",
+            "tier": "publisher_updates_metadata",
+            "title": "Robotic telesurgery brings surgical expertise across continents",
+            "url": "https://www.nature.com/articles/d41586-026-03946-8",
+            "published": "2026-12-23",
+            "original_research_peer_review_confirmed": false
+          }
+        ],
+        "count": 5
+      },
+      {
+        "provider": "ScienceDaily Research",
+        "status": "unavailable",
+        "error_type": "ParseError",
+        "count": 0,
+        "records": []
+      },
+      {
+        "provider": "youtube-nasa",
+        "status": "retrieved_metadata",
+        "records": [
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "U.S. Spacewalk 104",
+            "url": "https://www.youtube.com/watch?v=3af5fzL9pCg",
+            "video_id": "3af5fzL9pCg",
+            "published": "2026-12-28T16:10:08+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "Artemis Accords: Building a Moon Base",
+            "url": "https://www.youtube.com/watch?v=rM0njdphTL8",
+            "video_id": "rM0njdphTL8",
+            "published": "2026-12-28T21:03:12+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "And with that, the 2026 season...",
+            "url": "https://www.youtube.com/watch?v=CBpxsRd5u3Y",
+            "video_id": "CBpxsRd5u3Y",
+            "published": "2026-12-28T19:48:25+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center",
+            "url": "https://www.youtube.com/watch?v=PhI1EBqEcmc",
+            "video_id": "PhI1EBqEcmc",
+            "published": "2026-12-21T20:32:00+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "U.S. Spacewalk 103",
+            "url": "https://www.youtube.com/watch?v=HTJjdMPllkQ",
+            "video_id": "HTJjdMPllkQ",
+            "published": "2026-12-27T19:12:09+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "U.S. Spacewalk 102",
+            "url": "https://www.youtube.com/watch?v=0ZozwjqRTt4",
+            "video_id": "0ZozwjqRTt4",
+            "published": "2026-12-24T19:30:43+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "What is a \"Short Stack\" Rocket?",
+            "url": "https://www.youtube.com/watch?v=dQ9NDe3BaEk",
+            "video_id": "dQ9NDe3BaEk",
+            "published": "2026-12-23T19:38:01+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          },
+          {
+            "source": "youtube-nasa",
+            "tier": "public_video_metadata",
+            "title": "NASA: Best of 2026",
+            "url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+            "video_id": "blvm-NcYuoA",
+            "published": "2026-12-22T18:50:34+00:00",
+            "transcript_available_or_licensed": false,
+            "video_downloaded": false,
+            "laboratory_result_verified": false
+          }
+        ],
+        "count": 8
+      }
+    ],
+    "records": [
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Nature",
+        "title": "What is the function of consciousness? The answer could shape AI",
+        "doi": "https://doi.org/10.1038/d41586-026-04185-7",
+        "url": "https://doi.org/10.1038/d41586-026-04185-7",
+        "published": "2026-12-22",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Nature",
+        "title": "Scientific responsibility does not end at publication",
+        "doi": "https://doi.org/10.1038/d41586-026-04183-9",
+        "url": "https://doi.org/10.1038/d41586-026-04183-9",
+        "published": "2026-12-22",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Nature",
+        "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+        "doi": "https://doi.org/10.1038/d41586-026-03980-6",
+        "url": "https://doi.org/10.1038/d41586-026-03980-6",
+        "published": "2026-12-22",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Science",
+        "title": "Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California",
+        "doi": "https://doi.org/10.1126/science.aeh5191",
+        "url": "https://doi.org/10.1126/science.aeh5191",
+        "published": "2026-12-24",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Science",
+        "title": "The joy of teaching",
+        "doi": "https://doi.org/10.1126/science.aep1975",
+        "url": "https://doi.org/10.1126/science.aep1975",
+        "published": "2026-12-24",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Science",
+        "title": "In Other Journals",
+        "doi": "https://doi.org/10.1126/science.aep1974",
+        "url": "https://doi.org/10.1126/science.aep1974",
+        "published": "2026-12-24",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Nature Communications",
+        "title": "Computer vision and the promise of a new era of data-driven planetary science",
+        "doi": "https://doi.org/10.1038/s41467-026-80542-4",
+        "url": "https://doi.org/10.1038/s41467-026-80542-4",
+        "published": "2026-12-22",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Nature Communications",
+        "title": "Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis",
+        "doi": "https://doi.org/10.1038/s41467-026-79343-6",
+        "url": "https://doi.org/10.1038/s41467-026-79343-6",
+        "published": "2026-12-22",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Nature Communications",
+        "title": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation",
+        "doi": "https://doi.org/10.1038/s41467-026-80864-3",
+        "url": "https://doi.org/10.1038/s41467-026-80864-3",
+        "published": "2026-12-22",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Journal of Advances in Environmental Health Research",
+        "title": "A Simplified Approach to Evaluate Retinal Blue Light Hazard Using the Correlated Color Temperature of LED Light Sources",
+        "doi": "https://doi.org/10.32598/jaehr.9.4.1226",
+        "url": "https://doi.org/10.32598/jaehr.9.4.1226",
+        "published": "2121-10-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Journal of Advances in Environmental Health Research",
+        "title": "Studying the Effluent Quality of Enhanced Modified Ludzack Ettinger-oxic Settling Anaerobic Process (E-MLE-OSA) for Treating Real Municipal Wastewater",
+        "doi": "https://doi.org/10.32598/jaehr.9.4.1243",
+        "url": "https://doi.org/10.32598/jaehr.9.4.1243",
+        "published": "2121-10-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "journal": "Journal of Advances in Environmental Health Research",
+        "title": "Investigation and Optimization of Air Pollution Risk by a Multi-criteria Decision Making Method Using Fuzzy TOPSIS: A Case Study of Construction Workers",
+        "doi": "https://doi.org/10.32598/jaehr.9.4.1229",
+        "url": "https://doi.org/10.32598/jaehr.9.4.1229",
+        "published": "2121-10-01",
+        "date_verified_by_publisher": false,
+        "independently_peer_reviewed": false,
+        "full_text_available": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Surfacing the hidden architecture of synapses",
+        "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+        "published": "Thu, 24 Dec 2026 10:50:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "MIT engineers turn plastic waste into food ingredients",
+        "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+        "published": "Thu, 24 Dec 2026 05:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Wage inequality among members hinders unions",
+        "url": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
+        "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Physicists use light to “see” an atom, without actually illuminating it",
+        "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+        "published": "Wed, 23 Dec 2026 12:30:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "MIT News",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Study may explain how the adult brain can learn new information quickly",
+        "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+        "published": "Wed, 23 Dec 2026 11:00:00 -0500",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "Dramatic, Colorful Scene in Orion A",
+        "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+        "published": "Tue, 29 Dec 2026 15:23:02 +0000",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "published": "Mon, 28 Dec 2026 20:58:44 +0000",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+        "url": "https://www.nature.com/articles/d41586-026-03924-0",
+        "published": "2026-12-23",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+        "url": "https://www.nature.com/articles/s41586-026-11569-2",
+        "published": "2026-12-23",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
+        "url": "https://www.nature.com/articles/s41586-026-11564-7",
+        "published": "2026-12-23",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+        "url": "https://www.nature.com/articles/d41586-026-03609-8",
+        "published": "2026-12-23",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "Nature Journal",
+        "tier": "publisher_updates_metadata",
+        "title": "Robotic telesurgery brings surgical expertise across continents",
+        "url": "https://www.nature.com/articles/d41586-026-03946-8",
+        "published": "2026-12-23",
+        "original_research_peer_review_confirmed": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "U.S. Spacewalk 104",
+        "url": "https://www.youtube.com/watch?v=3af5fzL9pCg",
+        "video_id": "3af5fzL9pCg",
+        "published": "2026-12-28T16:10:08+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "Artemis Accords: Building a Moon Base",
+        "url": "https://www.youtube.com/watch?v=rM0njdphTL8",
+        "video_id": "rM0njdphTL8",
+        "published": "2026-12-28T21:03:12+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "And with that, the 2026 season...",
+        "url": "https://www.youtube.com/watch?v=CBpxsRd5u3Y",
+        "video_id": "CBpxsRd5u3Y",
+        "published": "2026-12-28T19:48:25+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center",
+        "url": "https://www.youtube.com/watch?v=PhI1EBqEcmc",
+        "video_id": "PhI1EBqEcmc",
+        "published": "2026-12-21T20:32:00+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "U.S. Spacewalk 103",
+        "url": "https://www.youtube.com/watch?v=HTJjdMPllkQ",
+        "video_id": "HTJjdMPllkQ",
+        "published": "2026-12-27T19:12:09+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "U.S. Spacewalk 102",
+        "url": "https://www.youtube.com/watch?v=0ZozwjqRTt4",
+        "video_id": "0ZozwjqRTt4",
+        "published": "2026-12-24T19:30:43+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "What is a \"Short Stack\" Rocket?",
+        "url": "https://www.youtube.com/watch?v=dQ9NDe3BaEk",
+        "video_id": "dQ9NDe3BaEk",
+        "published": "2026-12-23T19:38:01+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      },
+      {
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "title": "NASA: Best of 2026",
+        "url": "https://www.youtube.com/watch?v=blvm-NcYuoA",
+        "video_id": "blvm-NcYuoA",
+        "published": "2026-12-22T18:50:34+00:00",
+        "transcript_available_or_licensed": false,
+        "video_downloaded": false,
+        "laboratory_result_verified": false
+      }
+    ],
+    "distinct_records": 32,
+    "sources_unavailable": [
+      "crossref:The Journal of Creative Behavior",
+      "crossref:PNAS",
+      "Stanford News",
+      "NIH News",
+      "ScienceDaily Research"
+    ],
+    "peer_review_verified": false,
+    "breakthroughs_independently_confirmed": false,
+    "all_science_journals_covered": false,
+    "cross_journal_topic_query_enabled": true,
+    "copyrighted_works_downloaded": false,
+    "video_transcripts_downloaded": false,
+    "external_actions_performed": false,
+    "limitations": [
+      "Research metadata and institutional announcements are not scientific truth.",
+      "Journal indexing varies; date of publication may differ from deposit date.",
+      "Preprints are not peer-reviewed; institutional statements are not independent evidence.",
+      "A six-of-twenty rotating sample is not comprehensive worldwide surveillance.",
+      "Video listings are not transcripts or scientific assessments."
+    ]
+  },
+  "delta_from_public_memory": {
+    "schema": "plenum-research-new-to-archive-v1",
+    "current_report_time": "2026-12-29T18:14:58.515833+00:00",
+    "prior_archive_files_scanned": 57,
+    "prior_records_scanned": 3410,
+    "rejected_or_unreadable_archives": 0,
+    "new_to_this_archive": 10,
+    "previously_seen_in_this_archive": 22,
+    "items_first_observed_by_plenum": [
+      {
+        "title": "What is the function of consciousness? The answer could shape AI",
+        "url": "https://doi.org/10.1038/d41586-026-04185-7",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-22",
+        "record_id_sha256": "3fbd7c326b74db05159d54b525b6d7c1f65e97d42053cfb2e71b345271bb761d",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Scientific responsibility does not end at publication",
+        "url": "https://doi.org/10.1038/d41586-026-04183-9",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-22",
+        "record_id_sha256": "9ae332bdc4580b3f76096e1de7535d81007c3372578db05930e9b30984d3016c",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+        "url": "https://doi.org/10.1038/d41586-026-03980-6",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-22",
+        "record_id_sha256": "49d3e30eca9f654162aa7c328eb892a2c1b33691ced5e8324af6bc4653e3e3df",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Computer vision and the promise of a new era of data-driven planetary science",
+        "url": "https://doi.org/10.1038/s41467-026-80542-4",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-22",
+        "record_id_sha256": "3d603be598b06b163cb1a0b39c7d25612350aef5a87315f9ccc6c24ac935c649",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis",
+        "url": "https://doi.org/10.1038/s41467-026-79343-6",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-22",
+        "record_id_sha256": "fc389bc3eecbf576eb7556463870180d6e7c558ad572c38aa92f6c015d5d9f6b",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation",
+        "url": "https://doi.org/10.1038/s41467-026-80864-3",
+        "source": "crossref",
+        "tier": "journal_publication_metadata",
+        "published": "2026-12-22",
+        "record_id_sha256": "381208ca396d0f912f68ef09bdd5434d5044da7faf3ef9005700408c3647844f",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Dramatic, Colorful Scene in Orion A",
+        "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Tue, 29 Dec 2026 15:23:02 +0000",
+        "record_id_sha256": "d59606c37cba17f4e8073bdef14699bdbcd93f218b1b24891ab41408c711e094",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "source": "NASA Updates",
+        "tier": "institutional_news_not_independent_verification",
+        "published": "Mon, 28 Dec 2026 20:58:44 +0000",
+        "record_id_sha256": "01733e69ea2847a027738dba9785a3e66904c76c7026f8c641eb043460fb2ae4",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "U.S. Spacewalk 104",
+        "url": "https://www.youtube.com/watch?v=3af5fzL9pCg",
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "published": "2026-12-28T16:10:08+00:00",
+        "record_id_sha256": "573499d09bd61bed80349b434e0b20be02a8f245a51daeb86b34876794b327e1",
+        "breakthrough_verified": false
+      },
+      {
+        "title": "Artemis Accords: Building a Moon Base",
+        "url": "https://www.youtube.com/watch?v=rM0njdphTL8",
+        "source": "youtube-nasa",
+        "tier": "public_video_metadata",
+        "published": "2026-12-28T21:03:12+00:00",
+        "record_id_sha256": "0e2defa3f4a78bb33422f9837b031cde78a86dc41e4d293bbbe77b049ba6360c",
+        "breakthrough_verified": false
+      }
+    ],
+    "novel_to_world_or_independent_science": false,
+    "new_patentable_discoveries": false,
+    "next_step": "Read primary papers, inspect methods, compare replication and check retractions"
+  },
+  "interdisciplinary_inspiration": {
+    "schema": "plenum-source-linked-serendipity-v1",
+    "source_snapshot_time": "2026-12-29T18:14:58.515833+00:00",
+    "idea_count": 8,
+    "ideas": [
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "architecture",
+        "possible_application": "parametric facades and controllable natural lighting",
+        "research_title": "What is the function of consciousness? The answer could shape AI",
+        "reference_url": "https://doi.org/10.1038/d41586-026-04185-7",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "3fbd7c326b74db05159d54b525b6d7c1f65e97d42053cfb2e71b345271bb761d",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to parametric facades and controllable natural lighting? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "music",
+        "possible_application": "original rhythm and timbre as representations of measured data",
+        "research_title": "Scientific responsibility does not end at publication",
+        "reference_url": "https://doi.org/10.1038/d41586-026-04183-9",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "9ae332bdc4580b3f76096e1de7535d81007c3372578db05930e9b30984d3016c",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to original rhythm and timbre as representations of measured data? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "visual art",
+        "possible_application": "interpretable geometric forms and public scientific education",
+        "research_title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+        "reference_url": "https://doi.org/10.1038/d41586-026-03980-6",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "49d3e30eca9f654162aa7c328eb892a2c1b33691ced5e8324af6bc4653e3e3df",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to interpretable geometric forms and public scientific education? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "product design",
+        "possible_application": "manufacturable low-waste human-centered objects",
+        "research_title": "Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California",
+        "reference_url": "https://doi.org/10.1126/science.aeh5191",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "4d21bbc84add5f5a4bd1fa6fd369632a06372c1ff9501e5df9a7f8140f4022ec",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to manufacturable low-waste human-centered objects? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "aerospace engineering",
+        "possible_application": "lightweight structures and validated constraints",
+        "research_title": "The joy of teaching",
+        "reference_url": "https://doi.org/10.1126/science.aep1975",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "ccdbf484dee29a1bc056fc0caa9231885088fc37e5d6101a622f18c3c21a0d13",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to lightweight structures and validated constraints? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "agriculture",
+        "possible_application": "low-cost nutrient and environmental sensor systems",
+        "research_title": "In Other Journals",
+        "reference_url": "https://doi.org/10.1126/science.aep1974",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "8ec300e842c266faa999e101ea51eeb0be36aeab5a0cc6c974c7a755e03f1172",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to low-cost nutrient and environmental sensor systems? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "fashion and textiles",
+        "possible_application": "recyclable safe materials and functional wearables",
+        "research_title": "Computer vision and the promise of a new era of data-driven planetary science",
+        "reference_url": "https://doi.org/10.1038/s41467-026-80542-4",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "3d603be598b06b163cb1a0b39c7d25612350aef5a87315f9ccc6c24ac935c649",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to recyclable safe materials and functional wearables? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      },
+      {
+        "label": "speculative_question_unverified",
+        "domain_to_explore": "education and games",
+        "possible_application": "interactive models of experimentally confirmed processes",
+        "research_title": "Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis",
+        "reference_url": "https://doi.org/10.1038/s41467-026-79343-6",
+        "reference_tier": "journal_publication_metadata",
+        "source_fingerprint_sha256": "fc389bc3eecbf576eb7556463870180d6e7c558ad572c38aa92f6c015d5d9f6b",
+        "question": "Could the actual measured methods or principles (if any) in the linked research be adapted to interactive models of experimentally confirmed processes? Read and verify the original methodology before proposing an experiment.",
+        "first_validation_action": "Retrieve permitted primary text, identify evidence and compare prior work",
+        "second_validation_action": "Formulate falsifiable constraints and test independently",
+        "new_invention_proven": false,
+        "scientific_claim_verified": false,
+        "original_paper_read": false
+      }
+    ],
+    "method": "deterministic_interdisciplinary_prompt_templates",
+    "foundation_model_generated_hypotheses": false,
+    "breakthrough_verified": false,
+    "patentability_verified": false,
+    "copyrighted_paper_contents_copied": false,
+    "next_step": "Use a stronger evaluated reasoning model and independent scientific tools for candidate validation"
+  },
+  "breakthrough_claims_verified": false,
+  "public_metadata_only": true
+}
