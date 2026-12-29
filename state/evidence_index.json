@@ -3,7 +3,7 @@
   "kind": "read_only_public_record_inventory",
   "source": "research-memory/evidence",
   "mission_reference": "research-memory/state/AGI_PROGRAM.json",
-  "record_count": 283,
+  "record_count": 288,
   "records": [
     {
       "track": "agent-experiments",
@@ -372,6 +372,12 @@
       "size_bytes": 61905
     },
     {
+      "track": "discovery",
+      "path": "evidence/discovery/2026-12-28-run-52385162061.json",
+      "sha256": "8497596efb36fc8a3d030597b4a7406f1949cc4815ba6ab2e79b8252f518d47b",
+      "size_bytes": 63627
+    },
+    {
       "track": "frontiers",
       "path": "evidence/frontiers/run-42170871194.json",
       "sha256": "c6b9faf684a785cf62a157a1ffd912a6312a8167d32d3fa0288542f7d5ae7422",
@@ -681,6 +687,12 @@
       "track": "frontiers",
       "path": "evidence/frontiers/run-52143658685.json",
       "sha256": "5c9d6437728850784ff4f892c9132dcb4b30553592ddd00e0ec48fe8513ff1cb",
+      "size_bytes": 4052
+    },
+    {
+      "track": "frontiers",
+      "path": "evidence/frontiers/run-52388468175.json",
+      "sha256": "44b7801cfea58b80fff48f6433f86587587e306dc04d450300b9b80baadd269e",
       "size_bytes": 4052
     },
     {
@@ -1111,9 +1123,15 @@
     },
     {
       "track": "lab-radar",
+      "path": "evidence/lab-radar/run-52403220161.json",
+      "sha256": "14abe6e647183e4b7c25d70e08529c67fcf3887f450691e1cf4505932a997dd8",
+      "size_bytes": 5792
+    },
+    {
+      "track": "lab-radar",
       "path": "evidence/lab-radar/seen-links.json",
-      "sha256": "9793a2f54cd64fc689ce55e12eb21bebf3364c74307fe8939ea7828705df9547",
-      "size_bytes": 70141
+      "sha256": "9b044725e0963a08a8e7ae9356caaf72c98024a15330e2178e207efccc8be6c2",
+      "size_bytes": 70149
     },
     {
       "track": "noaa-independent-critic",
@@ -1324,6 +1342,12 @@
       "path": "evidence/universal-brief/run-51653460585.json",
       "sha256": "129e89af86854c327adbb7f139676051e0b934fac007cf7d4797748749a2ea1d",
       "size_bytes": 110934
+    },
+    {
+      "track": "universal-brief",
+      "path": "evidence/universal-brief/run-52407686110.json",
+      "sha256": "a7b4b5f69ac0da084988d2ab2161cb8903011bc8bc0b6c87438418a725cc95d2",
+      "size_bytes": 101799
     },
     {
       "track": "world-horizon",
@@ -1702,6 +1726,12 @@
       "path": "evidence/world-horizon/2026-12-27-run-52150492201.json",
       "sha256": "e5e2b289aa9f808ae79006ff3d1daa474cbe9c7764722dd41fa24411dcc9d8df",
       "size_bytes": 81590
+    },
+    {
+      "track": "world-horizon",
+      "path": "evidence/world-horizon/2026-12-28-run-52403220161.json",
+      "sha256": "a7f260fa6312269c97ea9be91e8d4c4ec38e7f842454453d8005ba43d7eea64c",
+      "size_bytes": 86037
     }
   ],
   "groups": [
@@ -1730,7 +1760,7 @@
     },
     {
       "track": "discovery",
-      "records": 56,
+      "records": 57,
       "paths": [
         "evidence/discovery/2026-11-06-run-42168813339.json",
         "evidence/discovery/2026-11-06-run-42169260144.json",
@@ -1787,12 +1817,13 @@
         "evidence/discovery/2026-12-24-run-51633954632.json",
         "evidence/discovery/2026-12-25-run-51821024580.json",
         "evidence/discovery/2026-12-26-run-51976380469.json",
-        "evidence/discovery/2026-12-27-run-52142108625.json"
+        "evidence/discovery/2026-12-27-run-52142108625.json",
+        "evidence/discovery/2026-12-28-run-52385162061.json"
       ]
     },
     {
       "track": "frontiers",
-      "records": 52,
+      "records": 53,
       "paths": [
         "evidence/frontiers/run-42170871194.json",
         "evidence/frontiers/run-42265129530.json",
@@ -1845,7 +1876,8 @@
         "evidence/frontiers/run-51635526321.json",
         "evidence/frontiers/run-51822155038.json",
         "evidence/frontiers/run-51977613130.json",
-        "evidence/frontiers/run-52143658685.json"
+        "evidence/frontiers/run-52143658685.json",
+        "evidence/frontiers/run-52388468175.json"
       ]
     },
     {
@@ -1922,7 +1954,7 @@
     },
     {
       "track": "lab-radar",
-      "records": 60,
+      "records": 61,
       "paths": [
         "evidence/lab-radar/run-42405802931.json",
         "evidence/lab-radar/run-42406132860.json",
@@ -1983,6 +2015,7 @@
         "evidence/lab-radar/run-51832643142.json",
         "evidence/lab-radar/run-51985075784.json",
         "evidence/lab-radar/run-52150492201.json",
+        "evidence/lab-radar/run-52403220161.json",
         "evidence/lab-radar/seen-links.json"
       ]
     },
@@ -2062,7 +2095,7 @@
     },
     {
       "track": "universal-brief",
-      "records": 15,
+      "records": 16,
       "paths": [
         "evidence/universal-brief/run-42174318660.json",
         "evidence/universal-brief/run-42716691921.json",
@@ -2078,12 +2111,13 @@
         "evidence/universal-brief/run-49522764750.json",
         "evidence/universal-brief/run-50126103686.json",
         "evidence/universal-brief/run-50905647981.json",
-        "evidence/universal-brief/run-51653460585.json"
+        "evidence/universal-brief/run-51653460585.json",
+        "evidence/universal-brief/run-52407686110.json"
       ]
     },
     {
       "track": "world-horizon",
-      "records": 63,
+      "records": 64,
       "paths": [
         "evidence/world-horizon/2026-11-06-run-42173285138.json",
         "evidence/world-horizon/2026-11-06-run-42174424616.json",
@@ -2147,13 +2181,14 @@
         "evidence/world-horizon/2026-12-24-run-51650212340.json",
         "evidence/world-horizon/2026-12-25-run-51832643142.json",
         "evidence/world-horizon/2026-12-26-run-51985075784.json",
-        "evidence/world-horizon/2026-12-27-run-52150492201.json"
+        "evidence/world-horizon/2026-12-27-run-52150492201.json",
+        "evidence/world-horizon/2026-12-28-run-52403220161.json"
       ]
     }
   ],
   "unindexed_records": [],
   "inventory_complete": true,
-  "digest_sha256": "5b73abed0a84100407d0315685e332572517c171e05c5a68c10035000a9585c3",
+  "digest_sha256": "ab5f940b1de00af33490ffa98f74e0ef1f9f1fa0226c3ff4cee67a0800944cd5",
   "scientific_claims_verified_by_index": false,
   "AGI_demonstrated": false,
   "automatic_model_promotion": false,
