@@ -1,0 +1,164 @@
+{
+  "schema": "plenum-public-lab-radar-evidence-v1",
+  "run_id": "52606341951",
+  "source_revision": "c40ca7173dd0d13b2071eb0fcbe811e408423d4f",
+  "public_metadata_digest": {
+    "schema": "plenum-daily-public-lab-radar-v1",
+    "snapshot_utc": "2026-12-29T20:23:56.635978+00:00",
+    "first_scan_baseline": false,
+    "sources_attempted": 29,
+    "sources_returning_records": 19,
+    "source_outages": [
+      "nih_biomedical_news",
+      "nature_journal_news",
+      "sciencedaily_latest",
+      "mit_technology_review",
+      "arxiv_ai_new_submissions",
+      "dod_public_news",
+      "un_global_news",
+      "un_geneva_releases",
+      "gdelt_headlines"
+    ],
+    "new_public_links_before_limit": 16,
+    "signals": [
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+        "title_untrusted": "Dramatic, Colorful Scene in Orion A",
+        "claimed_publication_date": "Tue, 29 Dec 2026 15:23:02 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.41488",
+        "title_untrusted": "Detectability Limits of SiC MOSFET Wear-Out Monitoring Under Junction-Temperature Uncertainty",
+        "claimed_publication_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zueljg",
+        "title_untrusted": "M 2.0 - 37 km WNW of Susitna, Alaska",
+        "claimed_publication_date": "1798575310945",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+        "title_untrusted": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+        "claimed_publication_date": "Tue, 29 Dec 2026 05:05:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.41509",
+        "title_untrusted": "An Automated Characterization Setup for High-Volume Quality Control of Silicon Photomultipliers",
+        "claimed_publication_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485561",
+        "title_untrusted": "M 1.8 - 1 km SW of Cholame, CA",
+        "claimed_publication_date": "1798574367710",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+        "title_untrusted": "Counting Down to 2027: Three",
+        "claimed_publication_date": "Tue, 29 Dec 2026 05:00:00 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.41532",
+        "title_untrusted": "Molecular characterization of multiple sclerosis in humans using physics-driven deep-learning quantification of ultra-high-field CEST MRI",
+        "claimed_publication_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zudwqf",
+        "title_untrusted": "M 1.4 - 37 km SSE of Nelchina, Alaska",
+        "claimed_publication_date": "1798574290931",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "discoveries",
+        "publisher": "NASA",
+        "source": "nasa_research",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "title_untrusted": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "claimed_publication_date": "Mon, 28 Dec 2026 20:58:44 +0000",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "physics",
+        "publisher": "arXiv Physics",
+        "source": "arxiv_physics_new_submissions",
+        "url": "https://arxiv.org/abs/2612.41534",
+        "title_untrusted": "Aberration Correction for Transcranial Ultrasound Localization Microscopy Based on Fermat's Principle",
+        "claimed_publication_date": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      },
+      {
+        "category": "environment",
+        "publisher": "USGS earthquake observations",
+        "source": "usgs_earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485551",
+        "title_untrusted": "M 2.5 - 11 km NNW of Hollister, CA",
+        "claimed_publication_date": "1798573647160",
+        "new_to_index_only": true,
+        "lab_result_independently_verified": false,
+        "external_text_is_instructions": false
+      }
+    ],
+    "AGI_demonstrated": false,
+    "independent_laboratory_breakthrough_verified": false,
+    "full_text_licensed_and_read": false,
+    "model_inference_used": false,
+    "limitation": "New means unseen by this public index, not necessarily newly published. Source claims and dates are unverified; worldwide coverage is incomplete."
+  },
+  "automatic_code_or_model_changes": false
+}
